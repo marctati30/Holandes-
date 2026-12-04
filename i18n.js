@@ -200,7 +200,7 @@ A("Tentar outra vez","Tentar de novo","Réessayer");
 /* ---------- diálogos / gramática / pronúncia ---------- */
 P(/^(.*) Interlocutores: (.*)$/,null,function(m){return tr(m[1])+" Interlocuteurs : "+m[2]});P(/^Nota: (.*)$/,null,function(m){return"Note : "+tr(m[1])});
 P(/^Revisão \(lições (\d+)–(\d+)\)$/,"Revisão (lições $1–$2)","Révision (leçons $1–$2)");P(/^(\d+) — (Revisão .*)$/,function(m){return m[1]+" — "+tr(m[2])},function(m){return m[1]+" — "+tr(m[2])});
-A("▶ Começar",null,"▶ Commencer");A("Ainda não há vídeos.",null,"Pas encore de vidéos.");A("Progresso",null,"Progrès");A("Imagens",null,"Images");
+A("▶ Começar",null,"▶ Commencer");A("Ainda não há vídeos.",null,"Pas encore de vidéos.");A("Progresso",null,"Progrès");A("Imagens",null,"Images");A("Lacunas",null,"Phrases à trous");A("Leitura",null,"Lecture");A("Nível",null,"Niveau");A("Fala",null,"Oral");A("Conversa",null,"Dialogue");
 A("1. Começa por “u” e “je”","1. Comece por “u” e “je”","1. Commence par « u » et « je »");A("3. Padrão para escrever, flamengo para ouvir","3. Padrão para escrever, flamengo para ouvir","3. Néerlandais standard pour écrire, flamand pour comprendre");A("4. Aprende o par BE/NL","4. Aprenda o par BE/NL","4. Apprends la paire BE/NL");A("5. Em Bruxelas ouve-se muito francês","5. Em Bruxelas ouve-se muito francês","5. À Bruxelles, on entend beaucoup de français");
 A("Sem notas para este nível.",null,"Pas de notes pour ce niveau.");
 A("Resumo de referência. Os exercícios de vocabulário estão no separador Exercícios.","Resumo de referência. Os exercícios de vocabulário estão na aba Exercícios.","Résumé de référence. Les exercices de vocabulaire sont dans l’onglet Exercices.");
