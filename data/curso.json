@@ -1,0 +1,5384 @@
+[
+{
+"t": "Dag!",
+"l": [
+[
+"Jan",
+"Dag mevrouw!",
+"dárh mevrou",
+"Olá, senhora!"
+],
+[
+"Ana",
+"Dag meneer! Hoe gaat het?",
+"dárh menêr! hu rhát het",
+"Olá, senhor! Como vai?"
+],
+[
+"Jan",
+"Goed, dank u. En met u?",
+"rhut, dank ü. en met ü",
+"Bem, obrigado. E consigo?"
+],
+[
+"Ana",
+"Ook goed, dank u.",
+"ôk rhut, dank ü",
+"Também bem, obrigada."
+]
+],
+"notas": [
+"“Dag” serve para dizer olá e adeus (muito usado na Flandres).",
+"“U” é o tratamento formal; “je” é o informal.",
+"“Hoe gaat het?” = Como vai? Responde-se “Goed, dank u”."
+],
+"n": 1,
+"tipo": "nova"
+},
+{
+"t": "Ik heet Ana",
+"l": [
+[
+"Jan",
+"Hoe heet u?",
+"hu hêt ü",
+"Como se chama?"
+],
+[
+"Ana",
+"Ik heet Ana. En u?",
+"ik hêt ána. en ü",
+"Chamo-me Ana. E o senhor?"
+],
+[
+"Jan",
+"Ik ben Jan. Aangenaam.",
+"ik ben ian. ánrhenám",
+"Sou o Jan. Prazer."
+],
+[
+"Ana",
+"Aangenaam, Jan.",
+"ánrhenám, ian",
+"Prazer, Jan."
+]
+],
+"notas": [
+"“Ik ben” = sou/estou; “ik heet” = chamo-me.",
+"“Aangenaam” = prazer (formal); “Leuk je te ontmoeten” é informal.",
+"Com “ik” usa-se o radical do verbo: ik woon, ik werk."
+],
+"n": 2,
+"tipo": "nova"
+},
+{
+"t": "Waar woont u?",
+"l": [
+[
+"Jan",
+"Waar woont u?",
+"uár uônt ü",
+"Onde mora?"
+],
+[
+"Ana",
+"Ik woon in Gent. En u?",
+"ik uôn in rhent. en ü",
+"Moro em Gante. E o senhor?"
+],
+[
+"Jan",
+"Ik woon in Antwerpen. Waar komt u vandaan?",
+"ik uôn in ántuérpen. uár komt ü vandán",
+"Moro em Antuérpia. De onde vem?"
+],
+[
+"Ana",
+"Ik kom uit Portugal.",
+"ik kom êut pórtugal",
+"Venho de Portugal."
+]
+],
+"notas": [
+"“In” + cidade = em; “uit” + país = de (origem).",
+"Com “u” o verbo leva -t: u woont, u komt.",
+"“Vandaan” fecha a pergunta: Waar komt u vandaan? = De onde vem?"
+],
+"n": 3,
+"tipo": "nova"
+},
+{
+"t": "In het café",
+"l": [
+[
+"Ober",
+"Wat wilt u drinken?",
+"uat vilt ü drínken",
+"O que deseja beber?"
+],
+[
+"Ana",
+"Een koffie, alstublieft.",
+"en kófi, alstüblift",
+"Um café, por favor."
+],
+[
+"Ober",
+"Alstublieft. Dat is twee euro vijftig.",
+"alstüblift. dat is tvê êuro véiftirh",
+"Aqui tem. São dois euros e cinquenta."
+],
+[
+"Ana",
+"Dank u wel.",
+"dank ü vél",
+"Muito obrigada."
+]
+],
+"notas": [
+"“Een” = um/uma: een koffie.",
+"“Alstublieft” serve para pedir e para entregar algo: por favor / aqui tem.",
+"Dinheiro: “twee euro vijftig” = 2,50 €."
+],
+"n": 4,
+"tipo": "nova"
+},
+{
+"t": "Mijn familie",
+"l": [
+[
+"Jan",
+"Hebt u kinderen?",
+"hept ü kínderen",
+"Tem filhos?"
+],
+[
+"Ana",
+"Ja, ik heb een zoon en een dochter.",
+"iá, ik hep en zôn en en dórhter",
+"Sim, tenho um filho e uma filha."
+],
+[
+"Jan",
+"Hoe oud zijn ze?",
+"hu aut zéin zê",
+"Que idade têm?"
+],
+[
+"Ana",
+"Mijn zoon is tien en mijn dochter is zeven.",
+"mein zôn is tín en mein dórhter is zêven",
+"O meu filho tem dez e a minha filha tem sete."
+]
+],
+"notas": [
+"“Hebben” = ter: ik heb, jij hebt, hij heeft.",
+"“Mijn” = meu/minha (não muda com o género).",
+"“Hoe oud is…?” = Que idade tem…?"
+],
+"n": 5,
+"tipo": "nova"
+},
+{
+"t": "Eten en drinken",
+"l": [
+[
+"Ana",
+"Heeft u honger?",
+"hêft ü hónrher",
+"Tem fome?"
+],
+[
+"Jan",
+"Ja, ik heb goesting in frieten.",
+"iá, ik hep rhústing in fríeten",
+"Sim, apetece-me batatas fritas."
+],
+[
+"Ana",
+"Goed idee! Wij nemen frieten met mayonaise.",
+"rhut idê! uêi nêmen fríeten met majonêze",
+"Boa ideia! Vamos comer batatas fritas com maionese."
+],
+[
+"Jan",
+"Lekker!",
+"léker",
+"Delicioso!"
+]
+],
+"notas": [
+"“Goesting” é flamengo (coloquial): apetece-me. Nos Países Baixos diz-se “zin”.",
+"“Frieten” (Flandres) = “patat” (Países Baixos).",
+"“Wij” = nós: wij nemen = nós tomamos."
+],
+"n": 6,
+"tipo": "nova"
+},
+{
+"n": 7,
+"t": "Revisão (lições 1–6)",
+"tipo": "revisao",
+"l": [
+[
+"Ana",
+"Dag meneer! Hoe gaat het?",
+"dárh menêr! hu rhát het",
+"Olá, senhor! Como vai?"
+],
+[
+"Jan",
+"Goed, dank u. En met u?",
+"rhut, dank ü. en met ü",
+"Bem, obrigado. E consigo?"
+],
+[
+"Ana",
+"Ik heet Ana. En u?",
+"ik hêt ána. en ü",
+"Chamo-me Ana. E o senhor?"
+],
+[
+"Jan",
+"Ik ben Jan. Aangenaam.",
+"ik ben ian. ánrhenám",
+"Sou o Jan. Prazer."
+],
+[
+"Ana",
+"Ik woon in Gent. En u?",
+"ik uôn in rhent. en ü",
+"Moro em Gante. E o senhor?"
+],
+[
+"Jan",
+"Ik woon in Antwerpen. Waar komt u vandaan?",
+"ik uôn in ántuérpen. uár komt ü vandán",
+"Moro em Antuérpia. De onde vem?"
+],
+[
+"Ana",
+"Een koffie, alstublieft.",
+"en kófi, alstüblift",
+"Um café, por favor."
+],
+[
+"Ober",
+"Alstublieft. Dat is twee euro vijftig.",
+"alstüblift. dat is tvê êuro véiftirh",
+"Aqui tem. São dois euros e cinquenta."
+],
+[
+"Ana",
+"Ja, ik heb een zoon en een dochter.",
+"iá, ik hep en zôn en en dórhter",
+"Sim, tenho um filho e uma filha."
+],
+[
+"Jan",
+"Hoe oud zijn ze?",
+"hu aut zéin zê",
+"Que idade têm?"
+],
+[
+"Jan",
+"Ja, ik heb goesting in frieten.",
+"iá, ik hep rhústing in fríeten",
+"Sim, apetece-me batatas fritas."
+],
+[
+"Ana",
+"Goed idee! Wij nemen frieten met mayonaise.",
+"rhut idê! uêi nêmen fríeten met majonêze",
+"Boa ideia! Vamos comer batatas fritas com maionese."
+]
+],
+"notas": [
+"Revê as notas das lições 1 a 6.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"t": "Hoe laat is het?",
+"l": [
+[
+"Ana",
+"Pardon, hoe laat is het?",
+"pardón, hu lát is het",
+"Desculpe, que horas são?"
+],
+[
+"Jan",
+"Het is half drie.",
+"het is half drí",
+"São duas e meia."
+],
+[
+"Ana",
+"Dank u. Ik werk vanaf drie uur.",
+"dank ü. ik uerk vánaf drí ür",
+"Obrigada. Trabalho a partir das três."
+],
+[
+"Jan",
+"Dan moet u opschieten!",
+"dan mut ü ópsrhíten",
+"Então tem de se despachar!"
+]
+],
+"notas": [
+"“Half drie” = 2h30 (meia hora para as três).",
+"“Vanaf” = a partir de; “dan” = então.",
+"“Moeten” = ter de: ik moet, u moet."
+],
+"n": 8,
+"tipo": "nova"
+},
+{
+"t": "In de winkel",
+"l": [
+[
+"Ana",
+"Hoeveel kost dit brood?",
+"huvêl kost dit brôt",
+"Quanto custa este pão?"
+],
+[
+"Verkoper",
+"Dat kost drie euro.",
+"dat kost drí êuro",
+"Custa três euros."
+],
+[
+"Ana",
+"Mag ik ook een zak?",
+"mar ik ôk en zak",
+"Posso também um saco?"
+],
+[
+"Verkoper",
+"Natuurlijk. Alstublieft.",
+"natürlek. alstüblift",
+"Claro. Aqui tem."
+]
+],
+"notas": [
+"“Mag ik…?” = Posso…? É a forma educada de pedir.",
+"“Dit/dat” = isto/isso: dit brood (het brood).",
+"“Drie euro” = três euros; “euro” não muda no plural."
+],
+"n": 9,
+"tipo": "nova"
+},
+{
+"t": "De weg vragen",
+"l": [
+[
+"Ana",
+"Pardon, waar is het station?",
+"pardón, uár is het státsion",
+"Desculpe, onde é a estação?"
+],
+[
+"Jan",
+"Ga rechtdoor en dan links.",
+"rhá rerhtdôr en dan links",
+"Vá em frente e depois à esquerda."
+],
+[
+"Ana",
+"Is het ver?",
+"is het ver",
+"É longe?"
+],
+[
+"Jan",
+"Nee, vijf minuten te voet.",
+"né, veif minüten te vut",
+"Não, cinco minutos a pé."
+]
+],
+"notas": [
+"“Ga” = vá (imperativo: o radical do verbo).",
+"“Te voet” = a pé; “met de fiets” = de bicicleta.",
+"“Waar is…?” = Onde é/está…?"
+],
+"n": 10,
+"tipo": "nova"
+},
+{
+"t": "Op het werk",
+"l": [
+[
+"Jan",
+"Waar werkt u?",
+"uár uerkt ü",
+"Onde trabalha?"
+],
+[
+"Ana",
+"Ik werk in een bedrijf in Gent.",
+"ik uerk in en bedréif in rhent",
+"Trabalho numa empresa em Gante."
+],
+[
+"Jan",
+"Mijn collega is vriendelijk.",
+"mein kolêrha is vríndelek",
+"O meu colega é simpático."
+],
+[
+"Ana",
+"Dat is fijn!",
+"dat is féin",
+"Que bom!"
+]
+],
+"notas": [
+"“Werken” = trabalhar: ik werk, u werkt.",
+"“Een bedrijf” = uma empresa (het bedrijf).",
+"“Fijn” = bom/agradável; muito usado no dia a dia."
+],
+"n": 11,
+"tipo": "nova"
+},
+{
+"t": "Bij de dokter",
+"l": [
+[
+"Dokter",
+"Wat is er aan de hand?",
+"uat is er án de hant",
+"O que se passa?"
+],
+[
+"Ana",
+"Ik heb hoofdpijn.",
+"ik hep hôftpein",
+"Tenho dor de cabeça."
+],
+[
+"Dokter",
+"Sinds wanneer?",
+"sints uanér",
+"Desde quando?"
+],
+[
+"Ana",
+"Sinds gisteren.",
+"sints rhísteren",
+"Desde ontem."
+]
+],
+"notas": [
+"“Wat is er aan de hand?” = O que se passa?",
+"“Ik heb … pijn”: tenho dor de…; “hoofdpijn” = dor de cabeça.",
+"“Sinds” = desde (tempo); “gisteren” = ontem."
+],
+"n": 12,
+"tipo": "nova"
+},
+{
+"t": "In het weekend",
+"l": [
+[
+"Jan",
+"Wat doet u in het weekend?",
+"uat dut ü in het uíkent",
+"O que faz ao fim de semana?"
+],
+[
+"Ana",
+"Ik ga fietsen met mijn familie.",
+"ik rhá fítsen met mein famíli",
+"Vou andar de bicicleta com a minha família."
+],
+[
+"Jan",
+"Dat is plezant!",
+"dat is plezánt",
+"Isso é agradável!"
+],
+[
+"Ana",
+"En u?",
+"en ü",
+"E o senhor?"
+]
+],
+"notas": [
+"“Ik ga + infinitivo” = vou fazer algo: ik ga fietsen.",
+"“Plezant” é flamengo (agradável); nos Países Baixos diz-se “leuk”.",
+"“Doen” = fazer: ik doe, u doet."
+],
+"n": 13,
+"tipo": "nova"
+},
+{
+"n": 14,
+"t": "Revisão (lições 8–13)",
+"tipo": "revisao",
+"l": [
+[
+"Jan",
+"Het is half drie.",
+"het is half drí",
+"São duas e meia."
+],
+[
+"Ana",
+"Dank u. Ik werk vanaf drie uur.",
+"dank ü. ik uerk vánaf drí ür",
+"Obrigada. Trabalho a partir das três."
+],
+[
+"Verkoper",
+"Dat kost drie euro.",
+"dat kost drí êuro",
+"Custa três euros."
+],
+[
+"Ana",
+"Mag ik ook een zak?",
+"mar ik ôk en zak",
+"Posso também um saco?"
+],
+[
+"Jan",
+"Ga rechtdoor en dan links.",
+"rhá rerhtdôr en dan links",
+"Vá em frente e depois à esquerda."
+],
+[
+"Ana",
+"Is het ver?",
+"is het ver",
+"É longe?"
+],
+[
+"Ana",
+"Ik werk in een bedrijf in Gent.",
+"ik uerk in en bedréif in rhent",
+"Trabalho numa empresa em Gante."
+],
+[
+"Jan",
+"Mijn collega is vriendelijk.",
+"mein kolêrha is vríndelek",
+"O meu colega é simpático."
+],
+[
+"Ana",
+"Ik heb hoofdpijn.",
+"ik hep hôftpein",
+"Tenho dor de cabeça."
+],
+[
+"Dokter",
+"Sinds wanneer?",
+"sints uanér",
+"Desde quando?"
+],
+[
+"Ana",
+"Ik ga fietsen met mijn familie.",
+"ik rhá fítsen met mein famíli",
+"Vou andar de bicicleta com a minha família."
+],
+[
+"Jan",
+"Dat is plezant!",
+"dat is plezánt",
+"Isso é agradável!"
+]
+],
+"notas": [
+"Revê as notas das lições 8 a 13.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 15,
+"t": "Een afspraak maken",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik wil graag een afspraak maken.",
+"rhudemórrhen, ik uil rhrarh en afsprák máken",
+"Bom dia, queria marcar uma consulta."
+],
+[
+"Assistente",
+"Wanneer past het u?",
+"uanér past het ü",
+"Quando lhe convém?"
+],
+[
+"Ana",
+"Volgende week dinsdag, als het kan.",
+"fólrhende uêk dínsdarh, als het kan",
+"Na próxima terça-feira, se for possível."
+],
+[
+"Assistente",
+"Dinsdag om tien uur, is dat goed?",
+"dínsdarh om tín ür, is dat rhut",
+"Terça às dez, está bem?"
+]
+],
+"notas": [
+"“Wanneer past het u?” = Quando lhe convém?",
+"“Als het kan” = se for possível.",
+"Dias da semana: dinsdag = terça-feira."
+]
+},
+{
+"n": 16,
+"t": "Op de bus",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Een kaartje naar het station, alstublieft.",
+"en kártie nár het státsion, alstüblift",
+"Um bilhete para a estação, por favor."
+],
+[
+"Chauffeur",
+"Dat is twee euro.",
+"dat is tvê êuro",
+"São dois euros."
+],
+[
+"Ana",
+"Welke halte is het?",
+"uélke hálte is het",
+"Qual é a paragem?"
+],
+[
+"Chauffeur",
+"De derde halte. Ik laat het u weten.",
+"de dérde hálte. ik lát het ü uêten",
+"A terceira paragem. Eu aviso-o."
+]
+],
+"notas": [
+"“Welke” usa-se com nomes “de” (welke halte); com “het” usa-se “welk” (welk station).",
+"“Ik laat het u weten” = eu aviso-o.",
+"“De derde” = o terceiro (ordinal)."
+]
+},
+{
+"n": 17,
+"t": "Boodschappen doen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Mag ik twee appels en een kilo kaas?",
+"mar ik tvê ápels en en kílo kás",
+"Podia dar-me duas maçãs e um quilo de queijo?"
+],
+[
+"Verkoper",
+"Sneden of aan één stuk?",
+"snêden of ân ên stuk",
+"Em fatias ou numa peça?"
+],
+[
+"Ana",
+"In sneden, alstublieft.",
+"in snêden, alstüblift",
+"Em fatias, por favor."
+],
+[
+"Verkoper",
+"Anders nog iets?",
+"ánders norh íts",
+"Mais alguma coisa?"
+]
+],
+"notas": [
+"“Een kilo kaas” = um quilo de queijo (sem “de”).",
+"“Anders nog iets?” = Mais alguma coisa?",
+"Plural: appel → appels."
+]
+},
+{
+"n": 18,
+"t": "Een vriend bellen",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Hallo Ana, met Jan.",
+"hálo ána, met ian",
+"Olá Ana, fala o Jan."
+],
+[
+"Ana",
+"Dag Jan! Wat leuk!",
+"dárh ian! uat lêuk",
+"Olá Jan! Que bom!"
+],
+[
+"Jan",
+"Heb je zin om iets te drinken?",
+"hep iê zin om íts te drínken",
+"Apetece-te beber alguma coisa?"
+],
+[
+"Ana",
+"Graag! Zeg maar waar.",
+"rhrarh! zerh mar uár",
+"Com gosto! Diz tu onde."
+]
+],
+"notas": [
+"Entre amigos usa-se “je/jij”: heb je…?",
+"“Zin hebben in/om” = apetecer. Na Flandres também se diz “goesting hebben”.",
+"“Zeg maar” = diz tu (suave, muito comum)."
+]
+},
+{
+"n": 19,
+"t": "Bij de bakker",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, ik wil graag een brood.",
+"rhudemídarh, ik uil rhrarh en brôt",
+"Boa tarde, queria um pão."
+],
+[
+"Bakker",
+"Wit of bruin?",
+"uit of brêun",
+"Branco ou castanho?"
+],
+[
+"Ana",
+"Bruin, alstublieft. En twee pistoletten.",
+"brêun, alstüblift. en tvê pistolétten",
+"Castanho, por favor. E dois pãezinhos."
+],
+[
+"Bakker",
+"Zeker. Dat is vijf euro.",
+"zêker. dat is veif êuro",
+"Com certeza. São cinco euros."
+]
+],
+"notas": [
+"“Pistolet” (pl. pistoletten) é o pãozinho na Flandres.",
+"“Wit of bruin?” = Branco ou castanho?",
+"“Zeker” = com certeza."
+]
+},
+{
+"n": 20,
+"t": "Uitgaan",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wat wil je doen vanavond?",
+"uat uil iê dun vanávont",
+"O que queres fazer esta noite?"
+],
+[
+"Ana",
+"Misschien naar de bioscoop?",
+"misrhín nár de biôskôp",
+"Talvez ir ao cinema?"
+],
+[
+"Jan",
+"Goed idee! Hoe laat begint de film?",
+"rhut idê! hu lát berhínt de film",
+"Boa ideia! A que horas começa o filme?"
+],
+[
+"Ana",
+"Om acht uur. Tot straks!",
+"om arht ür. tot stráks",
+"Às oito. Até logo!"
+]
+],
+"notas": [
+"“Vanavond” = esta noite; “morgenavond” = amanhã à noite.",
+"“Misschien” = talvez.",
+"“Tot straks” = até logo (mais tarde no mesmo dia)."
+]
+},
+{
+"n": 21,
+"t": "Revisão (lições 15–20)",
+"tipo": "revisao",
+"l": [
+[
+"Assistente",
+"Wanneer past het u?",
+"uanér past het ü",
+"Quando lhe convém?"
+],
+[
+"Ana",
+"Volgende week dinsdag, als het kan.",
+"fólrhende uêk dínsdarh, als het kan",
+"Na próxima terça-feira, se for possível."
+],
+[
+"Chauffeur",
+"Dat is twee euro.",
+"dat is tvê êuro",
+"São dois euros."
+],
+[
+"Ana",
+"Welke halte is het?",
+"uélke hálte is het",
+"Qual é a paragem?"
+],
+[
+"Verkoper",
+"Sneden of aan één stuk?",
+"snêden of ân ên stuk",
+"Em fatias ou numa peça?"
+],
+[
+"Ana",
+"In sneden, alstublieft.",
+"in snêden, alstüblift",
+"Em fatias, por favor."
+],
+[
+"Ana",
+"Dag Jan! Wat leuk!",
+"dárh ian! uat lêuk",
+"Olá Jan! Que bom!"
+],
+[
+"Jan",
+"Heb je zin om iets te drinken?",
+"hep iê zin om íts te drínken",
+"Apetece-te beber alguma coisa?"
+],
+[
+"Bakker",
+"Wit of bruin?",
+"uit of brêun",
+"Branco ou castanho?"
+],
+[
+"Ana",
+"Bruin, alstublieft. En twee pistoletten.",
+"brêun, alstüblift. en tvê pistolétten",
+"Castanho, por favor. E dois pãezinhos."
+],
+[
+"Ana",
+"Misschien naar de bioscoop?",
+"misrhín nár de biôskôp",
+"Talvez ir ao cinema?"
+],
+[
+"Jan",
+"Goed idee! Hoe laat begint de film?",
+"rhut idê! hu lát berhínt de film",
+"Boa ideia! A que horas começa o filme?"
+]
+],
+"notas": [
+"Revê as notas das lições 15 a 20.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 22,
+"t": "Op het station",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedendag, een enkele reis naar Brussel, alstublieft.",
+"rhudendárh, en énkele rêis nár brússel, alstüblift",
+"Bom dia, um bilhete de ida para Bruxelas, por favor."
+],
+[
+"Loket",
+"Tweede klas of eerste klas?",
+"tvêde klas of êrste klas",
+"Segunda ou primeira classe?"
+],
+[
+"Ana",
+"Tweede klas. Van welk perron vertrekt de trein?",
+"tvêde klas. fan uélk perón fertrékt de trein",
+"Segunda classe. De que plataforma parte o comboio?"
+],
+[
+"Loket",
+"Perron drie, over tien minuten.",
+"perón drí, ôver tín minüten",
+"Plataforma três, dentro de dez minutos."
+]
+],
+"notas": [
+"“Een enkele reis” = bilhete de ida; “heen en terug” = ida e volta.",
+"“Over tien minuten” = dentro de dez minutos.",
+"“Eerste klas / tweede klas” = primeira / segunda classe."
+]
+},
+{
+"n": 23,
+"t": "In het restaurant",
+"tipo": "nova",
+"l": [
+[
+"Ober",
+"Goedenavond. Hebt u gereserveerd?",
+"rhudenávont. hept ü rhereservêrt",
+"Boa noite. Tem reserva?"
+],
+[
+"Ana",
+"Ja, een tafel voor drie op naam van Peeters.",
+"iá, en tafel vôr drí op nám fan pêters",
+"Sim, uma mesa para três em nome de Peeters."
+],
+[
+"Ober",
+"Volgt u mij, alstublieft. Wilt u iets drinken?",
+"fólrht ü mêi, alstüblift. vilt ü íts drínken",
+"Siga-me, por favor. Deseja beber alguma coisa?"
+],
+[
+"Ana",
+"Een glas water en een pint, alstublieft.",
+"en rhlas uáter en en pint, alstüblift",
+"Um copo de água e uma imperial, por favor."
+]
+],
+"notas": [
+"“Gereserveerd” = reservado (particípio de reserveren).",
+"“Op naam van…” = em nome de…",
+"“Een pint” = uma imperial (cerveja de pressão) na Flandres."
+]
+},
+{
+"n": 24,
+"t": "Een huis bezoeken",
+"tipo": "nova",
+"l": [
+[
+"Makelaar",
+"Dit appartement heeft twee slaapkamers.",
+"dit apartemént hêft tvê slápkamers",
+"Este apartamento tem dois quartos."
+],
+[
+"Ana",
+"Hoe groot is de living?",
+"hu rhrôt is de líving",
+"Qual é o tamanho da sala?"
+],
+[
+"Makelaar",
+"Ongeveer twintig vierkante meter.",
+"onrhevêer tuíntirh vírkante mêter",
+"Cerca de vinte metros quadrados."
+],
+[
+"Ana",
+"En wat is de huurprijs?",
+"en uat is de húrprêis",
+"E qual é a renda?"
+]
+],
+"notas": [
+"“Makelaar” = agente imobiliário.",
+"“Hoe groot is…?” = Qual é o tamanho de…?",
+"“Vierkante meter” = metro quadrado."
+]
+},
+{
+"n": 25,
+"t": "Bij vrienden",
+"tipo": "nova",
+"l": [
+[
+"Peeters",
+"Kom binnen! Wat fijn dat je er bent.",
+"kom bínen! uat féin dat iê er bent",
+"Entra! Que bom que vieste."
+],
+[
+"Ana",
+"Dank je wel voor de uitnodiging.",
+"dank iê vél vôr de êutnôdirhing",
+"Obrigada pelo convite."
+],
+[
+"Peeters",
+"Wil je iets drinken? Koffie, thee, een glas wijn?",
+"uil iê íts drínken? kófi, tê, en rhlas uéin",
+"Queres beber alguma coisa? Café, chá, um copo de vinho?"
+],
+[
+"Ana",
+"Een glas water is goed, dank je.",
+"en rhlas uáter is rhut, dank iê",
+"Um copo de água está bem, obrigada."
+]
+],
+"notas": [
+"“Kom binnen” = entra.",
+"“Wat fijn dat…” = que bom que…",
+"Entre amigos usa-se “je”: wil je…?"
+]
+},
+{
+"n": 26,
+"t": "Het weer",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wat een mooi weer vandaag!",
+"uat en môi uêr vandárh",
+"Que bom tempo hoje!"
+],
+[
+"Ana",
+"Ja, het is zonnig, maar morgen regent het.",
+"iá, het is zónirh, mar mórrhen rêrhent het",
+"Sim, está sol, mas amanhã chove."
+],
+[
+"Jan",
+"Echt? Dan nemen wij een paraplu mee.",
+"erht? dan nêmen uêi en paraplü mê",
+"A sério? Então levamos um guarda-chuva."
+],
+[
+"Ana",
+"Goed idee!",
+"rhut idê",
+"Boa ideia!"
+]
+],
+"notas": [
+"“Het weer” = o tempo (meteorológico).",
+"“Het regent” = chove; “het is zonnig” = está sol.",
+"“Meenemen” = levar consigo (verbo separável): wij nemen mee."
+]
+},
+{
+"n": 27,
+"t": "Bij de klantendienst",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, ik bel over mijn factuur.",
+"rhudemídarh, ik bel ôver mein faktür",
+"Boa tarde, ligo por causa da minha fatura."
+],
+[
+"Medewerker",
+"Kunt u uw klantnummer geven?",
+"kunt ü üu klántnúmer rhêven",
+"Pode dar o seu número de cliente?"
+],
+[
+"Ana",
+"Het nummer is vier, zeven, negen.",
+"het númer is vír, zêven, nêrhen",
+"O número é quatro, sete, nove."
+],
+[
+"Medewerker",
+"Dank u. Een ogenblik, alstublieft.",
+"dank ü. en ôrhenblik, alstüblift",
+"Obrigado. Um momento, por favor."
+]
+],
+"notas": [
+"“Een ogenblik” = um momento.",
+"“Klantnummer” = número de cliente; as palavras compostas escrevem-se juntas.",
+"“Uw” = seu/sua (formal)."
+]
+},
+{
+"n": 28,
+"t": "Revisão (lições 22–27)",
+"tipo": "revisao",
+"l": [
+[
+"Loket",
+"Tweede klas of eerste klas?",
+"tvêde klas of êrste klas",
+"Segunda ou primeira classe?"
+],
+[
+"Ana",
+"Tweede klas. Van welk perron vertrekt de trein?",
+"tvêde klas. fan uélk perón fertrékt de trein",
+"Segunda classe. De que plataforma parte o comboio?"
+],
+[
+"Ana",
+"Ja, een tafel voor drie op naam van Peeters.",
+"iá, en tafel vôr drí op nám fan pêters",
+"Sim, uma mesa para três em nome de Peeters."
+],
+[
+"Ober",
+"Volgt u mij, alstublieft. Wilt u iets drinken?",
+"fólrht ü mêi, alstüblift. vilt ü íts drínken",
+"Siga-me, por favor. Deseja beber alguma coisa?"
+],
+[
+"Ana",
+"Hoe groot is de living?",
+"hu rhrôt is de líving",
+"Qual é o tamanho da sala?"
+],
+[
+"Makelaar",
+"Ongeveer twintig vierkante meter.",
+"onrhevêer tuíntirh vírkante mêter",
+"Cerca de vinte metros quadrados."
+],
+[
+"Ana",
+"Dank je wel voor de uitnodiging.",
+"dank iê vél vôr de êutnôdirhing",
+"Obrigada pelo convite."
+],
+[
+"Peeters",
+"Wil je iets drinken? Koffie, thee, een glas wijn?",
+"uil iê íts drínken? kófi, tê, en rhlas uéin",
+"Queres beber alguma coisa? Café, chá, um copo de vinho?"
+],
+[
+"Ana",
+"Ja, het is zonnig, maar morgen regent het.",
+"iá, het is zónirh, mar mórrhen rêrhent het",
+"Sim, está sol, mas amanhã chove."
+],
+[
+"Jan",
+"Echt? Dan nemen wij een paraplu mee.",
+"erht? dan nêmen uêi en paraplü mê",
+"A sério? Então levamos um guarda-chuva."
+],
+[
+"Medewerker",
+"Kunt u uw klantnummer geven?",
+"kunt ü üu klántnúmer rhêven",
+"Pode dar o seu número de cliente?"
+],
+[
+"Ana",
+"Het nummer is vier, zeven, negen.",
+"het númer is vír, zêven, nêrhen",
+"O número é quatro, sete, nove."
+]
+],
+"notas": [
+"Revê as notas das lições 22 a 27.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 29,
+"t": "Bij de bank",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik wil graag een rekening openen.",
+"rhudemórrhen, ik uil rhrarh en rêkening ôpenen",
+"Bom dia, queria abrir uma conta."
+],
+[
+"Bediende",
+"Heeft u uw identiteitskaart bij u?",
+"hêft ü üu idéntiteitskart bêi ü",
+"Tem consigo o seu cartão de identidade?"
+],
+[
+"Ana",
+"Ja, hier is hij.",
+"iá, hír is hêi",
+"Sim, aqui está."
+],
+[
+"Bediende",
+"Dank u. Wilt u ook een bankkaart?",
+"dank ü. vilt ü ôk en bánkkart",
+"Obrigado. Quer também um cartão bancário?"
+]
+],
+"notas": [
+"“Een rekening openen” = abrir uma conta.",
+"“Identiteitskaart” = cartão de identidade (palavra composta).",
+"“Bij u” = consigo (formal)."
+]
+},
+{
+"n": 30,
+"t": "Een pakje versturen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil dit pakje naar Portugal sturen.",
+"ik uil dit pákje nár pórtugal stüren",
+"Quero enviar esta encomenda para Portugal."
+],
+[
+"Loket",
+"Wilt u het aangetekend versturen?",
+"vilt ü het ánrhetêkent fersturen",
+"Quer enviá-la registada?"
+],
+[
+"Ana",
+"Nee, gewoon, alstublieft. Hoeveel kost het?",
+"né, rhevôn, alstüblift. huvêl kost het",
+"Não, normal, por favor. Quanto custa?"
+],
+[
+"Loket",
+"Dat is twaalf euro.",
+"dat is tuálf êuro",
+"São doze euros."
+]
+],
+"notas": [
+"“Pakje / pakket” = encomenda; “aangetekend” = registado.",
+"“Gewoon” = normal / simples.",
+"“Sturen / versturen” = enviar."
+]
+},
+{
+"n": 31,
+"t": "Inchecken in het hotel",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedenavond, ik heb een kamer gereserveerd.",
+"rhudenávont, ik hep en kámer rhereservêrt",
+"Boa noite, reservei um quarto."
+],
+[
+"Receptie",
+"Op welke naam?",
+"op uélke nám",
+"Em que nome?"
+],
+[
+"Ana",
+"Op naam van Ana Silva. Voor twee nachten.",
+"op nám fan ána sílva. vôr tvê náchten",
+"Em nome de Ana Silva. Para duas noites."
+],
+[
+"Receptie",
+"Kamer vijf. Het ontbijt is van zeven tot tien.",
+"kámer veif. het ontbéit is fan zêven tot tín",
+"Quarto cinco. O pequeno-almoço é das sete às dez."
+]
+],
+"notas": [
+"“Een kamer reserveren” = reservar um quarto.",
+"“Voor twee nachten” = para duas noites.",
+"“Van … tot …” = de … até …"
+]
+},
+{
+"n": 32,
+"t": "Een klacht",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, mijn verwarming werkt niet.",
+"pardón, mein ferváming uerkt nit",
+"Desculpe, o meu aquecimento não funciona."
+],
+[
+"Receptie",
+"Dat spijt mij. Ik stuur iemand naar uw kamer.",
+"dat speit mêi. ik stür ímant nár üu kámer",
+"Lamento. Mando alguém ao seu quarto."
+],
+[
+"Ana",
+"Hoe lang duurt dat?",
+"hu lang dürt dat",
+"Quanto tempo demora?"
+],
+[
+"Receptie",
+"Ongeveer tien minuten.",
+"onrhevêer tín minüten",
+"Cerca de dez minutos."
+]
+],
+"notas": [
+"“Dat spijt mij” = lamento (formal).",
+"“Werkt niet” = não funciona.",
+"“Hoe lang duurt het?” = Quanto tempo demora?"
+]
+},
+{
+"n": 33,
+"t": "Een sollicitatie",
+"tipo": "nova",
+"l": [
+[
+"Interviewer",
+"Waarom wilt u bij ons werken?",
+"uárom vilt ü bêi ons uérken",
+"Porque quer trabalhar connosco?"
+],
+[
+"Ana",
+"Ik zoek een nieuwe uitdaging.",
+"ik zôk en níue êutdaging",
+"Procuro um novo desafio."
+],
+[
+"Interviewer",
+"Hoeveel jaar ervaring heeft u?",
+"huvêl iár ervárring hêft ü",
+"Quantos anos de experiência tem?"
+],
+[
+"Ana",
+"Ik heb vijf jaar ervaring.",
+"ik hep veif iár ervárring",
+"Tenho cinco anos de experiência."
+]
+],
+"notas": [
+"“Uitdaging” = desafio; “ervaring” = experiência.",
+"“Hoeveel jaar…?” = Quantos anos…?",
+"Na pergunta com “u” o verbo vem primeiro: heeft u…?"
+]
+},
+{
+"n": 34,
+"t": "De buren",
+"tipo": "nova",
+"l": [
+[
+"Mevrouw Peeters",
+"Goedendag! Bent u de nieuwe buurvrouw?",
+"rhudendárh! bent ü de níue búrvrau",
+"Bom dia! É a nova vizinha?"
+],
+[
+"Ana",
+"Ja, ik ben Ana. Ik woon sinds gisteren hier.",
+"iá, ik ben ána. ik uôn sints rhísteren hír",
+"Sim, sou a Ana. Moro aqui desde ontem."
+],
+[
+"Mevrouw Peeters",
+"Welkom! Als u iets nodig hebt, zegt u het maar.",
+"uélkom! als ü íts nôdirh hept, zerht ü het mar",
+"Bem-vinda! Se precisar de alguma coisa, diga."
+],
+[
+"Ana",
+"Dank u wel, dat is erg vriendelijk.",
+"dank ü vél, dat is erh vríndelek",
+"Muito obrigada, é muito simpático da sua parte."
+]
+],
+"notas": [
+"“Buurvrouw / buurman” = vizinha / vizinho.",
+"“Sinds gisteren” = desde ontem.",
+"“Zegt u het maar” = diga-me (simpático e muito comum)."
+]
+},
+{
+"n": 35,
+"t": "Revisão (lições 29–34)",
+"tipo": "revisao",
+"l": [
+[
+"Bediende",
+"Heeft u uw identiteitskaart bij u?",
+"hêft ü üu idéntiteitskart bêi ü",
+"Tem consigo o seu cartão de identidade?"
+],
+[
+"Ana",
+"Ja, hier is hij.",
+"iá, hír is hêi",
+"Sim, aqui está."
+],
+[
+"Loket",
+"Wilt u het aangetekend versturen?",
+"vilt ü het ánrhetêkent fersturen",
+"Quer enviá-la registada?"
+],
+[
+"Ana",
+"Nee, gewoon, alstublieft. Hoeveel kost het?",
+"né, rhevôn, alstüblift. huvêl kost het",
+"Não, normal, por favor. Quanto custa?"
+],
+[
+"Receptie",
+"Op welke naam?",
+"op uélke nám",
+"Em que nome?"
+],
+[
+"Ana",
+"Op naam van Ana Silva. Voor twee nachten.",
+"op nám fan ána sílva. vôr tvê náchten",
+"Em nome de Ana Silva. Para duas noites."
+],
+[
+"Receptie",
+"Dat spijt mij. Ik stuur iemand naar uw kamer.",
+"dat speit mêi. ik stür ímant nár üu kámer",
+"Lamento. Mando alguém ao seu quarto."
+],
+[
+"Ana",
+"Hoe lang duurt dat?",
+"hu lang dürt dat",
+"Quanto tempo demora?"
+],
+[
+"Ana",
+"Ik zoek een nieuwe uitdaging.",
+"ik zôk en níue êutdaging",
+"Procuro um novo desafio."
+],
+[
+"Interviewer",
+"Hoeveel jaar ervaring heeft u?",
+"huvêl iár ervárring hêft ü",
+"Quantos anos de experiência tem?"
+],
+[
+"Ana",
+"Ja, ik ben Ana. Ik woon sinds gisteren hier.",
+"iá, ik ben ána. ik uôn sints rhísteren hír",
+"Sim, sou a Ana. Moro aqui desde ontem."
+],
+[
+"Mevrouw Peeters",
+"Welkom! Als u iets nodig hebt, zegt u het maar.",
+"uélkom! als ü íts nôdirh hept, zerht ü het mar",
+"Bem-vinda! Se precisar de alguma coisa, diga."
+]
+],
+"notas": [
+"Revê as notas das lições 29 a 34.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 36,
+"t": "Bij de kapper",
+"tipo": "nova",
+"l": [
+[
+"Kapper",
+"Goedemiddag, wat kan ik voor u doen?",
+"rhudemídarh, uat kan ik vôr ü dun",
+"Boa tarde, o que posso fazer por si?"
+],
+[
+"Ana",
+"Ik wil mijn haar laten knippen.",
+"ik uil mein har láten knípen",
+"Quero cortar o cabelo."
+],
+[
+"Kapper",
+"Niet te kort?",
+"nit te kort",
+"Não muito curto?"
+],
+[
+"Ana",
+"Nee, alleen de punten, alstublieft.",
+"né, alên de púnten, alstüblift",
+"Não, só as pontas, por favor."
+]
+],
+"notas": [
+"“Laten knippen” = mandar cortar (outra pessoa corta o meu cabelo).",
+"“Wat kan ik voor u doen?” = O que posso fazer por si?",
+"“De punten” = as pontas."
+]
+},
+{
+"n": 37,
+"t": "Een taxi nemen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedenavond, naar het vliegveld, alstublieft.",
+"rhudenávont, nár het vlírhvelt, alstüblift",
+"Boa noite, para o aeroporto, por favor."
+],
+[
+"Taxichauffeur",
+"Natuurlijk. Hebt u veel bagage?",
+"natürlek. hept ü vêl bará(j)e",
+"Claro. Tem muita bagagem?"
+],
+[
+"Ana",
+"Eén koffer en een rugzak.",
+"ên kófer en en rúrhzak",
+"Uma mala e uma mochila."
+],
+[
+"Taxichauffeur",
+"We zijn er over twintig minuten.",
+"uê zéin er ôver tuíntirh minüten",
+"Chegamos dentro de vinte minutos."
+]
+],
+"notas": [
+"“Het vliegveld” = o aeroporto (“de luchthaven” também se usa).",
+"“Eén koffer” = uma mala (com acento em “één” quando é número).",
+"“We zijn er” = estamos lá / chegámos."
+]
+},
+{
+"n": 38,
+"t": "Bij de apotheek",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik heb iets nodig tegen keelpijn.",
+"rhudemórrhen, ik hep íts nôdirh têrhen kêlpein",
+"Bom dia, preciso de algo para a dor de garganta."
+],
+[
+"Apotheker",
+"Heeft u een recept?",
+"hêft ü en resépt",
+"Tem receita?"
+],
+[
+"Ana",
+"Nee, ik heb geen recept.",
+"né, ik hep rhên resépt",
+"Não, não tenho receita."
+],
+[
+"Apotheker",
+"Dan raad ik deze tabletten aan.",
+"dan rat ik dêze tablétten án",
+"Então recomendo estes comprimidos."
+]
+],
+"notas": [
+"“Iets tegen …” = algo para / contra…",
+"“Keelpijn” = dor de garganta (keel + pijn).",
+"“Aanraden” = recomendar (verbo separável: ik raad aan)."
+]
+},
+{
+"n": 39,
+"t": "Een cadeau kopen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik zoek een cadeau voor mijn vriendin.",
+"ik zôk en kadô vôr mein vríndin",
+"Procuro um presente para a minha amiga."
+],
+[
+"Verkoper",
+"Hoeveel mag het kosten?",
+"huvêl mar het kósten",
+"Quanto pode custar?"
+],
+[
+"Ana",
+"Ongeveer twintig euro.",
+"onrhevêer tuíntirh êuro",
+"Cerca de vinte euros."
+],
+[
+"Verkoper",
+"Dan heb ik een mooie sjaal.",
+"dan hep ik en môie xál",
+"Então tenho um lenço bonito."
+]
+],
+"notas": [
+"“Een cadeau voor …” = um presente para…",
+"“Hoeveel mag het kosten?” = Quanto pode custar? (orçamento)",
+"“Sjaal” = cachecol / lenço de pescoço."
+]
+},
+{
+"n": 40,
+"t": "Op het vliegveld",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, waar kan ik inchecken?",
+"pardón, uár kan ik íntjeken",
+"Desculpe, onde posso fazer o check-in?"
+],
+[
+"Medewerker",
+"Aan balie twaalf. Heeft u uw paspoort bij u?",
+"ân báli tuálf. hêft ü üu páspôrt bêi ü",
+"No balcão doze. Tem o passaporte consigo?"
+],
+[
+"Ana",
+"Ja, en mijn instapkaart ook.",
+"iá, en mein ínstapkart ôk",
+"Sim, e o meu cartão de embarque também."
+],
+[
+"Medewerker",
+"Perfect. Goede reis!",
+"perfékt. rhúde rêis",
+"Perfeito. Boa viagem!"
+]
+],
+"notas": [
+"“Inchecken” = fazer o check-in.",
+"“Balie” = balcão.",
+"“Goede reis!” = Boa viagem!"
+]
+},
+{
+"n": 41,
+"t": "Een afspraak afzeggen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik moet mijn afspraak helaas afzeggen.",
+"rhudemórrhen, ik mut mein afsprák hêlás áfzérhen",
+"Bom dia, infelizmente tenho de cancelar a minha marcação."
+],
+[
+"Assistente",
+"Geen probleem. Wanneer past een nieuwe afspraak?",
+"rhên probleem. uanér past en níue afsprák",
+"Sem problema. Quando lhe convém uma nova marcação?"
+],
+[
+"Ana",
+"Volgende week donderdag, in de ochtend.",
+"fólrhende uêk dónderdarh, in de órhtent",
+"Na próxima quinta-feira de manhã."
+],
+[
+"Assistente",
+"Prima, ik noteer het.",
+"príma, ik notêr het",
+"Ótimo, vou anotar."
+]
+],
+"notas": [
+"“Afzeggen” = cancelar (verbo separável: ik zeg af).",
+"“Helaas” = infelizmente.",
+"“In de ochtend” = de manhã."
+]
+},
+{
+"n": 42,
+"t": "Revisão (lições 36–41)",
+"tipo": "revisao",
+"l": [
+[
+"Ana",
+"Ik wil mijn haar laten knippen.",
+"ik uil mein har láten knípen",
+"Quero cortar o cabelo."
+],
+[
+"Kapper",
+"Niet te kort?",
+"nit te kort",
+"Não muito curto?"
+],
+[
+"Taxichauffeur",
+"Natuurlijk. Hebt u veel bagage?",
+"natürlek. hept ü vêl bará(j)e",
+"Claro. Tem muita bagagem?"
+],
+[
+"Ana",
+"Eén koffer en een rugzak.",
+"ên kófer en en rúrhzak",
+"Uma mala e uma mochila."
+],
+[
+"Apotheker",
+"Heeft u een recept?",
+"hêft ü en resépt",
+"Tem receita?"
+],
+[
+"Ana",
+"Nee, ik heb geen recept.",
+"né, ik hep rhên resépt",
+"Não, não tenho receita."
+],
+[
+"Verkoper",
+"Hoeveel mag het kosten?",
+"huvêl mar het kósten",
+"Quanto pode custar?"
+],
+[
+"Ana",
+"Ongeveer twintig euro.",
+"onrhevêer tuíntirh êuro",
+"Cerca de vinte euros."
+],
+[
+"Medewerker",
+"Aan balie twaalf. Heeft u uw paspoort bij u?",
+"ân báli tuálf. hêft ü üu páspôrt bêi ü",
+"No balcão doze. Tem o passaporte consigo?"
+],
+[
+"Ana",
+"Ja, en mijn instapkaart ook.",
+"iá, en mein ínstapkart ôk",
+"Sim, e o meu cartão de embarque também."
+],
+[
+"Assistente",
+"Geen probleem. Wanneer past een nieuwe afspraak?",
+"rhên probleem. uanér past en níue afsprák",
+"Sem problema. Quando lhe convém uma nova marcação?"
+],
+[
+"Ana",
+"Volgende week donderdag, in de ochtend.",
+"fólrhende uêk dónderdarh, in de órhtent",
+"Na próxima quinta-feira de manhã."
+]
+],
+"notas": [
+"Revê as notas das lições 36 a 41.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 43,
+"t": "Op de markt",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, wat kosten de tomaten?",
+"rhudemórrhen, uat kósten de tomáten",
+"Bom dia, quanto custam os tomates?"
+],
+[
+"Marktkoopman",
+"Twee euro per kilo.",
+"tvê êuro per kílo",
+"Dois euros o quilo."
+],
+[
+"Ana",
+"Dan neem ik een kilo, alstublieft.",
+"dan nêm ik en kílo, alstüblift",
+"Então levo um quilo, por favor."
+],
+[
+"Marktkoopman",
+"Alstublieft. Nog iets anders?",
+"alstüblift. norh íts ánders",
+"Aqui tem. Mais alguma coisa?"
+]
+],
+"notas": [
+"“Wat kosten…?” = Quanto custam…? (plural: kosten).",
+"“Per kilo” = ao quilo.",
+"“Nog iets anders?” = Mais alguma coisa?"
+]
+},
+{
+"n": 44,
+"t": "Een verhuizing",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wanneer verhuis je?",
+"uanér ferhêus iê",
+"Quando te mudas?"
+],
+[
+"Ana",
+"Volgende maand, naar een groter huis.",
+"fólrhende mant, nár en rhrôter hêus",
+"No próximo mês, para uma casa maior."
+],
+[
+"Jan",
+"Kan ik helpen met de dozen?",
+"kan ik hélpen met de dôzen",
+"Posso ajudar com as caixas?"
+],
+[
+"Ana",
+"Graag! Dat is erg lief van je.",
+"rhrarh! dat is erh lif fan iê",
+"Com gosto! É muito querido da tua parte."
+]
+],
+"notas": [
+"“Groter” = maior (comparativo: groot → groter).",
+"“De dozen” = as caixas (plural de “de doos”).",
+"“Lief van je” = querido da tua parte."
+]
+},
+{
+"n": 45,
+"t": "Een verjaardagsfeestje",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Gefeliciteerd met je verjaardag!",
+"rhefelisitêrt met iê ferráhrdarh",
+"Parabéns pelo teu aniversário!"
+],
+[
+"Peeters",
+"Dank je wel! Kom binnen en neem een stuk taart.",
+"dank iê vél! kom bínen en nêm en stuk tart",
+"Obrigado! Entra e come um pedaço de bolo."
+],
+[
+"Ana",
+"Hier is een klein cadeautje voor jou.",
+"hír is en klein kadôtie vôr iáu",
+"Aqui tens um pequeno presente."
+],
+[
+"Peeters",
+"Wat aardig van je!",
+"uat ardirh fan iê",
+"Que simpático da tua parte!"
+]
+],
+"notas": [
+"“Gefeliciteerd met…” = parabéns por / pelo…",
+"“Een stuk taart” = um pedaço de bolo.",
+"“Cadeautje” = presentinho (diminutivo -tje)."
+]
+},
+{
+"n": 46,
+"t": "Bij de huisarts",
+"tipo": "nova",
+"l": [
+[
+"Dokter",
+"Hoe gaat het nu met u?",
+"hu rhát het nü met ü",
+"Como está agora?"
+],
+[
+"Ana",
+"Het gaat beter, dank u.",
+"het rhát bêter, dank ü",
+"Estou melhor, obrigada."
+],
+[
+"Dokter",
+"Dan hoeft u geen medicijnen meer te nemen.",
+"dan huft ü rhên medisêinen mêr te nêmen",
+"Então já não precisa de tomar mais medicamentos."
+],
+[
+"Ana",
+"Fijn, dank u wel, dokter.",
+"féin, dank ü vél, dókter",
+"Que bom, muito obrigada, doutor."
+]
+],
+"notas": [
+"“Beter” = melhor (comparativo de goed).",
+"“Hoeft u … te …?” = precisa de…? “Geen … meer” = já não… mais.",
+"“Medicijnen” = medicamentos (plural)."
+]
+},
+{
+"n": 47,
+"t": "Op het terras",
+"tipo": "nova",
+"l": [
+[
+"Ober",
+"Wat mag het zijn?",
+"uat mar het zéin",
+"O que vai ser?"
+],
+[
+"Ana",
+"Twee koffie en een stuk appeltaart, alstublieft.",
+"tvê kófi en en stuk ápeltart, alstüblift",
+"Dois cafés e um pedaço de tarte de maçã, por favor."
+],
+[
+"Ober",
+"Met slagroom?",
+"met slárhrôm",
+"Com natas?"
+],
+[
+"Ana",
+"Ja, graag!",
+"iá, rhrarh",
+"Sim, com gosto!"
+]
+],
+"notas": [
+"“Wat mag het zijn?” = O que vai ser? (muito usado ao pedir)",
+"“Twee koffie” = dois cafés (ao pedir, o plural pode ficar no singular).",
+"“Met slagroom” = com natas batidas."
+]
+},
+{
+"n": 48,
+"t": "Afscheid",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Het was een fijne dag. Tot ziens, Ana!",
+"het uas en féine darh. tot zíns, ána",
+"Foi um dia agradável. Até à vista, Ana!"
+],
+[
+"Ana",
+"Tot ziens, Jan! Bedankt voor alles.",
+"tot zíns, ian! bedánkt vôr áles",
+"Até à vista, Jan! Obrigada por tudo."
+],
+[
+"Jan",
+"Graag gedaan. Tot volgende week!",
+"rhrarh rhedán. tot fólrhende uêk",
+"De nada. Até à próxima semana!"
+],
+[
+"Ana",
+"Tot volgende week! Dag!",
+"tot fólrhende uêk! darh",
+"Até à próxima semana! Adeus!"
+]
+],
+"notas": [
+"“Het was…” = foi / era (passado de “zijn”).",
+"“Bedankt voor alles” = obrigada por tudo.",
+"“Tot volgende week” = até à próxima semana."
+]
+},
+{
+"n": 49,
+"t": "Revisão (lições 43–48)",
+"tipo": "revisao",
+"l": [
+[
+"Marktkoopman",
+"Twee euro per kilo.",
+"tvê êuro per kílo",
+"Dois euros o quilo."
+],
+[
+"Ana",
+"Dan neem ik een kilo, alstublieft.",
+"dan nêm ik en kílo, alstüblift",
+"Então levo um quilo, por favor."
+],
+[
+"Ana",
+"Volgende maand, naar een groter huis.",
+"fólrhende mant, nár en rhrôter hêus",
+"No próximo mês, para uma casa maior."
+],
+[
+"Jan",
+"Kan ik helpen met de dozen?",
+"kan ik hélpen met de dôzen",
+"Posso ajudar com as caixas?"
+],
+[
+"Peeters",
+"Dank je wel! Kom binnen en neem een stuk taart.",
+"dank iê vél! kom bínen en nêm en stuk tart",
+"Obrigado! Entra e come um pedaço de bolo."
+],
+[
+"Ana",
+"Hier is een klein cadeautje voor jou.",
+"hír is en klein kadôtie vôr iáu",
+"Aqui tens um pequeno presente."
+],
+[
+"Ana",
+"Het gaat beter, dank u.",
+"het rhát bêter, dank ü",
+"Estou melhor, obrigada."
+],
+[
+"Dokter",
+"Dan hoeft u geen medicijnen meer te nemen.",
+"dan huft ü rhên medisêinen mêr te nêmen",
+"Então já não precisa de tomar mais medicamentos."
+],
+[
+"Ana",
+"Twee koffie en een stuk appeltaart, alstublieft.",
+"tvê kófi en en stuk ápeltart, alstüblift",
+"Dois cafés e um pedaço de tarte de maçã, por favor."
+],
+[
+"Ober",
+"Met slagroom?",
+"met slárhrôm",
+"Com natas?"
+],
+[
+"Ana",
+"Tot ziens, Jan! Bedankt voor alles.",
+"tot zíns, ian! bedánkt vôr áles",
+"Até à vista, Jan! Obrigada por tudo."
+],
+[
+"Jan",
+"Graag gedaan. Tot volgende week!",
+"rhrarh rhedán. tot fólrhende uêk",
+"De nada. Até à próxima semana!"
+]
+],
+"notas": [
+"Revê as notas das lições 43 a 48.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 50,
+"t": "In de bibliotheek",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, ik wil graag een boek lenen.",
+"rhudemídarh, ik uil rhrarh en buk lênen",
+"Boa tarde, queria requisitar um livro."
+],
+[
+"Bibliothecaris",
+"Heeft u een lidkaart?",
+"hêft ü en lítkart",
+"Tem cartão de sócio?"
+],
+[
+"Ana",
+"Nee, nog niet. Kan ik er een aanvragen?",
+"né, norh nit. kan ik er en ánvrárhen",
+"Não, ainda não. Posso pedir um?"
+],
+[
+"Bibliothecaris",
+"Ja, vul dit formulier in.",
+"iá, vul dit formülír in",
+"Sim, preencha este formulário."
+]
+],
+"notas": [
+"“Lenen” = pedir emprestado / requisitar.",
+"“Lidkaart” = cartão de sócio.",
+"“Invullen” = preencher (separável: vul in)."
+]
+},
+{
+"n": 51,
+"t": "Aangifte doen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedendag, ik wil aangifte doen van diefstal.",
+"rhudendárh, ik uil ánrhifte dun fan difstál",
+"Bom dia, quero apresentar queixa de roubo."
+],
+[
+"Agent",
+"Wat is er gestolen?",
+"uat is er rhestôlen",
+"O que foi roubado?"
+],
+[
+"Ana",
+"Mijn portemonnee en mijn telefoon.",
+"mein portemoné en mein telefôn",
+"A minha carteira e o meu telemóvel."
+],
+[
+"Agent",
+"Wanneer is dat gebeurd?",
+"uanér is dat rhebêurd",
+"Quando aconteceu?"
+]
+],
+"notas": [
+"“Aangifte doen” = apresentar queixa.",
+"“Gestolen” = roubado (particípio de stelen).",
+"“Gebeurd” = acontecido (particípio de gebeuren)."
+]
+},
+{
+"n": 52,
+"t": "Internet en wifi",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, werkt de wifi hier?",
+"pardón, uerkt de uáifai hír",
+"Desculpe, o wi-fi funciona aqui?"
+],
+[
+"Medewerker",
+"Ja, het wachtwoord staat op de kaart.",
+"iá, het uárhtuort stát op de kart",
+"Sim, a palavra-passe está no cartão."
+],
+[
+"Ana",
+"Dank u. De verbinding is wel langzaam.",
+"dank ü. de ferbínding is uel lángzam",
+"Obrigada. A ligação é lenta, no entanto."
+],
+[
+"Medewerker",
+"Probeer het nog eens.",
+"probêr het norh êns",
+"Tente outra vez."
+]
+],
+"notas": [
+"“Het wachtwoord” = a palavra-passe.",
+"“Wel” dá ênfase: de verbinding is wel langzaam = a ligação é lenta, sim.",
+"“Nog eens” = mais uma vez."
+]
+},
+{
+"n": 53,
+"t": "Sporten",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Sport je graag?",
+"sport iê rhrarh",
+"Gostas de fazer desporto?"
+],
+[
+"Ana",
+"Ja, ik ga twee keer per week zwemmen.",
+"iá, ik rhá tvê kêr per uêk zuémen",
+"Sim, vou nadar duas vezes por semana."
+],
+[
+"Jan",
+"Leuk! Ik fiets elke ochtend naar mijn werk.",
+"lêuk! ik fits élke órhtent nár mein uerk",
+"Que giro! Eu ando de bicicleta todas as manhãs para o trabalho."
+],
+[
+"Ana",
+"Dat is gezond.",
+"dat is rhezónt",
+"Isso é saudável."
+]
+],
+"notas": [
+"“Twee keer per week” = duas vezes por semana.",
+"“Zwemmen / fietsen” = nadar / andar de bicicleta.",
+"“Elke ochtend” = todas as manhãs."
+]
+},
+{
+"n": 54,
+"t": "In het museum",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Twee kaartjes, alstublieft. Is er een gids?",
+"tvê kártjes, alstüblift. is er en rhids",
+"Dois bilhetes, por favor. Há guia?"
+],
+[
+"Medewerker",
+"Ja, de rondleiding begint om twee uur.",
+"iá, de róndlêiding berhínt om tvê ür",
+"Sim, a visita guiada começa às duas."
+],
+[
+"Ana",
+"Mogen wij foto’s maken?",
+"môrhen uêi fôtos máken",
+"Podemos tirar fotografias?"
+],
+[
+"Medewerker",
+"Ja, maar zonder flits.",
+"iá, mar zónder flits",
+"Sim, mas sem flash."
+]
+],
+"notas": [
+"“Mogen wij…?” = Podemos…? (permissão)",
+"“Rondleiding” = visita guiada.",
+"“Zonder flits” = sem flash."
+]
+},
+{
+"n": 55,
+"t": "Vakantieplannen",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Waar ga je op vakantie?",
+"uár rhá iê op vakánsi",
+"Para onde vais de férias?"
+],
+[
+"Ana",
+"Naar Portugal, naar mijn familie.",
+"nár pórtugal, nár mein famíli",
+"Para Portugal, ter com a minha família."
+],
+[
+"Jan",
+"Hoe lang blijf je daar?",
+"hu lang bléif iê dár",
+"Quanto tempo ficas lá?"
+],
+[
+"Ana",
+"Twee weken. Ik kijk er al naar uit!",
+"tvê uêken. ik kéik er al nár êut",
+"Duas semanas. Já estou ansiosa!"
+]
+],
+"notas": [
+"“Op vakantie gaan” = ir de férias.",
+"“Hoe lang…?” = Quanto tempo…?",
+"“Ernaar uitkijken” = estar ansioso por (ik kijk er naar uit)."
+]
+},
+{
+"n": 56,
+"t": "Revisão (lições 50–55)",
+"tipo": "revisao",
+"l": [
+[
+"Bibliothecaris",
+"Heeft u een lidkaart?",
+"hêft ü en lítkart",
+"Tem cartão de sócio?"
+],
+[
+"Ana",
+"Nee, nog niet. Kan ik er een aanvragen?",
+"né, norh nit. kan ik er en ánvrárhen",
+"Não, ainda não. Posso pedir um?"
+],
+[
+"Agent",
+"Wat is er gestolen?",
+"uat is er rhestôlen",
+"O que foi roubado?"
+],
+[
+"Ana",
+"Mijn portemonnee en mijn telefoon.",
+"mein portemoné en mein telefôn",
+"A minha carteira e o meu telemóvel."
+],
+[
+"Medewerker",
+"Ja, het wachtwoord staat op de kaart.",
+"iá, het uárhtuort stát op de kart",
+"Sim, a palavra-passe está no cartão."
+],
+[
+"Ana",
+"Dank u. De verbinding is wel langzaam.",
+"dank ü. de ferbínding is uel lángzam",
+"Obrigada. A ligação é lenta, no entanto."
+],
+[
+"Ana",
+"Ja, ik ga twee keer per week zwemmen.",
+"iá, ik rhá tvê kêr per uêk zuémen",
+"Sim, vou nadar duas vezes por semana."
+],
+[
+"Jan",
+"Leuk! Ik fiets elke ochtend naar mijn werk.",
+"lêuk! ik fits élke órhtent nár mein uerk",
+"Que giro! Eu ando de bicicleta todas as manhãs para o trabalho."
+],
+[
+"Medewerker",
+"Ja, de rondleiding begint om twee uur.",
+"iá, de róndlêiding berhínt om tvê ür",
+"Sim, a visita guiada começa às duas."
+],
+[
+"Ana",
+"Mogen wij foto’s maken?",
+"môrhen uêi fôtos máken",
+"Podemos tirar fotografias?"
+],
+[
+"Ana",
+"Naar Portugal, naar mijn familie.",
+"nár pórtugal, nár mein famíli",
+"Para Portugal, ter com a minha família."
+],
+[
+"Jan",
+"Hoe lang blijf je daar?",
+"hu lang bléif iê dár",
+"Quanto tempo ficas lá?"
+]
+],
+"notas": [
+"Revê as notas das lições 50 a 55.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 57,
+"t": "Een kamer huren",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, ik bel over de kamer in de advertentie.",
+"rhudemídarh, ik bel ôver de kámer in de advertênsi",
+"Boa tarde, ligo por causa do quarto do anúncio."
+],
+[
+"Verhuurder",
+"Die is nog vrij. Wilt u hem komen bekijken?",
+"di is norh vrêi. vilt ü hem kômen bekéiken",
+"Ainda está livre. Quer vir vê-lo?"
+],
+[
+"Ana",
+"Graag. Wat is de huurprijs per maand?",
+"rhrarh. uat is de húrprêis per mant",
+"Com gosto. Qual é a renda por mês?"
+],
+[
+"Verhuurder",
+"Vierhonderd euro, alles inbegrepen.",
+"vírhóndert êuro, áles ínberhrêpen",
+"Quatrocentos euros, tudo incluído."
+]
+],
+"notas": [
+"“De advertentie” = o anúncio.",
+"“Hem” = ele (aqui, o quarto): hem bekijken = vê-lo.",
+"“Alles inbegrepen” = tudo incluído."
+]
+},
+{
+"n": 58,
+"t": "Bij de garage",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, mijn auto start niet.",
+"rhudemórrhen, mein áuto start nit",
+"Bom dia, o meu carro não arranca."
+],
+[
+"Monteur",
+"Ik kijk er even naar. Wanneer reed u voor het laatst?",
+"ik kéik er êven nár. uanér rêt ü vôr het látst",
+"Vou dar uma vista de olhos. Quando conduziu pela última vez?"
+],
+[
+"Ana",
+"Gisteren. Toen deed hij het nog.",
+"rhísteren. tun dêt hêi het norh",
+"Ontem. Nessa altura ainda funcionava."
+],
+[
+"Monteur",
+"Het is waarschijnlijk de accu.",
+"het is uarsrrhéinlek de áku",
+"Provavelmente é a bateria."
+]
+],
+"notas": [
+"“Starten” = arrancar; “de accu” = a bateria do carro.",
+"“Reed” = conduziu (passado de rijden).",
+"“Het doet het nog” = ainda funciona."
+]
+},
+{
+"n": 59,
+"t": "Bij de tandarts",
+"tipo": "nova",
+"l": [
+[
+"Tandarts",
+"Wat zijn uw klachten?",
+"uat zéin üu klárhten",
+"Quais são as suas queixas?"
+],
+[
+"Ana",
+"Ik heb pijn aan mijn kies.",
+"ik hep pein ân mein kis",
+"Tenho dor num dente molar."
+],
+[
+"Tandarts",
+"Doe uw mond maar open.",
+"du üu mont mar ôpen",
+"Abra a boca, por favor."
+],
+[
+"Tandarts",
+"Ik zie het. We moeten hem vullen.",
+"ik zi het. uê múten hem vúlen",
+"Estou a ver. Temos de o obturar."
+]
+],
+"notas": [
+"“Kies” = dente molar; “tand” = dente.",
+"“Maar” suaviza a ordem: doe uw mond maar open.",
+"“Vullen” = obturar / encher."
+]
+},
+{
+"n": 60,
+"t": "Op school",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik wil graag met de leerkracht praten.",
+"rhudemórrhen, ik uil rhrarh met de lêrkracht práten",
+"Bom dia, queria falar com o professor."
+],
+[
+"Secretaresse",
+"Gaat het om uw zoon?",
+"rhát het om üu zôn",
+"Trata-se do seu filho?"
+],
+[
+"Ana",
+"Ja, hij heeft moeite met lezen.",
+"iá, hêi hêft múite met lêzen",
+"Sim, ele tem dificuldade em ler."
+],
+[
+"Secretaresse",
+"Ik maak een afspraak voor u.",
+"ik mák en afsprák vôr ü",
+"Marco-lhe uma reunião."
+]
+],
+"notas": [
+"“Leerkracht” = professor (muito usado na Flandres).",
+"“Moeite hebben met…” = ter dificuldade em…",
+"“Een afspraak maken” = marcar um encontro / consulta."
+]
+},
+{
+"n": 61,
+"t": "Koken",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wat ga je koken vanavond?",
+"uat rhá iê kôken vanávont",
+"O que vais cozinhar esta noite?"
+],
+[
+"Ana",
+"Soep met groenten en een stukje vis.",
+"sup met rhrúnten en en stúkje vis",
+"Sopa de legumes e um pedacinho de peixe."
+],
+[
+"Jan",
+"Lekker! Heb je alle ingrediënten?",
+"léker! hep iê ále inrhrediénten",
+"Delicioso! Tens todos os ingredientes?"
+],
+[
+"Ana",
+"Bijna. Ik moet nog ui kopen.",
+"béina. ik mut norh êu kôpen",
+"Quase. Ainda tenho de comprar cebola."
+]
+],
+"notas": [
+"“Een stukje vis” = um pedacinho de peixe (diminutivo).",
+"“Alle” = todos / todas.",
+"“Ui” = cebola; “nog” = ainda."
+]
+},
+{
+"n": 62,
+"t": "Een uitnodiging afslaan",
+"tipo": "nova",
+"l": [
+[
+"Peeters",
+"Kom je zaterdag naar het feest?",
+"kom iê zátterdarh nár het fêst",
+"Vens à festa no sábado?"
+],
+[
+"Ana",
+"Helaas niet, ik moet werken.",
+"hêlás nit, ik mut uérken",
+"Infelizmente não, tenho de trabalhar."
+],
+[
+"Peeters",
+"Jammer! Misschien een andere keer.",
+"iámer! misrhín en ándere kêr",
+"Que pena! Talvez noutra altura."
+],
+[
+"Ana",
+"Zeker. Veel plezier!",
+"zêker. vêl plêzir",
+"Claro. Divirtam-se!"
+]
+],
+"notas": [
+"“Helaas niet” = infelizmente não.",
+"“Een andere keer” = noutra altura.",
+"“Veel plezier!” = divirtam-se."
+]
+},
+{
+"n": 63,
+"t": "Revisão (lições 57–62)",
+"tipo": "revisao",
+"l": [
+[
+"Verhuurder",
+"Die is nog vrij. Wilt u hem komen bekijken?",
+"di is norh vrêi. vilt ü hem kômen bekéiken",
+"Ainda está livre. Quer vir vê-lo?"
+],
+[
+"Ana",
+"Graag. Wat is de huurprijs per maand?",
+"rhrarh. uat is de húrprêis per mant",
+"Com gosto. Qual é a renda por mês?"
+],
+[
+"Monteur",
+"Ik kijk er even naar. Wanneer reed u voor het laatst?",
+"ik kéik er êven nár. uanér rêt ü vôr het látst",
+"Vou dar uma vista de olhos. Quando conduziu pela última vez?"
+],
+[
+"Ana",
+"Gisteren. Toen deed hij het nog.",
+"rhísteren. tun dêt hêi het norh",
+"Ontem. Nessa altura ainda funcionava."
+],
+[
+"Ana",
+"Ik heb pijn aan mijn kies.",
+"ik hep pein ân mein kis",
+"Tenho dor num dente molar."
+],
+[
+"Tandarts",
+"Doe uw mond maar open.",
+"du üu mont mar ôpen",
+"Abra a boca, por favor."
+],
+[
+"Secretaresse",
+"Gaat het om uw zoon?",
+"rhát het om üu zôn",
+"Trata-se do seu filho?"
+],
+[
+"Ana",
+"Ja, hij heeft moeite met lezen.",
+"iá, hêi hêft múite met lêzen",
+"Sim, ele tem dificuldade em ler."
+],
+[
+"Ana",
+"Soep met groenten en een stukje vis.",
+"sup met rhrúnten en en stúkje vis",
+"Sopa de legumes e um pedacinho de peixe."
+],
+[
+"Jan",
+"Lekker! Heb je alle ingrediënten?",
+"léker! hep iê ále inrhrediénten",
+"Delicioso! Tens todos os ingredientes?"
+],
+[
+"Ana",
+"Helaas niet, ik moet werken.",
+"hêlás nit, ik mut uérken",
+"Infelizmente não, tenho de trabalhar."
+],
+[
+"Peeters",
+"Jammer! Misschien een andere keer.",
+"iámer! misrhín en ándere kêr",
+"Que pena! Talvez noutra altura."
+]
+],
+"notas": [
+"Revê as notas das lições 57 a 62.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 64,
+"t": "Bij de kassa",
+"tipo": "nova",
+"l": [
+[
+"Kassier",
+"Goedemiddag. Heeft u een klantenkaart?",
+"rhudemídarh. hêft ü en klántenkart",
+"Boa tarde. Tem cartão de cliente?"
+],
+[
+"Ana",
+"Nee, helaas niet.",
+"né, hêlás nit",
+"Não, infelizmente não."
+],
+[
+"Kassier",
+"Wilt u een zakje? Dat kost tien cent.",
+"vilt ü en zákje? dat kost tín sent",
+"Quer um saco? Custa dez cêntimos."
+],
+[
+"Ana",
+"Nee, dank u. Ik heb mijn eigen tas.",
+"né, dank ü. ik hep mein êirhen tas",
+"Não, obrigada. Tenho o meu próprio saco."
+]
+],
+"notas": [
+"“Klantenkaart” = cartão de cliente.",
+"“Zakje” = saquinho (diminutivo de zak).",
+"“Eigen” = próprio: mijn eigen tas = o meu próprio saco."
+]
+},
+{
+"n": 65,
+"t": "Bij oma op bezoek",
+"tipo": "nova",
+"l": [
+[
+"Oma",
+"Dag lieverd! Kom binnen.",
+"darh lívert! kom bínen",
+"Olá, querida! Entra."
+],
+[
+"Ana",
+"Dag oma! Hoe gaat het met u?",
+"darh ôma! hu rhát het met ü",
+"Olá, avó! Como está?"
+],
+[
+"Oma",
+"Goed, hoor. Wil je koffie met een koekje?",
+"rhut, hôr. uil iê kófi met en kúkje",
+"Bem, sabes. Queres café com uma bolacha?"
+],
+[
+"Ana",
+"Graag, oma. Ik heb jullie gemist!",
+"rhrarh, ôma. ik hep iúli rhemíst",
+"Com gosto, avó. Tive saudades vossas!"
+]
+],
+"notas": [
+"“Lieverd” = querido/a (carinhoso).",
+"“Hoor” suaviza a frase: goed, hoor = estou bem, sabes.",
+"“Missen” = sentir a falta: ik heb jullie gemist."
+]
+},
+{
+"n": 66,
+"t": "Een reis plannen",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wanneer wil je vertrekken?",
+"uanér uil iê fertréken",
+"Quando queres partir?"
+],
+[
+"Ana",
+"Liefst vrijdag, na het werk.",
+"lífst vrêidarh, ná het uerk",
+"De preferência sexta-feira, depois do trabalho."
+],
+[
+"Jan",
+"Dan nemen we de trein van zes uur.",
+"dan nêmen uê de trein fan zés ür",
+"Então apanhamos o comboio das seis."
+],
+[
+"Ana",
+"Perfect. Ik boek de tickets vandaag nog.",
+"perfékt. ik buk de tíkets vandárh norh",
+"Perfeito. Reservo os bilhetes ainda hoje."
+]
+],
+"notas": [
+"“Liefst” = de preferência.",
+"“Van zes uur” = das seis horas.",
+"“Vandaag nog” = ainda hoje."
+]
+},
+{
+"n": 67,
+"t": "Een probleem met de buren",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedenavond, mag ik even iets zeggen?",
+"rhudenávont, mar ik êven íts zérhen",
+"Boa noite, posso dizer-lhe uma coisa?"
+],
+[
+"Buurman",
+"Natuurlijk. Wat is er aan de hand?",
+"natürlek. uat is er án de hant",
+"Claro. O que se passa?"
+],
+[
+"Ana",
+"De muziek is vrij luid na tien uur.",
+"de müzík is vrêi lêut ná tín ür",
+"A música está bastante alta depois das dez."
+],
+[
+"Buurman",
+"Sorry, dat wist ik niet. Ik zet ze zachter.",
+"sóri, dat vist ik nit. ik zet zê zárhter",
+"Desculpe, não sabia. Vou baixá-la."
+]
+],
+"notas": [
+"“Mag ik even iets zeggen?” = Posso dizer uma coisa? (educado)",
+"“Vrij” aqui = bastante (vrij luid).",
+"“Zachter” = mais baixo / mais suave (comparativo de zacht)."
+]
+},
+{
+"n": 68,
+"t": "Kerstmis",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Hoe vieren jullie Kerstmis?",
+"hu víren iúli kérstmis",
+"Como celebram o Natal?"
+],
+[
+"Jan",
+"Met de hele familie. We eten samen.",
+"met de hêle famíli. uê êten sámen",
+"Com toda a família. Comemos juntos."
+],
+[
+"Ana",
+"In Portugal doen wij dat op kerstavond.",
+"in pórtugal dun uêi dat op kérstávont",
+"Em Portugal fazemos isso na véspera de Natal."
+],
+[
+"Jan",
+"Hier is dat meestal op eerste kerstdag.",
+"hír is dat mêstal op êrste kérstdarh",
+"Aqui é geralmente no dia de Natal."
+]
+],
+"notas": [
+"“Kerstavond” = véspera de Natal; “eerste kerstdag” = dia 25.",
+"“De hele familie” = toda a família.",
+"“Meestal” = geralmente."
+]
+},
+{
+"n": 69,
+"t": "Een nieuwe baan",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Ik heb gehoord dat je een nieuwe baan hebt.",
+"ik hep rhehôrt dat iê en níue ban hept",
+"Ouvi dizer que tens um novo emprego."
+],
+[
+"Ana",
+"Ja, ik begin volgende maand.",
+"iá, ik berhín fólrhende mant",
+"Sim, começo no próximo mês."
+],
+[
+"Jan",
+"Gefeliciteerd! Waar ga je werken?",
+"rhefelisitêrt! uár rhá iê uérken",
+"Parabéns! Onde vais trabalhar?"
+],
+[
+"Ana",
+"Bij een bedrijf in Antwerpen.",
+"bêi en bedréif in ántuérpen",
+"Numa empresa em Antuérpia."
+]
+],
+"notas": [
+"“Ik heb gehoord dat…” = ouvi dizer que…",
+"“Gehoord” = ouvido (particípio de horen).",
+"“Bij een bedrijf” = numa empresa."
+]
+},
+{
+"n": 70,
+"t": "Revisão (lições 64–69)",
+"tipo": "revisao",
+"l": [
+[
+"Ana",
+"Nee, helaas niet.",
+"né, hêlás nit",
+"Não, infelizmente não."
+],
+[
+"Kassier",
+"Wilt u een zakje? Dat kost tien cent.",
+"vilt ü en zákje? dat kost tín sent",
+"Quer um saco? Custa dez cêntimos."
+],
+[
+"Ana",
+"Dag oma! Hoe gaat het met u?",
+"darh ôma! hu rhát het met ü",
+"Olá, avó! Como está?"
+],
+[
+"Oma",
+"Goed, hoor. Wil je koffie met een koekje?",
+"rhut, hôr. uil iê kófi met en kúkje",
+"Bem, sabes. Queres café com uma bolacha?"
+],
+[
+"Ana",
+"Liefst vrijdag, na het werk.",
+"lífst vrêidarh, ná het uerk",
+"De preferência sexta-feira, depois do trabalho."
+],
+[
+"Jan",
+"Dan nemen we de trein van zes uur.",
+"dan nêmen uê de trein fan zés ür",
+"Então apanhamos o comboio das seis."
+],
+[
+"Buurman",
+"Natuurlijk. Wat is er aan de hand?",
+"natürlek. uat is er án de hant",
+"Claro. O que se passa?"
+],
+[
+"Ana",
+"De muziek is vrij luid na tien uur.",
+"de müzík is vrêi lêut ná tín ür",
+"A música está bastante alta depois das dez."
+],
+[
+"Jan",
+"Met de hele familie. We eten samen.",
+"met de hêle famíli. uê êten sámen",
+"Com toda a família. Comemos juntos."
+],
+[
+"Ana",
+"In Portugal doen wij dat op kerstavond.",
+"in pórtugal dun uêi dat op kérstávont",
+"Em Portugal fazemos isso na véspera de Natal."
+],
+[
+"Ana",
+"Ja, ik begin volgende maand.",
+"iá, ik berhín fólrhende mant",
+"Sim, começo no próximo mês."
+],
+[
+"Jan",
+"Gefeliciteerd! Waar ga je werken?",
+"rhefelisitêrt! uár rhá iê uérken",
+"Parabéns! Onde vais trabalhar?"
+]
+],
+"notas": [
+"Revê as notas das lições 64 a 69.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 71,
+"t": "Gent bezoeken",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Wat moeten we zeker zien in Gent?",
+"uat múten uê zêker zin in rhent",
+"O que devemos ver sem falta em Gante?"
+],
+[
+"Jan",
+"Het Gravensteen en de Korenlei.",
+"het rhrávensten en de kôrenlei",
+"O Gravensteen e a Korenlei."
+],
+[
+"Ana",
+"Kunnen we daar te voet naartoe?",
+"kúnen uê dár te vut nártu",
+"Podemos ir lá a pé?"
+],
+[
+"Jan",
+"Ja, het centrum is niet groot.",
+"iá, het séntrum is nit rhrôt",
+"Sim, o centro não é grande."
+]
+],
+"notas": [
+"“Het Gravensteen” é o castelo dos condes de Gante.",
+"“Naartoe” = para lá.",
+"“Te voet” = a pé."
+]
+},
+{
+"n": 72,
+"t": "Een fiets kopen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik zoek een tweedehands fiets.",
+"ik zôk en tvêdehands fits",
+"Procuro uma bicicleta em segunda mão."
+],
+[
+"Verkoper",
+"Deze is in goede staat en niet duur.",
+"dêze is in rhúde stát en nit dür",
+"Esta está em bom estado e não é cara."
+],
+[
+"Ana",
+"Mag ik even een proefrit maken?",
+"mar ik êven en prúfrit máken",
+"Posso fazer um pequeno teste?"
+],
+[
+"Verkoper",
+"Natuurlijk, ga je gang.",
+"natürlek, rhá iê rhang",
+"Claro, à vontade."
+]
+],
+"notas": [
+"“Tweedehands” = em segunda mão.",
+"“In goede staat” = em bom estado.",
+"“Ga je gang” = à vontade (informal)."
+]
+},
+{
+"n": 73,
+"t": "In het ziekenhuis",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, in welke kamer ligt meneer Peeters?",
+"rhudemídarh, in uélke kámer lirht menêr pêters",
+"Boa tarde, em que quarto está o senhor Peeters?"
+],
+[
+"Balie",
+"Kamer driehonderd twaalf, op de derde verdieping.",
+"kámer drí-hóndert tuálf, op de dérde ferdíping",
+"Quarto trezentos e doze, no terceiro andar."
+],
+[
+"Ana",
+"Waar is de lift?",
+"uár is de lift",
+"Onde fica o elevador?"
+],
+[
+"Balie",
+"Rechts, achter de hoek.",
+"rerhts, árhter de huk",
+"À direita, atrás da esquina."
+]
+],
+"notas": [
+"“Verdieping” = andar.",
+"“Op de derde verdieping” = no terceiro andar.",
+"“Achter de hoek” = atrás da esquina."
+]
+},
+{
+"n": 74,
+"t": "Een brief schrijven",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Hoe begin ik een formele brief?",
+"hu berhín ik en formêle brif",
+"Como começo uma carta formal?"
+],
+[
+"Jan",
+"Met “Geachte mevrouw” of “Geachte heer”.",
+"met rheáhte mevrou of rheáhte hêr",
+"Com “Exma. Senhora” ou “Exmo. Senhor”."
+],
+[
+"Ana",
+"En hoe eindig ik?",
+"en hu éindirh ik",
+"E como termino?"
+],
+[
+"Jan",
+"Met “Met vriendelijke groet”.",
+"met met vríndelêke rhrut",
+"Com “Com os melhores cumprimentos”."
+]
+],
+"notas": [
+"Cartas formais começam com “Geachte…”.",
+"“Met vriendelijke groet” = com os melhores cumprimentos.",
+"“Eindigen” = terminar."
+]
+},
+{
+"n": 75,
+"t": "Een abonnement afsluiten",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil een abonnement voor mijn gsm.",
+"ik uil en abonemént vôr mein rhês-ês-ém",
+"Quero um plano para o meu telemóvel."
+],
+[
+"Medewerker",
+"Wilt u veel data of vooral bellen?",
+"vilt ü vêl dáta of vôral bélen",
+"Quer muitos dados ou sobretudo chamadas?"
+],
+[
+"Ana",
+"Vooral data. Wat kost dat per maand?",
+"vôral dáta. uat kost dat per mant",
+"Sobretudo dados. Quanto custa por mês?"
+],
+[
+"Medewerker",
+"Vijfentwintig euro, zonder verplichting.",
+"véifentuíntirh êuro, zónder ferplíkting",
+"Vinte e cinco euros, sem fidelização."
+]
+],
+"notas": [
+"“Gsm” = telemóvel (muito usado na Flandres).",
+"“Zonder verplichting” = sem compromisso / sem fidelização.",
+"“Vijfentwintig” = 25 (as unidades vêm antes das dezenas)."
+]
+},
+{
+"n": 76,
+"t": "Een taart bestellen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil graag een taart bestellen voor zaterdag.",
+"ik uil rhrarh en tart bestélen vôr zátterdarh",
+"Queria encomendar um bolo para sábado."
+],
+[
+"Bakker",
+"Voor hoeveel personen?",
+"vôr huvêl persônen",
+"Para quantas pessoas?"
+],
+[
+"Ana",
+"Voor tien personen, met aardbeien.",
+"vôr tín persônen, met ártbeien",
+"Para dez pessoas, com morangos."
+],
+[
+"Bakker",
+"Dat kan. U kunt hem vrijdag afhalen.",
+"dat kan. ü kunt hem vrêidarh áfhálen",
+"É possível. Pode levantá-lo na sexta."
+]
+],
+"notas": [
+"“Voor hoeveel personen?” = Para quantas pessoas?",
+"“Dat kan” = é possível.",
+"“Afhalen” = ir levantar (separável: haal af)."
+]
+},
+{
+"n": 77,
+"t": "Revisão (lições 71–76)",
+"tipo": "revisao",
+"l": [
+[
+"Jan",
+"Het Gravensteen en de Korenlei.",
+"het rhrávensten en de kôrenlei",
+"O Gravensteen e a Korenlei."
+],
+[
+"Ana",
+"Kunnen we daar te voet naartoe?",
+"kúnen uê dár te vut nártu",
+"Podemos ir lá a pé?"
+],
+[
+"Verkoper",
+"Deze is in goede staat en niet duur.",
+"dêze is in rhúde stát en nit dür",
+"Esta está em bom estado e não é cara."
+],
+[
+"Ana",
+"Mag ik even een proefrit maken?",
+"mar ik êven en prúfrit máken",
+"Posso fazer um pequeno teste?"
+],
+[
+"Balie",
+"Kamer driehonderd twaalf, op de derde verdieping.",
+"kámer drí-hóndert tuálf, op de dérde ferdíping",
+"Quarto trezentos e doze, no terceiro andar."
+],
+[
+"Ana",
+"Waar is de lift?",
+"uár is de lift",
+"Onde fica o elevador?"
+],
+[
+"Jan",
+"Met “Geachte mevrouw” of “Geachte heer”.",
+"met rheáhte mevrou of rheáhte hêr",
+"Com “Exma. Senhora” ou “Exmo. Senhor”."
+],
+[
+"Ana",
+"En hoe eindig ik?",
+"en hu éindirh ik",
+"E como termino?"
+],
+[
+"Medewerker",
+"Wilt u veel data of vooral bellen?",
+"vilt ü vêl dáta of vôral bélen",
+"Quer muitos dados ou sobretudo chamadas?"
+],
+[
+"Ana",
+"Vooral data. Wat kost dat per maand?",
+"vôral dáta. uat kost dat per mant",
+"Sobretudo dados. Quanto custa por mês?"
+],
+[
+"Bakker",
+"Voor hoeveel personen?",
+"vôr huvêl persônen",
+"Para quantas pessoas?"
+],
+[
+"Ana",
+"Voor tien personen, met aardbeien.",
+"vôr tín persônen, met ártbeien",
+"Para dez pessoas, com morangos."
+]
+],
+"notas": [
+"Revê as notas das lições 71 a 76.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 78,
+"t": "Op de camping",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, hebt u nog een plaats vrij?",
+"rhudemídarh, hept ü norh en plats vrêi",
+"Boa tarde, tem ainda um lugar livre?"
+],
+[
+"Receptionist",
+"Ja, voor een tent of een camper?",
+"iá, vôr en tent of en kémper",
+"Sim, para tenda ou autocaravana?"
+],
+[
+"Ana",
+"Voor een tent, voor drie nachten.",
+"vôr en tent, vôr drí náchten",
+"Para uma tenda, por três noites."
+],
+[
+"Receptionist",
+"Plaats twaalf, bij de bomen.",
+"plats tuálf, bêi de bômen",
+"Lugar doze, junto às árvores."
+]
+],
+"notas": [
+"“Een plaats vrij” = um lugar livre.",
+"“Camper” = autocaravana.",
+"“Bij de bomen” = junto às árvores."
+]
+},
+{
+"n": 79,
+"t": "Een medicijn afhalen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik kom een medicijn afhalen op naam van Silva.",
+"ik kom en medisêin áfhálen op nám fan sílva",
+"Venho levantar um medicamento em nome de Silva."
+],
+[
+"Apotheker",
+"Een moment. Heeft u uw identiteitskaart bij u?",
+"en momént. hêft ü üu idéntiteitskart bêi ü",
+"Um momento. Tem consigo o cartão de identidade?"
+],
+[
+"Ana",
+"Ja, alstublieft.",
+"iá, alstüblift",
+"Sim, aqui tem."
+],
+[
+"Apotheker",
+"Dank u. Neem twee tabletten per dag.",
+"dank ü. nêm tvê tablétten per darh",
+"Obrigado. Tome dois comprimidos por dia."
+]
+],
+"notas": [
+"“Op naam van…” = em nome de…",
+"“Twee tabletten per dag” = dois comprimidos por dia.",
+"“Neem” = tome (imperativo de nemen)."
+]
+},
+{
+"n": 80,
+"t": "Een vergadering",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Zullen we beginnen? Iedereen is er.",
+"zúlen uê berhínen? ídereen is er",
+"Começamos? Estão todos aqui."
+],
+[
+"Ana",
+"Ja, de agenda staat op het scherm.",
+"iá, de arhénda stát op het srhérm",
+"Sim, a ordem de trabalhos está no ecrã."
+],
+[
+"Jan",
+"Eerste punt: de planning van volgende week.",
+"êrste punt: de plánning fan fólrhende uêk",
+"Primeiro ponto: o planeamento da próxima semana."
+],
+[
+"Ana",
+"Ik stel voor dat we dinsdag vergaderen.",
+"ik stel vôr dat uê dínsdarh ferrhádêren",
+"Proponho que nos reunamos na terça-feira."
+]
+],
+"notas": [
+"“Zullen we…?” = Vamos…? / Começamos?",
+"“Ik stel voor dat…” = proponho que…",
+"“Vergaderen” = reunir-se."
+]
+},
+{
+"n": 81,
+"t": "Een presentatie geven",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen allemaal. Vandaag vertel ik over ons nieuwe project.",
+"rhudemórrhen áleman. vandárh fertél ik ôver ons níue projékt",
+"Bom dia a todos. Hoje falo do nosso novo projeto."
+],
+[
+"Ana",
+"Eerst geef ik een korte inleiding.",
+"êrst rhêf ik en kórte ínleiding",
+"Primeiro faço uma breve introdução."
+],
+[
+"Ana",
+"Daarna laat ik de resultaten zien.",
+"dárná lát ik de rezültáten zin",
+"Depois mostro os resultados."
+],
+[
+"Ana",
+"Heeft u vragen? Dan beantwoord ik die graag.",
+"hêft ü vrárhen? dan beántvort ik di rhrarh",
+"Tem perguntas? Respondo com gosto."
+]
+],
+"notas": [
+"“Vandaag vertel ik over…” = hoje falo sobre…",
+"“Eerst… daarna…” = primeiro… depois…",
+"“Beantwoorden” = responder a."
+]
+},
+{
+"n": 82,
+"t": "Een klant ontvangen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Welkom! Wilt u iets drinken?",
+"uélkom! vilt ü íts drínken",
+"Bem-vindo! Quer beber alguma coisa?"
+],
+[
+"Klant",
+"Een glas water, graag.",
+"en rhlas uáter, rhrarh",
+"Um copo de água, por favor."
+],
+[
+"Ana",
+"Gaat u zitten. De directeur komt zo.",
+"rhát ü zíten. de direktür komt zô",
+"Sente-se. O diretor vem já."
+],
+[
+"Klant",
+"Dank u wel.",
+"dank ü vél",
+"Muito obrigado."
+]
+],
+"notas": [
+"“Gaat u zitten” = sente-se (formal).",
+"“Zo” aqui = daqui a pouco: hij komt zo.",
+"“Een glas water” = um copo de água."
+]
+},
+{
+"n": 83,
+"t": "Een pakket volgen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wacht al een week op mijn pakket.",
+"ik uacht al en uêk op mein pakét",
+"Espero há uma semana pela minha encomenda."
+],
+[
+"Medewerker",
+"Wat is uw bestelnummer?",
+"uat is üu bestélnúmer",
+"Qual é o seu número de encomenda?"
+],
+[
+"Ana",
+"Het nummer staat in de e-mail.",
+"het númer stát in de ímeil",
+"O número está no e-mail."
+],
+[
+"Medewerker",
+"Ik zie het. Het komt morgen aan.",
+"ik zi het. het komt mórrhen án",
+"Estou a ver. Chega amanhã."
+]
+],
+"notas": [
+"“Al een week” = já há uma semana.",
+"“Bestelnummer” = número de encomenda.",
+"“Aankomen” = chegar (separável: het komt aan)."
+]
+},
+{
+"n": 84,
+"t": "Revisão (lições 78–83)",
+"tipo": "revisao",
+"l": [
+[
+"Receptionist",
+"Ja, voor een tent of een camper?",
+"iá, vôr en tent of en kémper",
+"Sim, para tenda ou autocaravana?"
+],
+[
+"Ana",
+"Voor een tent, voor drie nachten.",
+"vôr en tent, vôr drí náchten",
+"Para uma tenda, por três noites."
+],
+[
+"Apotheker",
+"Een moment. Heeft u uw identiteitskaart bij u?",
+"en momént. hêft ü üu idéntiteitskart bêi ü",
+"Um momento. Tem consigo o cartão de identidade?"
+],
+[
+"Ana",
+"Ja, alstublieft.",
+"iá, alstüblift",
+"Sim, aqui tem."
+],
+[
+"Ana",
+"Ja, de agenda staat op het scherm.",
+"iá, de arhénda stát op het srhérm",
+"Sim, a ordem de trabalhos está no ecrã."
+],
+[
+"Jan",
+"Eerste punt: de planning van volgende week.",
+"êrste punt: de plánning fan fólrhende uêk",
+"Primeiro ponto: o planeamento da próxima semana."
+],
+[
+"Ana",
+"Eerst geef ik een korte inleiding.",
+"êrst rhêf ik en kórte ínleiding",
+"Primeiro faço uma breve introdução."
+],
+[
+"Ana",
+"Daarna laat ik de resultaten zien.",
+"dárná lát ik de rezültáten zin",
+"Depois mostro os resultados."
+],
+[
+"Klant",
+"Een glas water, graag.",
+"en rhlas uáter, rhrarh",
+"Um copo de água, por favor."
+],
+[
+"Ana",
+"Gaat u zitten. De directeur komt zo.",
+"rhát ü zíten. de direktür komt zô",
+"Sente-se. O diretor vem já."
+],
+[
+"Medewerker",
+"Wat is uw bestelnummer?",
+"uat is üu bestélnúmer",
+"Qual é o seu número de encomenda?"
+],
+[
+"Ana",
+"Het nummer staat in de e-mail.",
+"het númer stát in de ímeil",
+"O número está no e-mail."
+]
+],
+"notas": [
+"Revê as notas das lições 78 a 83.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 85,
+"t": "Ziek melden",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik ben vandaag ziek.",
+"rhudemórrhen, ik ben vandárh zik",
+"Bom dia, hoje estou doente."
+],
+[
+"Baas",
+"Dat spijt me. Ga naar de dokter als het niet beter wordt.",
+"dat speit me. rhá nár de dókter als het nit bêter uort",
+"Lamento. Vai ao médico se não melhorar."
+],
+[
+"Ana",
+"Ja, dat doe ik. Ik meld me morgen opnieuw.",
+"iá, dat du ik. ik meld me mórrhen opniú",
+"Sim, farei isso. Volto a avisar amanhã."
+],
+[
+"Baas",
+"Goed. Beterschap!",
+"rhut. bêterschap",
+"Está bem. Melhoras!"
+]
+],
+"notas": [
+"“Ziek melden” = avisar que se está doente.",
+"“Beterschap!” = Melhoras!",
+"“Als het niet beter wordt” = se não melhorar."
+]
+},
+{
+"n": 86,
+"t": "Een afspraak verzetten",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Kunnen we onze afspraak verzetten naar donderdag?",
+"kúnen uê ónze afsprák ferzéten nár dónderdarh",
+"Podemos mudar a nossa marcação para quinta?"
+],
+[
+"Jan",
+"Donderdag past mij niet. Vrijdag misschien?",
+"dónderdarh past mêi nit. vrêidarh misrhín",
+"Quinta não me convém. Talvez sexta?"
+],
+[
+"Ana",
+"Vrijdag is goed. Om hetzelfde uur?",
+"vrêidarh is rhut. om hetzélfde ür",
+"Sexta está bem. À mesma hora?"
+],
+[
+"Jan",
+"Ja, om tien uur. Tot dan!",
+"iá, om tín ür. tot dan",
+"Sim, às dez. Até lá!"
+]
+],
+"notas": [
+"“Verzetten” = adiar / mudar a data.",
+"“Hetzelfde” = o mesmo.",
+"“Tot dan” = até lá."
+]
+},
+{
+"n": 87,
+"t": "Een restaurant aanbevelen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Kent u een goed restaurant in de buurt?",
+"kent ü en rhut restorán in de bürt",
+"Conhece um bom restaurante por perto?"
+],
+[
+"Receptie",
+"Ja, Café Rose is niet duur en de service is vriendelijk.",
+"iá, kafê rôze is nit dür en de sérvis is vríndelek",
+"Sim, o Café Rose não é caro e o serviço é simpático."
+],
+[
+"Ana",
+"Hoe ver is dat?",
+"hu ver is dat",
+"A que distância fica?"
+],
+[
+"Receptie",
+"Tien minuten te voet, rechts na de brug.",
+"tín minüten te vut, rerhts ná de brurh",
+"Dez minutos a pé, à direita depois da ponte."
+]
+],
+"notas": [
+"“Kennen” = conhecer (pessoas, lugares); “weten” = saber (factos).",
+"“In de buurt” = por perto.",
+"“Na de brug” = depois da ponte."
+]
+},
+{
+"n": 88,
+"t": "In de bus",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, stopt deze bus aan het station?",
+"rhudemórrhen, stopt dêze bus ân het státsion",
+"Bom dia, este autocarro pára na estação?"
+],
+[
+"Chauffeur",
+"Ja, het is de vijfde halte.",
+"iá, het is de véifde hálte",
+"Sim, é a quinta paragem."
+],
+[
+"Ana",
+"Hoeveel kost een ticket?",
+"huvêl kost en tíket",
+"Quanto custa um bilhete?"
+],
+[
+"Chauffeur",
+"Drie euro. U kunt contactloos betalen.",
+"drí êuro. ü kunt kontáktlôs betálen",
+"Três euros. Pode pagar sem contacto."
+]
+],
+"notas": [
+"“Aan het station” = na estação.",
+"“De vijfde halte” = a quinta paragem (ordinal).",
+"“Contactloos betalen” = pagar sem contacto."
+]
+},
+{
+"n": 89,
+"t": "Met de huisbaas praten",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemiddag, de kraan lekt in de keuken.",
+"rhudemídarh, de krân lekt in de kêuken",
+"Boa tarde, a torneira da cozinha pinga."
+],
+[
+"Huisbaas",
+"Ik stuur morgen een loodgieter langs.",
+"ik stür mórrhen en lôtrhiter láns",
+"Mando um canalizador amanhã."
+],
+[
+"Ana",
+"Dank u. Ik ben thuis vanaf negen uur.",
+"dank ü. ik ben têus vánaf nêrhen ür",
+"Obrigada. Estou em casa a partir das nove."
+],
+[
+"Huisbaas",
+"Perfect. Dan zie ik u later.",
+"perfékt. dan zi ik ü láter",
+"Perfeito. Então vejo-a mais tarde."
+]
+],
+"notas": [
+"“De kraan lekt” = a torneira pinga / tem fuga.",
+"“Langsturen” = mandar passar (ik stuur langs).",
+"“Thuis zijn” = estar em casa."
+]
+},
+{
+"n": 90,
+"t": "Een foto vragen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, kunt u een foto van ons maken?",
+"pardón, kunt ü en fôto fan ons máken",
+"Desculpe, pode tirar-nos uma fotografia?"
+],
+[
+"Voorbijganger",
+"Natuurlijk. Sta maar daar, bij de fontein.",
+"natürlek. stá mar dár, bêi de fontéin",
+"Claro. Fiquem ali, junto à fonte."
+],
+[
+"Ana",
+"Perfect! Bedankt, heel vriendelijk.",
+"perfékt! bedánkt, hêl vríndelek",
+"Perfeito! Obrigada, muito amável."
+],
+[
+"Voorbijganger",
+"Graag gedaan. Nog een prettige dag!",
+"rhrarh rhedán. norh en prétirhe darh",
+"De nada. Tenha um bom dia!"
+]
+],
+"notas": [
+"“Een foto maken van ons” = tirar uma fotografia de nós.",
+"“Sta maar daar” = fique ali (suave).",
+"“Een prettige dag” = um bom dia."
+]
+},
+{
+"n": 91,
+"t": "Revisão (lições 85–90)",
+"tipo": "revisao",
+"l": [
+[
+"Baas",
+"Dat spijt me. Ga naar de dokter als het niet beter wordt.",
+"dat speit me. rhá nár de dókter als het nit bêter uort",
+"Lamento. Vai ao médico se não melhorar."
+],
+[
+"Ana",
+"Ja, dat doe ik. Ik meld me morgen opnieuw.",
+"iá, dat du ik. ik meld me mórrhen opniú",
+"Sim, farei isso. Volto a avisar amanhã."
+],
+[
+"Jan",
+"Donderdag past mij niet. Vrijdag misschien?",
+"dónderdarh past mêi nit. vrêidarh misrhín",
+"Quinta não me convém. Talvez sexta?"
+],
+[
+"Ana",
+"Vrijdag is goed. Om hetzelfde uur?",
+"vrêidarh is rhut. om hetzélfde ür",
+"Sexta está bem. À mesma hora?"
+],
+[
+"Receptie",
+"Ja, Café Rose is niet duur en de service is vriendelijk.",
+"iá, kafê rôze is nit dür en de sérvis is vríndelek",
+"Sim, o Café Rose não é caro e o serviço é simpático."
+],
+[
+"Ana",
+"Hoe ver is dat?",
+"hu ver is dat",
+"A que distância fica?"
+],
+[
+"Chauffeur",
+"Ja, het is de vijfde halte.",
+"iá, het is de véifde hálte",
+"Sim, é a quinta paragem."
+],
+[
+"Ana",
+"Hoeveel kost een ticket?",
+"huvêl kost en tíket",
+"Quanto custa um bilhete?"
+],
+[
+"Huisbaas",
+"Ik stuur morgen een loodgieter langs.",
+"ik stür mórrhen en lôtrhiter láns",
+"Mando um canalizador amanhã."
+],
+[
+"Ana",
+"Dank u. Ik ben thuis vanaf negen uur.",
+"dank ü. ik ben têus vánaf nêrhen ür",
+"Obrigada. Estou em casa a partir das nove."
+],
+[
+"Voorbijganger",
+"Natuurlijk. Sta maar daar, bij de fontein.",
+"natürlek. stá mar dár, bêi de fontéin",
+"Claro. Fiquem ali, junto à fonte."
+],
+[
+"Ana",
+"Perfect! Bedankt, heel vriendelijk.",
+"perfékt! bedánkt, hêl vríndelek",
+"Perfeito! Obrigada, muito amável."
+]
+],
+"notas": [
+"Revê as notas das lições 85 a 90.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 92,
+"t": "Bij de sportclub",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil me graag inschrijven voor zwemmen.",
+"ik uil me rhrarh ínsrrhrêiven vôr zuémen",
+"Gostaria de me inscrever em natação."
+],
+[
+"Medewerker",
+"Welke dagen schikken u?",
+"uélke dárhen srhíken ü",
+"Que dias lhe convêm?"
+],
+[
+"Ana",
+"Dinsdag en donderdag, in de avond.",
+"dínsdarh en dónderdarh, in de ávont",
+"Terça e quinta, à noite."
+],
+[
+"Medewerker",
+"Dat kan. Het lidgeld is dertig euro per maand.",
+"dat kan. het lítrhelt is dértirh êuro per mant",
+"É possível. A quota é de trinta euros por mês."
+]
+],
+"notas": [
+"“Zich inschrijven” = inscrever-se (reflexivo e separável).",
+"“Schikken” = convir (muito usado na Flandres: dat schikt mij).",
+"“Het lidgeld” = a quota de sócio."
+]
+},
+{
+"n": 93,
+"t": "Een fout op de rekening",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, er staat een fout op de rekening.",
+"pardón, er stát en faut op de rêkening",
+"Desculpe, há um erro na conta."
+],
+[
+"Ober",
+"Oh, wat is er mis?",
+"ô, uat is er mis",
+"Ah, o que está errado?"
+],
+[
+"Ana",
+"Wij hebben maar één koffie gedronken, geen twee.",
+"uêi hébben mar ên kófi rhedrónken, rhên tvê",
+"Só bebemos um café, não dois."
+],
+[
+"Ober",
+"U hebt gelijk. Mijn excuses, ik pas het aan.",
+"ü hept rhelêik. mein ekskýzes, ik pas het án",
+"Tem razão. As minhas desculpas, vou corrigir."
+]
+],
+"notas": [
+"“Een fout op de rekening” = um erro na conta.",
+"“Gelijk hebben” = ter razão.",
+"“Aanpassen” = ajustar / corrigir (ik pas aan)."
+]
+},
+{
+"n": 94,
+"t": "Een recept vragen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Dit is heerlijk! Mag ik het recept?",
+"dit is hêrlek! mar ik het resépt",
+"Isto está delicioso! Posso ter a receita?"
+],
+[
+"Peeters",
+"Natuurlijk. Je hebt aardappelen, uien en worst nodig.",
+"natürlek. iê hept árdapelen, êuien en uorst nôdirh",
+"Claro. Precisas de batatas, cebolas e salsichas."
+],
+[
+"Ana",
+"En hoe lang moet het koken?",
+"en hu lang mut het kôken",
+"E quanto tempo tem de cozinhar?"
+],
+[
+"Peeters",
+"Ongeveer een uur, op een laag vuur.",
+"onrhevêer en ür, op en lárh vür",
+"Cerca de uma hora, em lume brando."
+]
+],
+"notas": [
+"“Je hebt … nodig” = precisas de…",
+"“Een laag vuur” = lume brando.",
+"“Hoe lang moet het koken?” = quanto tempo tem de cozinhar?"
+]
+},
+{
+"n": 95,
+"t": "Een feest van een collega",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Gefeliciteerd met je promotie!",
+"rhefelisitêrt met iê promôsi",
+"Parabéns pela tua promoção!"
+],
+[
+"Collega",
+"Dank je wel! Neem iets te drinken.",
+"dank iê vél! nêm íts te drínken",
+"Obrigado! Serve-te de uma bebida."
+],
+[
+"Ana",
+"Proost op jouw nieuwe functie!",
+"prôst op iáu níue fúnksi",
+"Saúde à tua nova função!"
+],
+[
+"Collega",
+"Proost! Ik ben er erg blij mee.",
+"prôst! ik ben er erh blêi mê",
+"Saúde! Estou muito contente com isso."
+]
+],
+"notas": [
+"“Promotie” = promoção (na carreira).",
+"“Functie” = função / cargo.",
+"“Blij zijn met…” = estar contente com…"
+]
+},
+{
+"n": 96,
+"t": "Oudergesprek",
+"tipo": "nova",
+"l": [
+[
+"Leerkracht",
+"Uw zoon doet het goed in wiskunde.",
+"üu zôn dut het rhut in vískunde",
+"O seu filho está a ir bem a matemática."
+],
+[
+"Ana",
+"Fijn! En met lezen?",
+"féin! en met lêzen",
+"Que bom! E a ler?"
+],
+[
+"Leerkracht",
+"Daar moet hij nog wat meer oefenen.",
+"dár mut hêi norh uat mêr úfenen",
+"Aí ainda tem de praticar um pouco mais."
+],
+[
+"Ana",
+"Wij lezen elke avond samen.",
+"uêi lêzen élke ávont sámen",
+"Lemos juntos todas as noites."
+]
+],
+"notas": [
+"“Het goed doen” = ir bem.",
+"“Wiskunde” = matemática.",
+"“Wat meer” = um pouco mais."
+]
+},
+{
+"n": 97,
+"t": "Afscheid van een collega",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Vandaag is de laatste dag van Piet.",
+"vandárh is de látste darh fan pit",
+"Hoje é o último dia do Piet."
+],
+[
+"Ana",
+"Wat jammer! Hij gaat met pensioen, toch?",
+"uat iámer! hêi rhát met pensiún, torh",
+"Que pena! Ele reforma-se, não é?"
+],
+[
+"Jan",
+"Ja, na veertig jaar. We geven hem een cadeau.",
+"iá, ná vêrtirh iár. uê rhêven hem en kadô",
+"Sim, ao fim de quarenta anos. Damos-lhe um presente."
+],
+[
+"Ana",
+"Goed idee. Ik teken de kaart ook.",
+"rhut idê. ik têken de kart ôk",
+"Boa ideia. Também assino o cartão."
+]
+],
+"notas": [
+"“Met pensioen gaan” = reformar-se.",
+"“Na veertig jaar” = ao fim de quarenta anos.",
+"“Toch?” no fim = não é? / certo?"
+]
+},
+{
+"n": 98,
+"t": "Revisão (lições 92–97)",
+"tipo": "revisao",
+"l": [
+[
+"Medewerker",
+"Welke dagen schikken u?",
+"uélke dárhen srhíken ü",
+"Que dias lhe convêm?"
+],
+[
+"Ana",
+"Dinsdag en donderdag, in de avond.",
+"dínsdarh en dónderdarh, in de ávont",
+"Terça e quinta, à noite."
+],
+[
+"Ober",
+"Oh, wat is er mis?",
+"ô, uat is er mis",
+"Ah, o que está errado?"
+],
+[
+"Ana",
+"Wij hebben maar één koffie gedronken, geen twee.",
+"uêi hébben mar ên kófi rhedrónken, rhên tvê",
+"Só bebemos um café, não dois."
+],
+[
+"Peeters",
+"Natuurlijk. Je hebt aardappelen, uien en worst nodig.",
+"natürlek. iê hept árdapelen, êuien en uorst nôdirh",
+"Claro. Precisas de batatas, cebolas e salsichas."
+],
+[
+"Ana",
+"En hoe lang moet het koken?",
+"en hu lang mut het kôken",
+"E quanto tempo tem de cozinhar?"
+],
+[
+"Collega",
+"Dank je wel! Neem iets te drinken.",
+"dank iê vél! nêm íts te drínken",
+"Obrigado! Serve-te de uma bebida."
+],
+[
+"Ana",
+"Proost op jouw nieuwe functie!",
+"prôst op iáu níue fúnksi",
+"Saúde à tua nova função!"
+],
+[
+"Ana",
+"Fijn! En met lezen?",
+"féin! en met lêzen",
+"Que bom! E a ler?"
+],
+[
+"Leerkracht",
+"Daar moet hij nog wat meer oefenen.",
+"dár mut hêi norh uat mêr úfenen",
+"Aí ainda tem de praticar um pouco mais."
+],
+[
+"Ana",
+"Wat jammer! Hij gaat met pensioen, toch?",
+"uat iámer! hêi rhát met pensiún, torh",
+"Que pena! Ele reforma-se, não é?"
+],
+[
+"Jan",
+"Ja, na veertig jaar. We geven hem een cadeau.",
+"iá, ná vêrtirh iár. uê rhêven hem en kadô",
+"Sim, ao fim de quarenta anos. Damos-lhe um presente."
+]
+],
+"notas": [
+"Revê as notas das lições 92 a 97.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 99,
+"t": "Een concert",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Hebt u nog tickets voor het concert van zaterdag?",
+"hept ü norh tíkets vôr het konsért fan zátterdarh",
+"Ainda tem bilhetes para o concerto de sábado?"
+],
+[
+"Loket",
+"Ja, in de zaal of op het balkon.",
+"iá, in de zál of op het balkón",
+"Sim, na plateia ou no balcão superior."
+],
+[
+"Ana",
+"Twee plaatsen in de zaal, alstublieft.",
+"tvê plátsen in de zál, alstüblift",
+"Dois lugares na plateia, por favor."
+],
+[
+"Loket",
+"Dat is samen zestig euro.",
+"dat is sámen zéstirh êuro",
+"São sessenta euros no total."
+]
+],
+"notas": [
+"“De zaal” = a sala / a plateia.",
+"“Het balkon” = o balcão superior (e a varanda).",
+"“Samen” = no total / juntos."
+]
+},
+{
+"n": 100,
+"t": "Een hobby",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Wat doe je in je vrije tijd?",
+"uat du iê in iê vrêie têit",
+"O que fazes no teu tempo livre?"
+],
+[
+"Ana",
+"Ik schilder graag landschappen.",
+"ik srhílder rhrarh lántsrrhapen",
+"Gosto de pintar paisagens."
+],
+[
+"Jan",
+"Wat mooi! Sinds wanneer doe je dat?",
+"uat môi! sints uanér du iê dat",
+"Que bonito! Desde quando fazes isso?"
+],
+[
+"Ana",
+"Al vijf jaar. Ik volg ook een cursus.",
+"al veif iár. ik folrh ôk en kürsus",
+"Há cinco anos. Também faço um curso."
+]
+],
+"notas": [
+"“Schilderen” = pintar (arte); “verven” = pintar paredes.",
+"“Al vijf jaar” = há cinco anos.",
+"“Een cursus volgen” = fazer um curso."
+]
+},
+{
+"n": 101,
+"t": "Met een kind naar de dokter",
+"tipo": "nova",
+"l": [
+[
+"Dokter",
+"Hoe lang heeft ze al koorts?",
+"hu lang hêft zê al korts",
+"Há quanto tempo tem febre?"
+],
+[
+"Ana",
+"Sinds gisteravond. Ze eet bijna niets.",
+"sints rhísterávont. zê êt béina níts",
+"Desde ontem à noite. Quase não come nada."
+],
+[
+"Dokter",
+"Ik onderzoek haar. Geef haar veel water.",
+"ik onderzúk har. rhêf har vêl uáter",
+"Vou examiná-la. Dê-lhe muita água."
+],
+[
+"Ana",
+"Moet ze morgen naar school?",
+"mut zê mórrhen nár srrhôl",
+"Tem de ir à escola amanhã?"
+]
+],
+"notas": [
+"“Hoe lang … al?” = há quanto tempo…?",
+"“Gisteravond” = ontem à noite.",
+"“Haar” = a ela / dela."
+]
+},
+{
+"n": 102,
+"t": "Een reis annuleren",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Goedemorgen, ik wil mijn reservering annuleren.",
+"rhudemórrhen, ik uil mein reservêring anülêren",
+"Bom dia, quero cancelar a minha reserva."
+],
+[
+"Medewerker",
+"Op welke naam staat de boeking?",
+"op uélke nám stát de búking",
+"Em que nome está a reserva?"
+],
+[
+"Ana",
+"Op naam van Silva, voor volgende week.",
+"op nám fan sílva, vôr fólrhende uêk",
+"Em nome de Silva, para a próxima semana."
+],
+[
+"Medewerker",
+"Ik annuleer het. U krijgt een bevestiging per e-mail.",
+"ik anülêr het. ü kréirht en bevéstirhing per ímeil",
+"Cancelo-a. Receberá uma confirmação por e-mail."
+]
+],
+"notas": [
+"“Annuleren” = cancelar.",
+"“De boeking” = a reserva.",
+"“Per e-mail” = por e-mail."
+]
+},
+{
+"n": 103,
+"t": "Een bericht sturen",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Heb je mijn bericht gelezen?",
+"hep iê mein berírht rhelêzen",
+"Leste a minha mensagem?"
+],
+[
+"Ana",
+"Nog niet, mijn telefoon was leeg.",
+"norh nit, mein telefôn uas lêrh",
+"Ainda não, o meu telemóvel estava sem bateria."
+],
+[
+"Jan",
+"Geen probleem. Ik stuur het nog eens.",
+"rhên probleem. ik stür het norh êns",
+"Sem problema. Envio outra vez."
+],
+[
+"Ana",
+"Dank je. Ik antwoord straks.",
+"dank iê. ik ántvôrt stráks",
+"Obrigada. Respondo daqui a pouco."
+]
+],
+"notas": [
+"“Leeg” = vazio / sem bateria.",
+"“Nog eens” = mais uma vez.",
+"“Antwoorden” = responder."
+]
+},
+{
+"n": 104,
+"t": "Een uitleg vragen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Pardon, kunt u dit uitleggen? Ik begrijp het niet.",
+"pardón, kunt ü dit êutlerrhen? ik berhrêip het nit",
+"Desculpe, pode explicar isto? Não percebo."
+],
+[
+"Leraar",
+"Natuurlijk. Kijk, dit woord betekent “belangrijk”.",
+"natürlek. kéik, dit uort betêkent belángrêik",
+"Claro. Veja, esta palavra significa “importante”."
+],
+[
+"Ana",
+"Ah, nu snap ik het. Dank u wel!",
+"á, nü snap ik het. dank ü vél",
+"Ah, agora percebo. Muito obrigada!"
+],
+[
+"Leraar",
+"Graag gedaan. Oefen het nog eens.",
+"rhrarh rhedán. ufen het norh êns",
+"De nada. Pratique outra vez."
+]
+],
+"notas": [
+"“Uitleggen” = explicar (separável: leg uit).",
+"“Wat betekent … ?” = O que significa…?",
+"“Snappen” = perceber (coloquial)."
+]
+},
+{
+"n": 105,
+"t": "Revisão (lições 99–104)",
+"tipo": "revisao",
+"l": [
+[
+"Loket",
+"Ja, in de zaal of op het balkon.",
+"iá, in de zál of op het balkón",
+"Sim, na plateia ou no balcão superior."
+],
+[
+"Ana",
+"Twee plaatsen in de zaal, alstublieft.",
+"tvê plátsen in de zál, alstüblift",
+"Dois lugares na plateia, por favor."
+],
+[
+"Ana",
+"Ik schilder graag landschappen.",
+"ik srhílder rhrarh lántsrrhapen",
+"Gosto de pintar paisagens."
+],
+[
+"Jan",
+"Wat mooi! Sinds wanneer doe je dat?",
+"uat môi! sints uanér du iê dat",
+"Que bonito! Desde quando fazes isso?"
+],
+[
+"Ana",
+"Sinds gisteravond. Ze eet bijna niets.",
+"sints rhísterávont. zê êt béina níts",
+"Desde ontem à noite. Quase não come nada."
+],
+[
+"Dokter",
+"Ik onderzoek haar. Geef haar veel water.",
+"ik onderzúk har. rhêf har vêl uáter",
+"Vou examiná-la. Dê-lhe muita água."
+],
+[
+"Medewerker",
+"Op welke naam staat de boeking?",
+"op uélke nám stát de búking",
+"Em que nome está a reserva?"
+],
+[
+"Ana",
+"Op naam van Silva, voor volgende week.",
+"op nám fan sílva, vôr fólrhende uêk",
+"Em nome de Silva, para a próxima semana."
+],
+[
+"Ana",
+"Nog niet, mijn telefoon was leeg.",
+"norh nit, mein telefôn uas lêrh",
+"Ainda não, o meu telemóvel estava sem bateria."
+],
+[
+"Jan",
+"Geen probleem. Ik stuur het nog eens.",
+"rhên probleem. ik stür het norh êns",
+"Sem problema. Envio outra vez."
+],
+[
+"Leraar",
+"Natuurlijk. Kijk, dit woord betekent “belangrijk”.",
+"natürlek. kéik, dit uort betêkent belángrêik",
+"Claro. Veja, esta palavra significa “importante”."
+],
+[
+"Ana",
+"Ah, nu snap ik het. Dank u wel!",
+"á, nü snap ik het. dank ü vél",
+"Ah, agora percebo. Muito obrigada!"
+]
+],
+"notas": [
+"Revê as notas das lições 99 a 104.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 106,
+"t": "Een kapotte wasmachine",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Mijn wasmachine is kapot. Kunt u iemand sturen?",
+"mein uásmashine is kapót. kunt ü ímant stüren",
+"A minha máquina de lavar está avariada. Pode enviar alguém?"
+],
+[
+"Servicedienst",
+"Wat is het probleem precies?",
+"uat is het probleem presís",
+"Qual é exatamente o problema?"
+],
+[
+"Ana",
+"Het water loopt niet weg.",
+"het uáter lôpt nit uérh",
+"A água não escoa."
+],
+[
+"Servicedienst",
+"Ik kom morgen tussen negen en twaalf.",
+"ik kom mórrhen túsen nêrhen en tuálf",
+"Vou amanhã entre as nove e as doze."
+]
+],
+"notas": [
+"“Kapot” = avariado / partido.",
+"“Weglopen” = escoar (het water loopt weg)."
+]
+},
+{
+"n": 107,
+"t": "Een nieuwe vriend",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Leuk dat je er bent! Dit is mijn vriend Tom.",
+"lêuk dat iê er bent! dit is mein vrint tom",
+"Que bom que vieste! Este é o meu amigo Tom."
+],
+[
+"Ana",
+"Aangenaam, Tom. Ik ben Ana.",
+"ánrhenám, tom. ik ben ána",
+"Prazer, Tom. Sou a Ana."
+],
+[
+"Tom",
+"Jan zei al dat je uit Portugal komt.",
+"ian zêi al dat iê êut pórtugal komt",
+"O Jan já disse que és de Portugal."
+],
+[
+"Ana",
+"Klopt. Ik woon hier sinds een jaar.",
+"klopt. ik uôn hír sints en iár",
+"Certo. Moro aqui há um ano."
+]
+],
+"notas": [
+"“Zei” = disse (passado de zeggen).",
+"“Klopt” = está certo."
+]
+},
+{
+"n": 108,
+"t": "Naar de bioscoop",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Twee tickets voor de film van acht uur, alstublieft.",
+"tvê tíkets vôr de film fan arht ür, alstüblift",
+"Dois bilhetes para o filme das oito, por favor."
+],
+[
+"Kassa",
+"Welke film?",
+"uélke film",
+"Que filme?"
+],
+[
+"Ana",
+"De nieuwe Belgische komedie.",
+"de níue bélrhise komedí",
+"A nova comédia belga."
+],
+[
+"Kassa",
+"Zaal drie. Veel plezier!",
+"zál drí. vêl plêzir",
+"Sala três. Divirtam-se!"
+]
+],
+"notas": [
+"“Belgisch” = belga.",
+"“Zaal drie” = sala três."
+]
+},
+{
+"n": 109,
+"t": "Een verhuiswagen huren",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil een verhuiswagen huren voor zaterdag.",
+"ik uil en ferhêusuarhen húren vôr zátterdarh",
+"Quero alugar uma carrinha de mudanças para sábado."
+],
+[
+"Verhuurder",
+"Hebt u een rijbewijs?",
+"hept ü en rêibeueis",
+"Tem carta de condução?"
+],
+[
+"Ana",
+"Ja, hier is het. Hoeveel kost het per dag?",
+"iá, hír is het. huvêl kost het per darh",
+"Sim, aqui está. Quanto custa por dia?"
+],
+[
+"Verhuurder",
+"Zestig euro, plus benzine.",
+"zéstirh êuro, plus benzíne",
+"Sessenta euros, mais gasolina."
+]
+],
+"notas": [
+"“De verhuiswagen” = carrinha de mudanças.",
+"“Plus” = mais."
+]
+},
+{
+"n": 110,
+"t": "Kaart verloren",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik heb mijn bankkaart verloren.",
+"ik hep mein bánkkart ferlôren",
+"Perdi o meu cartão bancário."
+],
+[
+"Bediende",
+"Wanneer merkte u dat?",
+"uanér mérkte ü dat",
+"Quando deu por isso?"
+],
+[
+"Ana",
+"Vanochtend. Kunt u de kaart blokkeren?",
+"vanórhtent. kunt ü de kart blokêren",
+"Esta manhã. Pode bloquear o cartão?"
+],
+[
+"Bediende",
+"Zeker, ik doe dat meteen.",
+"zêker, ik du dat metên",
+"Com certeza, faço isso já."
+]
+],
+"notas": [
+"“Verloren” = perdido (particípio de verliezen).",
+"“Meteen” = imediatamente."
+]
+},
+{
+"n": 111,
+"t": "Brugge",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Brugge is erg mooi met de kanalen.",
+"brürrhe is erh môi met de kanálen",
+"Bruges é muito bonita, com os canais."
+],
+[
+"Ana",
+"Kunnen we een boottocht maken?",
+"kúnen uê en bôttorht máken",
+"Podemos fazer um passeio de barco?"
+],
+[
+"Jan",
+"Ja, de boot vertrekt elk half uur.",
+"iá, de bôt fertrékt elk half ür",
+"Sim, o barco parte de meia em meia hora."
+],
+[
+"Ana",
+"Perfect, dan nemen wij die van twee uur.",
+"perfékt, dan nêmen uêi di fan tvê ür",
+"Perfeito, então apanhamos o das duas."
+]
+],
+"notas": [
+"“Elk half uur” = de meia em meia hora.",
+"“De boottocht” = o passeio de barco."
+]
+},
+{
+"n": 112,
+"t": "Revisão (lições 106–111)",
+"tipo": "revisao",
+"l": [
+[
+"Servicedienst",
+"Wat is het probleem precies?",
+"uat is het probleem presís",
+"Qual é exatamente o problema?"
+],
+[
+"Ana",
+"Het water loopt niet weg.",
+"het uáter lôpt nit uérh",
+"A água não escoa."
+],
+[
+"Ana",
+"Aangenaam, Tom. Ik ben Ana.",
+"ánrhenám, tom. ik ben ána",
+"Prazer, Tom. Sou a Ana."
+],
+[
+"Tom",
+"Jan zei al dat je uit Portugal komt.",
+"ian zêi al dat iê êut pórtugal komt",
+"O Jan já disse que és de Portugal."
+],
+[
+"Kassa",
+"Welke film?",
+"uélke film",
+"Que filme?"
+],
+[
+"Ana",
+"De nieuwe Belgische komedie.",
+"de níue bélrhise komedí",
+"A nova comédia belga."
+],
+[
+"Verhuurder",
+"Hebt u een rijbewijs?",
+"hept ü en rêibeueis",
+"Tem carta de condução?"
+],
+[
+"Ana",
+"Ja, hier is het. Hoeveel kost het per dag?",
+"iá, hír is het. huvêl kost het per darh",
+"Sim, aqui está. Quanto custa por dia?"
+],
+[
+"Bediende",
+"Wanneer merkte u dat?",
+"uanér mérkte ü dat",
+"Quando deu por isso?"
+],
+[
+"Ana",
+"Vanochtend. Kunt u de kaart blokkeren?",
+"vanórhtent. kunt ü de kart blokêren",
+"Esta manhã. Pode bloquear o cartão?"
+],
+[
+"Ana",
+"Kunnen we een boottocht maken?",
+"kúnen uê en bôttorht máken",
+"Podemos fazer um passeio de barco?"
+],
+[
+"Jan",
+"Ja, de boot vertrekt elk half uur.",
+"iá, de bôt fertrékt elk half ür",
+"Sim, o barco parte de meia em meia hora."
+]
+],
+"notas": [
+"Revê as notas das lições 106 a 111.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 113,
+"t": "Een parkeerboete",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik heb een parkeerboete gekregen, maar ik had een kaart.",
+"ik hep en parkêrbûte rhekrêrhen, mar ik hat en kart",
+"Recebi uma multa de estacionamento, mas tinha um cartão."
+],
+[
+"Medewerker",
+"Kunt u het bewijs tonen?",
+"kunt ü het bevéis tónen",
+"Pode mostrar o comprovativo?"
+],
+[
+"Ana",
+"Ja, hier is mijn parkeerkaart.",
+"iá, hír is mein parkêrkart",
+"Sim, aqui está o meu cartão de estacionamento."
+],
+[
+"Medewerker",
+"Dan trek ik de boete in.",
+"dan trek ik de bûte in",
+"Então anulo a multa."
+]
+],
+"notas": [
+"“Een boete krijgen” = receber uma multa.",
+"“Intrekken” = anular / retirar (ik trek in)."
+]
+},
+{
+"n": 114,
+"t": "Taken verdelen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Hoe verdelen we de huishoudelijke taken?",
+"hu ferdêlen uê de hêushoudelêke táken",
+"Como dividimos as tarefas domésticas?"
+],
+[
+"Jan",
+"Ik doe de afwas, jij maakt schoon.",
+"ik du de áfuas, iêi mákt srhôn",
+"Eu lavo a loiça, tu limpas."
+],
+[
+"Ana",
+"Goed. En de boodschappen doen we om beurt.",
+"rhut. en de bôdschápen dun uê om burt",
+"Bem. E as compras fazemos à vez."
+],
+[
+"Jan",
+"Afgesproken!",
+"áfrhesprôken",
+"Combinado!"
+]
+],
+"notas": [
+"“Om beurt” = à vez / em alternância.",
+"“Afgesproken” = combinado."
+]
+},
+{
+"n": 115,
+"t": "Vertraging op de luchthaven",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Mijn vlucht heeft vertraging. Wat gebeurt er nu?",
+"mein vlurht hêft fertrárhing. uat rhebêurt er nü",
+"O meu voo está atrasado. O que acontece agora?"
+],
+[
+"Balie",
+"Het vertrek is nu om tien uur.",
+"het fertrék is nü om tín ür",
+"A partida é agora às dez."
+],
+[
+"Ana",
+"Krijg ik iets te eten?",
+"kréirh ik íts te êten",
+"Recebo algo para comer?"
+],
+[
+"Balie",
+"Ja, u krijgt een bon voor het restaurant.",
+"iá, ü kréirht en bon vôr het restorán",
+"Sim, recebe um vale para o restaurante."
+]
+],
+"notas": [
+"“Vertraging hebben” = estar atrasado.",
+"“Een bon” = um vale / talão."
+]
+},
+{
+"n": 116,
+"t": "Een nieuwe collega inwerken",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Welkom in het team! Ik laat je het kantoor zien.",
+"uélkom in het tim! ik lát iê het kantôr zin",
+"Bem-vindo à equipa! Mostro-te o escritório."
+],
+[
+"Collega",
+"Dank je. Waar kan ik mijn jas ophangen?",
+"dank iê. uár kan ik mein iás óphangen",
+"Obrigado. Onde posso pendurar o casaco?"
+],
+[
+"Ana",
+"Daar, naast de keuken. Je bureau is hier.",
+"dár, nást de kêuken. iê bürô is hír",
+"Ali, ao lado da cozinha. A tua secretária é aqui."
+],
+[
+"Collega",
+"Perfect, bedankt voor de uitleg.",
+"perfékt, bedánkt vôr de êutleg",
+"Perfeito, obrigado pela explicação."
+]
+],
+"notas": [
+"“Inwerken” = integrar / dar formação inicial.",
+"“Ophangen” = pendurar (ik hang op)."
+]
+},
+{
+"n": 117,
+"t": "Een weekendje weg",
+"tipo": "nova",
+"l": [
+[
+"Jan",
+"Zullen we een weekendje naar de kust gaan?",
+"zúlen uê en uíkentje nár de kust rhán",
+"Vamos passar um fim de semana na costa?"
+],
+[
+"Ana",
+"Graag! Wanneer vertrekken we?",
+"rhrarh! uanér fertréken uê",
+"Com gosto! Quando partimos?"
+],
+[
+"Jan",
+"Zaterdagochtend, met de trein naar Oostende.",
+"zátterdarhórhtent, met de trein nár ôstende",
+"Sábado de manhã, de comboio para Ostende."
+],
+[
+"Ana",
+"Leuk! Ik pak mijn zwemkleding in.",
+"lêuk! ik pak mein zuémklêding in",
+"Que bom! Faço a mala com o fato de banho."
+]
+],
+"notas": [
+"“Aan de kust” = na costa; “Oostende” = Ostende.",
+"“Inpakken” = fazer a mala (ik pak in)."
+]
+},
+{
+"n": 118,
+"t": "Een bankautomaat",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"De geldautomaat slikt mijn kaart op.",
+"de rhéltáutômát slikt mein kart op",
+"O multibanco engoliu o meu cartão."
+],
+[
+"Bediende",
+"Hebt u uw pincode ingegeven?",
+"hept ü üu pínkôde ínrhehêven",
+"Introduziu o código?"
+],
+[
+"Ana",
+"Ja, maar het scherm blijft zwart.",
+"iá, mar het srhérm bleift zuart",
+"Sim, mas o ecrã fica preto."
+],
+[
+"Bediende",
+"Ik bel de technische dienst.",
+"ik bel de téknise dinst",
+"Vou ligar ao serviço técnico."
+]
+],
+"notas": [
+"“Opslikken” = engolir (de automaat slikt de kaart op).",
+"“Ingeven” = introduzir (ik geef in)."
+]
+},
+{
+"n": 119,
+"t": "Revisão (lições 113–118)",
+"tipo": "revisao",
+"l": [
+[
+"Medewerker",
+"Kunt u het bewijs tonen?",
+"kunt ü het bevéis tónen",
+"Pode mostrar o comprovativo?"
+],
+[
+"Ana",
+"Ja, hier is mijn parkeerkaart.",
+"iá, hír is mein parkêrkart",
+"Sim, aqui está o meu cartão de estacionamento."
+],
+[
+"Jan",
+"Ik doe de afwas, jij maakt schoon.",
+"ik du de áfuas, iêi mákt srhôn",
+"Eu lavo a loiça, tu limpas."
+],
+[
+"Ana",
+"Goed. En de boodschappen doen we om beurt.",
+"rhut. en de bôdschápen dun uê om burt",
+"Bem. E as compras fazemos à vez."
+],
+[
+"Balie",
+"Het vertrek is nu om tien uur.",
+"het fertrék is nü om tín ür",
+"A partida é agora às dez."
+],
+[
+"Ana",
+"Krijg ik iets te eten?",
+"kréirh ik íts te êten",
+"Recebo algo para comer?"
+],
+[
+"Collega",
+"Dank je. Waar kan ik mijn jas ophangen?",
+"dank iê. uár kan ik mein iás óphangen",
+"Obrigado. Onde posso pendurar o casaco?"
+],
+[
+"Ana",
+"Daar, naast de keuken. Je bureau is hier.",
+"dár, nást de kêuken. iê bürô is hír",
+"Ali, ao lado da cozinha. A tua secretária é aqui."
+],
+[
+"Ana",
+"Graag! Wanneer vertrekken we?",
+"rhrarh! uanér fertréken uê",
+"Com gosto! Quando partimos?"
+],
+[
+"Jan",
+"Zaterdagochtend, met de trein naar Oostende.",
+"zátterdarhórhtent, met de trein nár ôstende",
+"Sábado de manhã, de comboio para Ostende."
+],
+[
+"Bediende",
+"Hebt u uw pincode ingegeven?",
+"hept ü üu pínkôde ínrhehêven",
+"Introduziu o código?"
+],
+[
+"Ana",
+"Ja, maar het scherm blijft zwart.",
+"iá, mar het srhérm bleift zuart",
+"Sim, mas o ecrã fica preto."
+]
+],
+"notas": [
+"Revê as notas das lições 113 a 118.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+},
+{
+"n": 120,
+"t": "Bij de opticien",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik heb een nieuwe bril nodig.",
+"ik hep en níue bril nôdirh",
+"Preciso de uns óculos novos."
+],
+[
+"Opticien",
+"Wanneer was uw laatste oogtest?",
+"uanér uas üu látste ôrhtest",
+"Quando foi o seu último exame de vista?"
+],
+[
+"Ana",
+"Twee jaar geleden.",
+"tvê iár rheléden",
+"Há dois anos."
+],
+[
+"Opticien",
+"Dan doen we eerst een test.",
+"dan dun uê êrst en test",
+"Então fazemos primeiro um teste."
+]
+],
+"notas": [
+"“Een bril” = óculos (singular em neerlandês).",
+"“Geleden” = atrás: twee jaar geleden = há dois anos."
+]
+},
+{
+"n": 121,
+"t": "Een pakje afhalen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik kom een pakje afhalen.",
+"ik kom en pákje áfhálen",
+"Venho levantar uma encomenda."
+],
+[
+"Medewerker",
+"Heeft u de afhaalkaart?",
+"hêft ü de áfhálkart",
+"Tem o aviso de levantamento?"
+],
+[
+"Ana",
+"Ja, hier is de code.",
+"iá, hír is de kôde",
+"Sim, aqui está o código."
+],
+[
+"Medewerker",
+"Dank u. Een ogenblik, ik haal het.",
+"dank ü. en ôrhenblik, ik hál het",
+"Obrigado. Um momento, vou buscá-la."
+]
+],
+"notas": [
+"“Afhalen” = ir levantar (separável).",
+"“Ik haal het” = vou buscá-lo."
+]
+},
+{
+"n": 122,
+"t": "Sparen",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik wil graag sparen voor een huis.",
+"ik uil rhrarh spáren vôr en hêus",
+"Quero poupar para uma casa."
+],
+[
+"Adviseur",
+"Hoeveel kunt u per maand opzijzetten?",
+"huvêl kunt ü per mant ópzéizeten",
+"Quanto pode pôr de lado por mês?"
+],
+[
+"Ana",
+"Ongeveer driehonderd euro.",
+"onrhevêer drí-hóndert êuro",
+"Cerca de trezentos euros."
+],
+[
+"Adviseur",
+"Dan raad ik een spaarrekening aan.",
+"dan rat ik en spárêkening án",
+"Então recomendo uma conta poupança."
+]
+],
+"notas": [
+"“Opzijzetten” = pôr de lado.",
+"“Een spaarrekening” = conta poupança."
+]
+},
+{
+"n": 123,
+"t": "Een stage zoeken",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Ik zoek een stage in de zorg.",
+"ik zôk en stáje in de zorrh",
+"Procuro um estágio na área da saúde."
+],
+[
+"Docent",
+"Heb je al een cv?",
+"hep iê al en sêvê",
+"Já tens um currículo?"
+],
+[
+"Ana",
+"Ja, maar ik moet het nog aanpassen.",
+"iá, mar ik mut het norh ánpásen",
+"Sim, mas ainda tenho de o ajustar."
+],
+[
+"Docent",
+"Stuur het mij, dan kijk ik het na.",
+"stür het mêi, dan kéik ik het ná",
+"Envia-mo e eu reviso."
+]
+],
+"notas": [
+"“De zorg” = os cuidados / o setor da saúde.",
+"“Nakijken” = rever (ik kijk na)."
+]
+},
+{
+"n": 124,
+"t": "Een lekke band",
+"tipo": "nova",
+"l": [
+[
+"Ana",
+"Mijn fiets heeft een lekke band.",
+"mein fits hêft en léke bant",
+"A minha bicicleta tem um pneu furado."
+],
+[
+"Hersteller",
+"Dat is zo gepiept.",
+"dat is zô rhepípt",
+"Isso resolve-se num instante."
+],
+[
+"Ana",
+"Hoeveel kost dat?",
+"huvêl kost dat",
+"Quanto custa?"
+],
+[
+"Hersteller",
+"Acht euro. U kunt hem om vijf uur ophalen.",
+"arht êuro. ü kunt hem om veif ür óphálen",
+"Oito euros. Pode levantá-la às cinco."
+]
+],
+"notas": [
+"“Een lekke band” = um pneu furado.",
+"“Zo gepiept” = feito num instante (coloquial)."
+]
+},
+{
+"n": 125,
+"t": "Ontbijt in het hotel",
+"tipo": "nova",
+"l": [
+[
+"Ober",
+"Goedemorgen! Koffie of thee?",
+"rhudemórrhen! kófi of tê",
+"Bom dia! Café ou chá?"
+],
+[
+"Ana",
+"Koffie, graag. Is er ook vers fruit?",
+"kófi, rhrarh. is er ôk vers frêut",
+"Café, por favor. Há também fruta fresca?"
+],
+[
+"Ober",
+"Ja, het buffet staat daar.",
+"iá, het büfé stát dár",
+"Sim, o buffet está ali."
+],
+[
+"Ana",
+"Dank u wel. Heerlijk!",
+"dank ü vél. hêrlek",
+"Obrigada. Delicioso!"
+]
+],
+"notas": [
+"“Het buffet” = o buffet.",
+"“Vers fruit” = fruta fresca."
+]
+},
+{
+"n": 126,
+"t": "Revisão (lições 120–125)",
+"tipo": "revisao",
+"l": [
+[
+"Opticien",
+"Wanneer was uw laatste oogtest?",
+"uanér uas üu látste ôrhtest",
+"Quando foi o seu último exame de vista?"
+],
+[
+"Ana",
+"Twee jaar geleden.",
+"tvê iár rheléden",
+"Há dois anos."
+],
+[
+"Medewerker",
+"Heeft u de afhaalkaart?",
+"hêft ü de áfhálkart",
+"Tem o aviso de levantamento?"
+],
+[
+"Ana",
+"Ja, hier is de code.",
+"iá, hír is de kôde",
+"Sim, aqui está o código."
+],
+[
+"Adviseur",
+"Hoeveel kunt u per maand opzijzetten?",
+"huvêl kunt ü per mant ópzéizeten",
+"Quanto pode pôr de lado por mês?"
+],
+[
+"Ana",
+"Ongeveer driehonderd euro.",
+"onrhevêer drí-hóndert êuro",
+"Cerca de trezentos euros."
+],
+[
+"Docent",
+"Heb je al een cv?",
+"hep iê al en sêvê",
+"Já tens um currículo?"
+],
+[
+"Ana",
+"Ja, maar ik moet het nog aanpassen.",
+"iá, mar ik mut het norh ánpásen",
+"Sim, mas ainda tenho de o ajustar."
+],
+[
+"Hersteller",
+"Dat is zo gepiept.",
+"dat is zô rhepípt",
+"Isso resolve-se num instante."
+],
+[
+"Ana",
+"Hoeveel kost dat?",
+"huvêl kost dat",
+"Quanto custa?"
+],
+[
+"Ana",
+"Koffie, graag. Is er ook vers fruit?",
+"kófi, rhrarh. is er ôk vers frêut",
+"Café, por favor. Há também fruta fresca?"
+],
+[
+"Ober",
+"Ja, het buffet staat daar.",
+"iá, het büfé stát dár",
+"Sim, o buffet está ali."
+]
+],
+"notas": [
+"Revê as notas das lições 120 a 125.",
+"Cobre a coluna do português e diz cada frase em voz alta.",
+"Faz o exercício de tradução sem olhar para as frases."
+]
+}
+]

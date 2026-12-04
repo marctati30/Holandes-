@@ -1,0 +1,74 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "vermelden",
+"pt": "mencionar",
+"pron": "fermélden",
+"cat": "verbo",
+"info": "vermeld · vermeldde · vermeld (hebben)",
+"ex": "Vermeld uw naam op het formulier.",
+"expt": "Mencione o seu nome no formulário.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "onthouden",
+"pt": "memorizar / lembrar",
+"pron": "onthôuden",
+"cat": "verbo",
+"info": "onthoud · onthield · onthouden (hebben)",
+"ex": "Ik onthoud de woorden snel.",
+"expt": "Memorizo as palavras depressa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bevatten",
+"pt": "conter",
+"pron": "bevátten",
+"cat": "verbo",
+"info": "bevat · bevatte · bevat (hebben)",
+"ex": "Deze doos bevat boeken.",
+"expt": "Esta caixa contém livros.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "omvatten",
+"pt": "abranger",
+"pron": "omvátten",
+"cat": "verbo",
+"info": "omvat · omvatte · omvat (hebben)",
+"ex": "De cursus omvat twaalf lessen.",
+"expt": "O curso abrange doze lições.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "benadrukken",
+"pt": "salientar",
+"pron": "benádruken",
+"cat": "verbo",
+"info": "benadruk · benadrukte · benadrukt (hebben)",
+"ex": "Zij benadrukt het belang van oefenen.",
+"expt": "Ela salienta a importância de praticar.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "samenhangen",
+"pt": "estar relacionado",
+"pron": "sámenhángen",
+"cat": "verbo",
+"info": "hang samen · hing samen · samengehangen (hebben)",
+"ex": "Deze feiten hangen samen.",
+"expt": "Estes factos estão relacionados.",
+"ctx": "quotidiano"
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bedenken",
+"pt": "pensar em / inventar",
+"pron": "bedénken",
+"cat": "verbo",
+"info": "bedenk · bedacht · bedacht (hebben)",
+"ex": "Wij bedenken een oplossing.",
+"expt": "Pensamos numa solução.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "uitvinden",
+"pt": "inventar",
+"pron": "êutvinden",
+"cat": "verbo",
+"info": "vind uit · vond uit · uitgevonden (hebben)",
+"ex": "Zij vindt een nieuwe machine uit.",
+"expt": "Ela inventa uma máquina nova.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "ontwerpen",
+"pt": "projetar / desenhar",
+"pron": "ontuérpen",
+"cat": "verbo",
+"info": "ontwerp · ontwierp · ontworpen (hebben)",
+"ex": "Hij ontwerpt een huis.",
+"expt": "Ele projeta uma casa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bouwen",
+"pt": "construir",
+"pron": "bâuen",
+"cat": "verbo",
+"info": "bouw · bouwde · gebouwd (hebben)",
+"ex": "Zij bouwen een brug.",
+"expt": "Eles constroem uma ponte.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "verbouwen",
+"pt": "renovar (obras)",
+"pron": "ferbâuen",
+"cat": "verbo",
+"info": "verbouw · verbouwde · verbouwd (hebben)",
+"ex": "Wij verbouwen de keuken.",
+"expt": "Estamos a renovar a cozinha.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "slopen",
+"pt": "demolir",
+"pron": "slôpen",
+"cat": "verbo",
+"info": "sloop · sloopte · gesloopt (hebben)",
+"ex": "Men sloopt het oude gebouw.",
+"expt": "Demole-se o edifício antigo.",
+"ctx": "quotidiano"
+}
+]

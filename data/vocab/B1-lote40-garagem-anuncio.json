@@ -1,0 +1,62 @@
+[
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de advertentie",
+"pt": "o anúncio",
+"pron": "advertênsi",
+"cat": "substantivo",
+"info": "pl. de advertenties",
+"ex": "Ik lees de advertentie.",
+"expt": "Leio o anúncio.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de accu",
+"pt": "a bateria (do carro)",
+"pron": "áku",
+"cat": "substantivo",
+"info": "pl. de accu’s",
+"ex": "De accu is leeg.",
+"expt": "A bateria está descarregada.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de kies",
+"pt": "o dente molar",
+"pron": "kis",
+"cat": "substantivo",
+"info": "pl. de kiezen",
+"ex": "Mijn kies doet pijn.",
+"expt": "Dói-me o dente molar.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bekijken",
+"pt": "ver / examinar",
+"pron": "bekéiken",
+"cat": "verbo",
+"info": "bekijk · bekeek · bekeken (hebben)",
+"ex": "Wij bekijken het huis morgen.",
+"expt": "Vemos a casa amanhã.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "afslaan",
+"pt": "recusar",
+"pron": "áfslán",
+"cat": "verbo",
+"info": "sla af · sloeg af · afgeslagen (hebben)",
+"ex": "Zij slaat de uitnodiging af.",
+"expt": "Ela recusa o convite.",
+"ctx": "quotidiano"
+}
+]

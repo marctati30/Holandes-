@@ -1,0 +1,86 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "overwinnen",
+"pt": "vencer",
+"pron": "ôverúinen",
+"cat": "verbo",
+"info": "overwin · overwon · overwonnen (hebben)",
+"ex": "Zij overwint haar angst.",
+"expt": "Ela vence o medo.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "opgroeien",
+"pt": "crescer (como criança)",
+"pron": "ópgrúien",
+"cat": "verbo",
+"info": "groei op · groeide op · opgegroeid (zijn)",
+"ex": "Hij is in Gent opgegroeid.",
+"expt": "Ele cresceu em Gante.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "verdwalen",
+"pt": "perder-se",
+"pron": "ferduálen",
+"cat": "verbo",
+"info": "verdwaal · verdwaalde · verdwaald (zijn)",
+"ex": "Wij zijn verdwaald in de stad.",
+"expt": "Perdemo-nos na cidade.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "ontsnappen",
+"pt": "escapar",
+"pron": "ontsnápen",
+"cat": "verbo",
+"info": "ontsnap · ontsnapte · ontsnapt (zijn)",
+"ex": "De kat is ontsnapt.",
+"expt": "O gato escapou.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "ruilen",
+"pt": "trocar",
+"pron": "rêulen",
+"cat": "verbo",
+"info": "ruil · ruilde · geruild (hebben)",
+"ex": "Ik ruil mijn jas voor een andere.",
+"expt": "Troco o meu casaco por outro.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "inpakken",
+"pt": "embalar / fazer as malas",
+"pron": "ínpáken",
+"cat": "verbo",
+"info": "pak in · pakte in · ingepakt (hebben)",
+"ex": "Ik pak mijn koffer in.",
+"expt": "Faço a mala.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "uitpakken",
+"pt": "desembalar",
+"pron": "êutpáken",
+"cat": "verbo",
+"info": "pak uit · pakte uit · uitgepakt (hebben)",
+"ex": "Ik pak de dozen uit.",
+"expt": "Desembalo as caixas.",
+"ctx": "quotidiano"
+}
+]

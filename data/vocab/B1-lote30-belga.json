@@ -1,0 +1,74 @@
+[
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "weeral",
+"pt": "outra vez",
+"pron": "vêral",
+"cat": "variante belga",
+"info": "NL: weer",
+"ex": "Hij is weeral te laat.",
+"expt": "Ele está outra vez atrasado.",
+"ctx": "neerlandês da Bélgica (Flandres)"
+},
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "straf",
+"pt": "impressionante / incrível",
+"pron": "straf",
+"cat": "variante belga",
+"info": "NL: geweldig",
+"ex": "Dat is straf!",
+"expt": "Isso é impressionante!",
+"ctx": "neerlandês da Bélgica (Flandres)"
+},
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "kuisen",
+"pt": "limpar",
+"pron": "kêusen",
+"cat": "variante belga",
+"info": "NL: schoonmaken · kuis · kuisde · gekuisd (hebben)",
+"ex": "Ik kuis het huis.",
+"expt": "Limpo a casa.",
+"ctx": "neerlandês da Bélgica (Flandres)"
+},
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "de boekentas",
+"pt": "a mochila escolar",
+"pron": "bûkentas",
+"cat": "variante belga",
+"info": "NL: de schooltas / rugzak",
+"ex": "Zijn boekentas is zwaar.",
+"expt": "A mochila dele é pesada.",
+"ctx": "neerlandês da Bélgica (Flandres)"
+},
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "tof",
+"pt": "fixe / giro",
+"pron": "tof",
+"cat": "variante belga",
+"info": "muito usado na Flandres",
+"ex": "Dat is tof!",
+"expt": "Isso é fixe!",
+"ctx": "neerlandês da Bélgica (Flandres)"
+},
+{
+"lvl": "B1",
+"tema": "Variantes belgas (Flandres)",
+"nl": "zagen",
+"pt": "chatear / insistir (coloquial)",
+"pron": "zárhen",
+"cat": "variante belga",
+"info": "NL: zeuren",
+"ex": "Zaag niet zo!",
+"expt": "Não chateies assim!",
+"ctx": "neerlandês da Bélgica (Flandres)"
+}
+]

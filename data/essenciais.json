@@ -1,0 +1,882 @@
+{
+"nota": "Ordem aproximada, baseada em frequência geral do neerlandês escrito e falado; não foi confirmada num corpus oficial.",
+"palavras": [
+[
+"de",
+"de",
+"o / a (artigo definido)"
+],
+[
+"het",
+"et",
+"o (artigo neutro)"
+],
+[
+"een",
+"en",
+"um / uma"
+],
+[
+"en",
+"en",
+"e"
+],
+[
+"van",
+"fan",
+"de"
+],
+[
+"ik",
+"ik",
+"eu"
+],
+[
+"te",
+"te",
+"para / a (com infinitivo)"
+],
+[
+"dat",
+"dat",
+"que / aquele"
+],
+[
+"die",
+"di",
+"que / aquele(a)"
+],
+[
+"in",
+"in",
+"em"
+],
+[
+"is",
+"is",
+"é / está"
+],
+[
+"niet",
+"nit",
+"não"
+],
+[
+"zijn",
+"zéin",
+"ser / seu"
+],
+[
+"op",
+"op",
+"em / em cima de"
+],
+[
+"aan",
+"ân",
+"a / junto a"
+],
+[
+"met",
+"met",
+"com"
+],
+[
+"als",
+"als",
+"se / quando"
+],
+[
+"voor",
+"vôr",
+"para / antes de"
+],
+[
+"er",
+"er",
+"lá / aí (partícula)"
+],
+[
+"maar",
+"mar",
+"mas"
+],
+[
+"om",
+"om",
+"para / às (hora)"
+],
+[
+"dan",
+"dan",
+"então / do que"
+],
+[
+"of",
+"of",
+"ou / se"
+],
+[
+"wat",
+"uat",
+"o que"
+],
+[
+"mijn",
+"mein",
+"meu / minha"
+],
+[
+"dit",
+"dit",
+"isto"
+],
+[
+"zo",
+"zô",
+"assim"
+],
+[
+"door",
+"dôr",
+"por / através de"
+],
+[
+"over",
+"ôver",
+"sobre"
+],
+[
+"ze",
+"ze",
+"eles / ela(s)"
+],
+[
+"bij",
+"bêi",
+"junto a / em casa de"
+],
+[
+"ook",
+"ôk",
+"também"
+],
+[
+"tot",
+"tot",
+"até"
+],
+[
+"je",
+"ie",
+"tu / teu"
+],
+[
+"uit",
+"êut",
+"de / fora"
+],
+[
+"naar",
+"nár",
+"para (direção)"
+],
+[
+"hoe",
+"hu",
+"como"
+],
+[
+"heeft",
+"hêft",
+"tem"
+],
+[
+"hebben",
+"hébben",
+"ter"
+],
+[
+"deze",
+"dêze",
+"este(s) / esta(s)"
+],
+[
+"u",
+"ü",
+"o senhor / a senhora (formal)"
+],
+[
+"want",
+"uant",
+"porque (explicação)"
+],
+[
+"nog",
+"norh",
+"ainda"
+],
+[
+"zal",
+"zal",
+"vai (futuro)"
+],
+[
+"me",
+"me",
+"me"
+],
+[
+"nu",
+"nü",
+"agora"
+],
+[
+"geen",
+"rhên",
+"nenhum / não…"
+],
+[
+"omdat",
+"omdát",
+"porque (causa)"
+],
+[
+"iets",
+"íts",
+"algo"
+],
+[
+"worden",
+"uórden",
+"tornar-se / ser (passiva)"
+],
+[
+"toch",
+"torh",
+"no entanto"
+],
+[
+"al",
+"al",
+"já / todo"
+],
+[
+"veel",
+"vêl",
+"muito"
+],
+[
+"meer",
+"mêr",
+"mais"
+],
+[
+"doen",
+"dun",
+"fazer"
+],
+[
+"moet",
+"mut",
+"tem de"
+],
+[
+"ben",
+"ben",
+"sou / estou"
+],
+[
+"zonder",
+"zónder",
+"sem"
+],
+[
+"kan",
+"kan",
+"pode / sabe"
+],
+[
+"hun",
+"hun",
+"deles"
+],
+[
+"dus",
+"dus",
+"portanto"
+],
+[
+"alles",
+"áles",
+"tudo"
+],
+[
+"ja",
+"iá",
+"sim"
+],
+[
+"hier",
+"hír",
+"aqui"
+],
+[
+"wie",
+"vi",
+"quem"
+],
+[
+"altijd",
+"áltêit",
+"sempre"
+],
+[
+"ons",
+"ons",
+"nosso / nos"
+],
+[
+"zelf",
+"zelf",
+"próprio"
+],
+[
+"tegen",
+"têrhen",
+"contra"
+],
+[
+"na",
+"ná",
+"depois de"
+],
+[
+"wil",
+"uil",
+"quer"
+],
+[
+"kon",
+"kon",
+"podia"
+],
+[
+"niets",
+"níts",
+"nada"
+],
+[
+"uw",
+"üu",
+"seu (formal)"
+],
+[
+"iemand",
+"ímant",
+"alguém"
+],
+[
+"geweest",
+"rhevêst",
+"estado / sido"
+],
+[
+"andere",
+"ándere",
+"outro(s)"
+],
+[
+"goed",
+"rhut",
+"bom / bem"
+],
+[
+"groot",
+"rhrôt",
+"grande"
+],
+[
+"klein",
+"klein",
+"pequeno"
+],
+[
+"nieuw",
+"níu",
+"novo"
+],
+[
+"dag",
+"darh",
+"dia"
+],
+[
+"jaar",
+"iár",
+"ano"
+],
+[
+"tijd",
+"têit",
+"tempo"
+],
+[
+"man",
+"man",
+"homem"
+],
+[
+"vrouw",
+"vrau",
+"mulher"
+],
+[
+"kind",
+"kint",
+"criança"
+],
+[
+"huis",
+"hêus",
+"casa"
+],
+[
+"werk",
+"uerk",
+"trabalho"
+],
+[
+"land",
+"lant",
+"país"
+],
+[
+"water",
+"uáter",
+"água"
+],
+[
+"weten",
+"uêten",
+"saber"
+],
+[
+"komen",
+"kômen",
+"vir"
+],
+[
+"gaan",
+"rhán",
+"ir"
+],
+[
+"zien",
+"zin",
+"ver"
+],
+[
+"maken",
+"máken",
+"fazer / criar"
+],
+[
+"zeggen",
+"zérhen",
+"dizer"
+],
+[
+"willen",
+"uílen",
+"querer"
+],
+[
+"kunnen",
+"kúnnen",
+"poder"
+],
+[
+"moeten",
+"múten",
+"ter de"
+]
+],
+"frases": [
+{
+"sec": "Cumprimentar e apresentar-se",
+"itens": [
+[
+"Hallo, hoe gaat het?",
+"hálo, hu rhát het",
+"Olá, como vai?"
+],
+[
+"Het gaat goed, dank je.",
+"het rhát rhút, dank iê",
+"Estou bem, obrigado."
+],
+[
+"Hoe heet je?",
+"hu hêt iê",
+"Como te chamas?"
+],
+[
+"Ik heet Ana.",
+"ik hêt ána",
+"Chamo-me Ana."
+],
+[
+"Waar kom je vandaan?",
+"uár kom iê vandán",
+"De onde és?"
+],
+[
+"Ik kom uit Portugal.",
+"ik kom êut pórtugal",
+"Venho de Portugal."
+],
+[
+"Leuk je te ontmoeten.",
+"lêuk iê te ontmútên",
+"Prazer em conhecer-te."
+]
+]
+},
+{
+"sec": "Cortesia",
+"itens": [
+[
+"Alsjeblieft.",
+"alchiêblift",
+"Por favor / aqui tens."
+],
+[
+"Dank je wel.",
+"dank iê vél",
+"Obrigado."
+],
+[
+"Graag gedaan.",
+"rhrarh rhedán",
+"De nada."
+],
+[
+"Sorry.",
+"sóri",
+"Desculpa."
+],
+[
+"Pardon.",
+"pardón",
+"Com licença / desculpe."
+],
+[
+"Geen probleem.",
+"rhên probleem",
+"Sem problema."
+]
+]
+},
+{
+"sec": "Quando não percebes",
+"itens": [
+[
+"Ik begrijp het niet.",
+"ik berhrêip het nit",
+"Não percebo."
+],
+[
+"Kunt u dat herhalen?",
+"kunt ü dat herrhálen",
+"Pode repetir?"
+],
+[
+"Kunt u langzamer praten?",
+"kunt ü lángzamer práten",
+"Pode falar mais devagar?"
+],
+[
+"Spreekt u Engels?",
+"sprêkt ü énrhels",
+"Fala inglês?"
+],
+[
+"Wat betekent dit?",
+"uat betêkent dit",
+"O que significa isto?"
+],
+[
+"Kunt u Nederlands met mij praten?",
+"kunt ü nêderlants met mêi práten",
+"Pode falar neerlandês comigo?"
+]
+]
+},
+{
+"sec": "No restaurante",
+"itens": [
+[
+"Een tafel voor twee, alstublieft.",
+"en tafel vôr tvê, alstüblift",
+"Uma mesa para dois, por favor."
+],
+[
+"Ik wil graag een koffie.",
+"ik uil rhrarh en kófi",
+"Queria um café."
+],
+[
+"Wat raadt u aan?",
+"uat rat ü án",
+"O que recomenda?"
+],
+[
+"De rekening, alstublieft.",
+"de rêkening, alstüblift",
+"A conta, por favor."
+],
+[
+"Het smaakt heerlijk.",
+"het smákt hêrlek",
+"Está delicioso."
+],
+[
+"Ik ben allergisch voor noten.",
+"ik ben alérrhis vôr nôten",
+"Sou alérgico a frutos secos."
+]
+]
+},
+{
+"sec": "Compras",
+"itens": [
+[
+"Hoeveel kost dit?",
+"huvêl kost dit",
+"Quanto custa isto?"
+],
+[
+"Mag ik met pin betalen?",
+"mar ik met pin betálen",
+"Posso pagar com cartão?"
+],
+[
+"Ik zoek een jas.",
+"ik zôk en iás",
+"Procuro um casaco."
+],
+[
+"Heeft u een andere maat?",
+"hêft ü en ándere mát",
+"Tem outro tamanho?"
+],
+[
+"Ik neem deze.",
+"ik nêm dêze",
+"Levo este."
+]
+]
+},
+{
+"sec": "Transportes e direções",
+"itens": [
+[
+"Waar is het station?",
+"uár is het státsion",
+"Onde é a estação?"
+],
+[
+"Hoe laat vertrekt de trein?",
+"hu lát fertrékt de trein",
+"A que horas parte o comboio?"
+],
+[
+"Welk perron?",
+"uélk perón",
+"Que plataforma?"
+],
+[
+"Ga rechtdoor.",
+"rhá rerhtdôr",
+"Siga em frente."
+],
+[
+"Is het ver?",
+"is het ver",
+"É longe?"
+],
+[
+"Een kaartje naar Utrecht, alstublieft.",
+"en kártie nár ütrerht, alstüblift",
+"Um bilhete para Utreque, por favor."
+]
+]
+},
+{
+"sec": "Saúde",
+"itens": [
+[
+"Ik heb hoofdpijn.",
+"ik hep hôftpein",
+"Tenho dor de cabeça."
+],
+[
+"Ik voel me niet goed.",
+"ik vul me nit rhut",
+"Não me sinto bem."
+],
+[
+"Ik heb een afspraak.",
+"ik hep en afsprák",
+"Tenho uma consulta / marcação."
+],
+[
+"Waar is de apotheek?",
+"uár is de apotêk",
+"Onde fica a farmácia?"
+],
+[
+"Bel een ambulance!",
+"bel en ambülánse",
+"Chame uma ambulância!"
+]
+]
+},
+{
+"sec": "Opinião e conversa",
+"itens": [
+[
+"Wat vind jij ervan?",
+"uat vint iêi ervan",
+"O que achas disso?"
+],
+[
+"Ik ben het ermee eens.",
+"ik ben het ermê êns",
+"Concordo."
+],
+[
+"Dat klopt.",
+"dat klopt",
+"Isso está certo."
+],
+[
+"Dat hangt ervan af.",
+"dat hángt érvan áf",
+"Depende."
+],
+[
+"Misschien.",
+"misrhín",
+"Talvez."
+],
+[
+"Natuurlijk!",
+"natürlek",
+"Claro!"
+]
+]
+},
+{
+"sec": "Tempo e planos",
+"itens": [
+[
+"Hoe laat is het?",
+"hu lát is het",
+"Que horas são?"
+],
+[
+"Zullen we afspreken?",
+"zúlen uê afsprêken",
+"Combinamos?"
+],
+[
+"Tot morgen!",
+"tot mórrhen",
+"Até amanhã!"
+],
+[
+"Ik heb geen tijd.",
+"ik hep rhên têit",
+"Não tenho tempo."
+]
+]
+},
+{
+"sec": "Telefone",
+"itens": [
+[
+"Met Ana.",
+"met ána",
+"Fala a Ana."
+],
+[
+"Kan ik meneer Jansen spreken?",
+"kan ik menêr iánsen sprêken",
+"Posso falar com o senhor Jansen?"
+],
+[
+"Ik bel later terug.",
+"ik bel láter terúrh",
+"Ligo mais tarde."
+],
+[
+"De verbinding is slecht.",
+"de ferbínding is slerht",
+"A ligação está má."
+]
+]
+}
+],
+"dicas": [
+{
+"t": "Aprende o artigo com cada nome",
+"x": "Escreve sempre “de huis” ou “het huis”, nunca só “huis”. Cerca de três em cada quatro nomes usam “de”; os diminutivos (-je) e muitos nomes de ideias abstratas usam “het”."
+},
+{
+"t": "Posição do verbo",
+"x": "Na frase normal, o verbo conjugado fica em 2.ª posição: “Vandaag werk ik”. Nas subordinadas (omdat, dat, als) vai para o fim: “…omdat ik moe ben”."
+},
+{
+"t": "Pede com “graag”",
+"x": "“Ik wil graag een koffie” é a forma educada e muito comum de pedir algo. Evita dizer só “Ik wil een koffie”, que soa seco."
+},
+{
+"t": "Je/jij ou u?",
+"x": "“Je/jij” é informal (amigos, colegas, jovens). “U” é formal (clientes, desconhecidos mais velhos, cartas). Na dúvida, começa por “u” e muda se te disserem “je”."
+},
+{
+"t": "Treina o “g” e o “ui”",
+"x": "São os sons mais difíceis para falantes de português. Pratica dez minutos por dia com palavras como goed, lachen, huis e uit, e compara com o áudio."
+},
+{
+"t": "Verbos separáveis",
+"x": "Muitos verbos têm uma partícula que se separa: “opbellen” → “Ik bel je op”. No infinitivo e nas subordinadas juntam-se: “…dat ik je opbel”."
+},
+{
+"t": "Números e horas",
+"x": "Nos números, as unidades vêm primeiro: 21 = eenentwintig (“um-e-vinte”). “Half drie” é 2h30 (meia hora para as três), não 3h30."
+},
+{
+"t": "Falsos amigos com o inglês",
+"x": "Se sabes inglês, cuidado: “slim” é inteligente, “gift” é veneno, “rug” são as costas. Verifica sempre no dicionário."
+},
+{
+"t": "Estudo curto e todos os dias",
+"x": "Dez a quinze minutos por dia valem mais do que duas horas ao fim de semana. Usa os cartões (revisão espaçada) e repete as frases em voz alta."
+},
+{
+"t": "Pede para continuarem em neerlandês",
+"x": "Muitos neerlandeses mudam para inglês ao notarem sotaque. Diz: “Kunt u Nederlands met mij praten?” e continua a treinar."
+},
+{
+"t": "Ouve neerlandês simples",
+"x": "Procura noticiários em linguagem simples, podcasts lentos e canções com letra, e acompanha a letra. Repara em expressões que se repetem."
+},
+{
+"t": "Usa a apostila e a aplicação juntas",
+"x": "A apostila serve para rever em papel, com as caixas [ ] para marcar. A aplicação serve para ouvir, jogar com o Quiz e o jogo de Pares, e repetir as palavras difíceis."
+}
+]
+}

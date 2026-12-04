@@ -1,0 +1,98 @@
+[
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de doos",
+"pt": "a caixa",
+"pron": "dôs",
+"cat": "substantivo",
+"info": "pl. de dozen",
+"ex": "Ik pak de dozen in.",
+"expt": "Arrumo as caixas.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de slagroom",
+"pt": "as natas batidas",
+"pron": "slárhrôm",
+"cat": "substantivo",
+"info": "",
+"ex": "Ik wil slagroom bij de taart.",
+"expt": "Quero natas batidas com o bolo.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de appeltaart",
+"pt": "a tarte de maçã",
+"pron": "ápeltart",
+"cat": "substantivo",
+"info": "pl. de appeltaarten",
+"ex": "De appeltaart is warm.",
+"expt": "A tarte de maçã está quente.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "het afscheid",
+"pt": "a despedida",
+"pron": "áfsrhêit",
+"cat": "substantivo",
+"info": "pl. de afscheiden",
+"ex": "Het afscheid was emotioneel.",
+"expt": "A despedida foi emocionante.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "beter",
+"pt": "melhor",
+"pron": "bêter",
+"cat": "adjetivo",
+"info": "comparativo",
+"ex": "Het gaat beter vandaag.",
+"expt": "Hoje está melhor.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "groter",
+"pt": "maior",
+"pron": "rhrôter",
+"cat": "adjetivo",
+"info": "comparativo",
+"ex": "Dit huis is groter.",
+"expt": "Esta casa é maior.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "kleiner",
+"pt": "mais pequeno",
+"pron": "klêiner",
+"cat": "adjetivo",
+"info": "comparativo",
+"ex": "Mijn tas is kleiner.",
+"expt": "A minha mala é mais pequena.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "slechter",
+"pt": "pior",
+"pron": "slérhter",
+"cat": "adjetivo",
+"info": "comparativo",
+"ex": "Het weer is slechter.",
+"expt": "O tempo está pior.",
+"ctx": "quotidiano"
+}
+]

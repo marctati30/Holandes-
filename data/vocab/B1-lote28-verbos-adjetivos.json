@@ -1,0 +1,122 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bedoelen",
+"pt": "querer dizer / referir-se a",
+"pron": "bedúlen",
+"cat": "verbo",
+"info": "bedoel · bedoelde · bedoeld (hebben)",
+"ex": "Wat bedoel je daarmee?",
+"expt": "O que queres dizer com isso?",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "merken",
+"pt": "notar",
+"pron": "mérken",
+"cat": "verbo",
+"info": "merk · merkte · gemerkt (hebben)",
+"ex": "Ik merk dat je moe bent.",
+"expt": "Noto que estás cansado.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "blijken",
+"pt": "revelar-se / ver-se que",
+"pron": "bléiken",
+"cat": "verbo",
+"info": "blijk · bleek · gebleken (zijn)",
+"ex": "Het blijkt dat hij gelijk had.",
+"expt": "Vê-se que ele tinha razão.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "lijken op",
+"pt": "parecer-se com",
+"pron": "léiken op",
+"cat": "verbo",
+"info": "lijk · leek · geleken (hebben)",
+"ex": "Hij lijkt op zijn vader.",
+"expt": "Ele parece-se com o pai.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "kiezen voor",
+"pt": "optar por",
+"pron": "kízen vôr",
+"cat": "verbo",
+"info": "kies · koos · gekozen (hebben)",
+"ex": "Ik kies voor de trein.",
+"expt": "Opto pelo comboio.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "denken aan",
+"pt": "pensar em",
+"pron": "dénken án",
+"cat": "verbo",
+"info": "denk · dacht · gedacht (hebben)",
+"ex": "Ik denk aan mijn familie.",
+"expt": "Penso na minha família.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "bijzonder",
+"pt": "especial / particular",
+"pron": "bêizónder",
+"cat": "adjetivo",
+"info": "",
+"ex": "Dit is een bijzondere dag.",
+"expt": "Este é um dia especial.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "normaal",
+"pt": "normal",
+"pron": "normál",
+"cat": "adjetivo",
+"info": "",
+"ex": "Dat is heel normaal.",
+"expt": "Isso é perfeitamente normal.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "gewoon",
+"pt": "simples / normal",
+"pron": "rhevôn",
+"cat": "adjetivo",
+"info": "",
+"ex": "Het is gewoon een idee.",
+"expt": "É simplesmente uma ideia.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "eigen",
+"pt": "próprio",
+"pron": "êirhen",
+"cat": "adjetivo",
+"info": "",
+"ex": "Ik heb mijn eigen kamer.",
+"expt": "Tenho o meu próprio quarto.",
+"ctx": "quotidiano"
+}
+]

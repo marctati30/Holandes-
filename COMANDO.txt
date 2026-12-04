@@ -1,0 +1,10 @@
+COPIA TUDO O QUE ESTÁ ENTRE AS LINHAS E COLA NO CLAUDE CODE:
+------------------------------------------------------------
+Lê o ficheiro CLAUDE.md desta pasta e executa o projeto completo sem fazer perguntas.
+
+1. Completa o vocabulário até cerca de 4000 entradas únicas (A1 600, A2 800, B1 1000, B2 1000, C1 600), em lotes de cerca de 100 entradas, um ficheiro por nível e tema em data/vocab/. Confirma na internet (Woordenlijst Nederlandse Taal, Van Dale, Taalunie, NT2) para não inventar palavras nem traduções. Depois de cada lote corre: python3 build.py e corrige todos os erros antes de continuar.
+2. Escreve pelo menos 20 diálogos em data/dialogues.json.
+3. Completa a gramática A1 a C1 em data/grammar.json e acrescenta exercícios e testes por nível na aplicação.
+4. No fim corre python3 build.py e mostra-me o resultado. Só diz que está pronto se disser ATINGIDA e Erros: 0.
+Se parares, eu escrevo "Continua" e tu segues de onde ficaste.
+------------------------------------------------------------

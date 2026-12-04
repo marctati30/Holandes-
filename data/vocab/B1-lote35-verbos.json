@@ -1,0 +1,50 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "onderhandelen",
+"pt": "negociar",
+"pron": "onderhándelen",
+"cat": "verbo",
+"info": "onderhandel · onderhandelde · onderhandeld (hebben)",
+"ex": "Wij onderhandelen over de prijs.",
+"expt": "Negociamos o preço.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "overleven",
+"pt": "sobreviver",
+"pron": "ôverlêven",
+"cat": "verbo",
+"info": "overleef · overleefde · overleefd (hebben)",
+"ex": "Hij overleeft de winter.",
+"expt": "Ele sobrevive ao inverno.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "bewonen",
+"pt": "habitar",
+"pron": "bevônen",
+"cat": "verbo",
+"info": "bewoon · bewoonde · bewoond (hebben)",
+"ex": "Zij bewonen een oud huis.",
+"expt": "Eles habitam uma casa antiga.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "aanmoedigen",
+"pt": "encorajar",
+"pron": "ánmudirhen",
+"cat": "verbo",
+"info": "moedig aan · moedigde aan · aangemoedigd (hebben)",
+"ex": "Zij moedigt hem aan.",
+"expt": "Ela encoraja-o.",
+"ctx": "quotidiano"
+}
+]

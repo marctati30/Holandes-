@@ -1,0 +1,54 @@
+# Projeto: Holandês na Prática (PWA offline, Netlify)
+Curso de neerlandês (Países Baixos) A1–C1 para falantes de português. Spec completa: PROMPT_MESTRE.md.
+
+## Estrutura
+- index.html — aplicação (não precisa de alterações para crescer o vocabulário).
+- data/vocab/*.json — UM ficheiro por nível e tema (ex.: A1-familia.json). Lista de objetos:
+  {"lvl":"A1","tema":"Família","nl":"de moeder","pt":"a mãe","pron":"mudêr","cat":"substantivo","info":"pl. de moeders","ex":"Mijn moeder woont in Utrecht.","expt":"A minha mãe vive em Utreque.","ctx":"informal/formal/quotidiano"}
+  Verbos: info = "presente · passado · particípio (auxiliar)", ex. "woon · woonde · gewoond (hebben)".
+- data/grammar.json, sounds.json, dialogues.json — ver formato existente.
+- build.py — junta data/vocab/*.json em data/vocab.json, valida e atualiza a cache offline. Corre-o após cada lote.
+
+## Regras de conteúdo
+- Metas: A1 600, A2 800, B1 1000, B2 1000, C1 600 (total ~4000; mínimo 3000). Sem duplicados.
+- Neerlandês padrão dos Países Baixos; marcar registo (formal/informal/coloquial) em "ctx".
+- Pronúncia aproximada para português (g/ch = rh, ui = êu-i, ij/ei = êi, ou/au = au).
+- Não inventar palavras nem traduções; confirmar na internet (Woordenlijst Nederlandse Taal, Van Dale, Taalunie, NT2).
+- Trabalhar por lotes de ~100 entradas: escrever ficheiro, correr `python3 build.py`, corrigir erros, repetir.
+- Nunca declarar a contagem sem o build.py a confirmar.
+- Ao terminar: acrescentar diálogos (20 situações do PROMPT_MESTRE), gramática A2–C1 com exercícios e testes por nível.
+
+## Temas de vocabulário (distribuir pelos níveis; acrescentar outros se necessário)
+Cumprimentos; família; números/datas/horas; dias/meses/estações; cores/formas; corpo; saúde; alimentação; restaurante/café; supermercado; vestuário; casa; limpeza; cidade; transportes; automóvel; aeroporto/estação; hotel; trabalho/profissões; escritório; negócios; dinheiro/bancos; educação; escola/universidade; tecnologia; internet; telemóvel; desporto; lazer; música/cinema; natureza; animais; meteorologia; emoções; personalidade; relações sociais; conversação; emergências; serviços públicos; burocracia; expressões idiomáticas; verbos; adjetivos; advérbios/conectores; vocabulário profissional e académico; formal/informal; argumentação; sociedade/economia.
+
+## Gramática a cobrir em data/grammar.json (cada ponto com exemplos NL+PT e exercícios)
+A1: pronomes, zijn/hebben, presente, de/het, plural, ordem, perguntas/negação, adjetivos, números/datas. A2: separáveis, modais, perfeito, pretérito simples, possessivos, preposições, comparativo/superlativo, subordinadas. B1: frases complexas, relativas, passiva, conectores, tempos, reflexivos, te+infinitivo, discurso indireto. B2: estruturas complexas, conectores avançados, passiva avançada, condicionais, colocações, registo, idiomáticas. C1: argumentação, nuances, registo académico/profissional, coesão textual.
+
+## Diálogos (data/dialogues.json): pelo menos 20, com pron e PT
+Conhecer alguém; apresentar-se; vizinhos; compras; pedir comida; marcar consulta; médico; procurar emprego; entrevista; colegas; burocracia; alugar casa; telefonar; informações; viajar; reclamações; reunião; opiniões; temas sociais; apresentação profissional.
+
+## Funcionalidades já existentes em index.html (não remover)
+Painel, vocabulário com filtros/favoritos/pesquisa, cartões com revisão espaçada, exercícios com correção, diálogos, gramática, pronúncia, áudio nl-NL, progresso local, exportar/importar JSON, offline (PWA).
+Pode acrescentar: exercícios de gramática, testes por unidade e por nível, compreensão de leitura, completar frases.
+
+## Neerlandês da Bélgica (Flandres)
+Decisão atual do utilizador: o objetivo é comunicar em neerlandês da Bélgica (Flandres). Entradas belgas têm ctx "neerlandês da Bélgica (Flandres)" e info "NL: …"; a app usa voz nl-BE nelas. data/belga.json alimenta o separador Belga. Escrever em neerlandês padrão e marcar o coloquial flamengo.
+
+Nota: index.html inclui o separador Quiz (NL→PT, PT→NL, Ouvir; nível atual ou todos).
+Nota: o separador Dicionário pesquisa NL/PT em todo o vocabulário e navega por letra A–Z.
+
+Nota: gerar_apostila.py cria a apostila PDF a partir de data/*.json (correr build.py antes).
+Nota: index.html inclui o separador Pares (associação de 6 pares NL–PT por rodada).
+Nota: data/essenciais.json (palavras e frases mais usadas, dicas) alimenta o separador Essenciais e a apostila.
+Nota: data/guia.json (guia mental: regras com exemplos) alimenta o separador Guia e a apostila.
+Nota: data/curso.json (lições estilo Assimil) alimenta o separador Curso e o guia PDF. A app tem controlo de velocidade/voz e pronúncia sempre visível (pa() gera aproximação automática quando não existe).
+Nota: separador Vídeos (YouTube/Vimeo/.mp4, guardados em localStorage; vídeos da lição aparecem na lição). Ficheiros locais em videos/.
+Nota: botão Vídeo-aula nas lições (apresentação animada com voz e pausas para repetir, 100% offline; não é vídeo gravado).
+Nota: gerar_audio.py cria MP3 do curso (edge-tts, Piper ou teste); a app tem o separador Áudio (Web Speech).
+Nota: separador Professor (aula só áudio estilo Michel Thomas/Pimsleur: apresentar, construir de trás para a frente, pausa para responder, revisão a intervalos crescentes; microfone opcional para verificar). gerar_audio.py usa a mesma estrutura (passos()).
+Nota: separador Percurso (estilo Duolingo): unidades de 10 palavras por tema/nível, 10 perguntas, 3 vidas, XP, sequência diária, coroas; desbloqueio sequencial.
+
+Nota: idioma de estudo escolhido no 1.º acesso (🇧🇷 português do Brasil / 🇫🇷 français), guardado em localStorage "hnp_lang". i18n.js traduz a interface e converte o português de Portugal em pt-BR (data/lex_br.json); data/fr.json traz as traduções francesas (glossas, frases, lições). Ao acrescentar vocabulário novo, as entradas sem tradução francesa aparecem em português: gerar as traduções e juntá-las em data/fr.json ("m": {texto PT: texto FR}).
+Nota: ecrã Início (continuar lição, meta do dia, palavra do dia) e barra inferior Início/Aprender/Praticar/Consultar/Progresso. Vozes: a app escolhe a melhor voz pt-BR (ou fr) instalada; gerar_audio.py usa pt-BR.
+Nota: gerar_pack.py cria audio/nl/<fnv64>.mp3 (+ audio/index.json) com voz neural flamenga; o app (PK/packPlay) toca esses ficheiros e cai para a voz do aparelho se faltarem. .github/workflows/pages.yml gera o pacote e publica no GitHub Pages (ver GITHUB-LEIA-ME.txt).
+Nota: separador Imagens (Praticar): cartas, escolher e memória com desenhos emoji (data/imagens.json, chave = campo nl do vocabulário).

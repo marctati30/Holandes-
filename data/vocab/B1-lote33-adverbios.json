@@ -1,0 +1,98 @@
+[
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "onderweg",
+"pt": "a caminho",
+"pron": "ónderuérh",
+"cat": "advérbio",
+"info": "",
+"ex": "Ik ben onderweg naar huis.",
+"expt": "Estou a caminho de casa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "tegenwoordig",
+"pt": "atualmente",
+"pron": "têrhenuôrdirh",
+"cat": "advérbio",
+"info": "",
+"ex": "Tegenwoordig werk ik thuis.",
+"expt": "Atualmente trabalho em casa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "voortdurend",
+"pt": "continuamente",
+"pron": "vôrdürend",
+"cat": "advérbio",
+"info": "",
+"ex": "Hij praat voortdurend.",
+"expt": "Ele fala continuamente.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "overigens",
+"pt": "aliás / de resto",
+"pron": "ôverirhens",
+"cat": "advérbio",
+"info": "",
+"ex": "Overigens heb ik je mail ontvangen.",
+"expt": "Aliás, recebi o teu e-mail.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "althans",
+"pt": "pelo menos (restrição)",
+"pron": "áltans",
+"cat": "advérbio",
+"info": "",
+"ex": "Het is gratis, althans voor leden.",
+"expt": "É grátis, pelo menos para os membros.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "desnoods",
+"pt": "se for preciso",
+"pron": "désnôts",
+"cat": "advérbio",
+"info": "",
+"ex": "Ik kom desnoods te voet.",
+"expt": "Vou, se for preciso, a pé.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "toevallig",
+"pt": "por acaso",
+"pron": "túvalirh",
+"cat": "advérbio",
+"info": "",
+"ex": "Ik zag hem toevallig in de stad.",
+"expt": "Vi-o por acaso na cidade.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "kennelijk",
+"pt": "aparentemente",
+"pron": "kénelek",
+"cat": "advérbio",
+"info": "",
+"ex": "Hij is kennelijk ziek.",
+"expt": "Ele está, aparentemente, doente.",
+"ctx": "quotidiano"
+}
+]

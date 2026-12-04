@@ -1,0 +1,5 @@
+TEXTO PARA CRIAR ÁUDIO NO TELEMÓVEL
+- licao-NN-ouvir.txt: só as frases em neerlandês (para ouvir o diálogo).
+- licao-NN-repetir-com-pausas.txt: cada frase seguida de reticências, para o áudio ter uma pausa em que repetes em voz alta. Algumas aplicações ignoram as reticências: se a pausa for curta, aumenta o número de reticências ou carrega mais vezes em pausa.
+- 100-palavras-com-pausas.txt: as 100 palavras mais usadas.
+Cola o texto numa aplicação de texto para voz com voz neerlandesa (de preferência flamenga, nl-BE), escolhe a velocidade lenta e exporta o áudio. Mais pormenores no ficheiro COMO-CRIAR-AUDIO-NO-TELEMOVEL.txt.

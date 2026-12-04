@@ -1,0 +1,62 @@
+[
+{
+"lvl": "B1",
+"tema": "Transportes e viagens",
+"nl": "de boottocht",
+"pt": "o passeio de barco",
+"pron": "bôttorht",
+"cat": "substantivo",
+"info": "pl. de boottochten",
+"ex": "Wij maken een boottocht.",
+"expt": "Fazemos um passeio de barco.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Transportes e viagens",
+"nl": "de verhuiswagen",
+"pt": "a carrinha de mudanças",
+"pron": "ferhêusuarhen",
+"cat": "substantivo",
+"info": "pl. de verhuiswagens",
+"ex": "Wij huren een verhuiswagen.",
+"expt": "Alugamos uma carrinha de mudanças.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "blokkeren",
+"pt": "bloquear",
+"pron": "blokêren",
+"cat": "verbo",
+"info": "blokkeer · blokkeerde · geblokkeerd (hebben)",
+"ex": "Ik blokkeer mijn kaart.",
+"expt": "Bloqueio o meu cartão.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "kapot",
+"pt": "avariado / partido",
+"pron": "kapót",
+"cat": "adjetivo",
+"info": "",
+"ex": "De lift is kapot.",
+"expt": "O elevador está avariado.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "Belgisch",
+"pt": "belga",
+"pron": "bélrhis",
+"cat": "adjetivo",
+"info": "",
+"ex": "Dit is een Belgisch bier.",
+"expt": "Esta é uma cerveja belga.",
+"ctx": "quotidiano"
+}
+]

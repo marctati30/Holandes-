@@ -1,0 +1,98 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "afhalen",
+"pt": "ir levantar (encomenda)",
+"pron": "áfhálen",
+"cat": "verbo",
+"info": "haal af · haalde af · afgehaald (hebben)",
+"ex": "Ik haal mijn pakket af.",
+"expt": "Vou levantar a minha encomenda.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "terugkeren",
+"pt": "regressar",
+"pron": "trérhkêren",
+"cat": "verbo",
+"info": "keer terug · keerde terug · teruggekeerd (zijn)",
+"ex": "Wij keren morgen terug.",
+"expt": "Regressamos amanhã.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "doorverwijzen",
+"pt": "encaminhar",
+"pron": "dôrverváizen",
+"cat": "verbo",
+"info": "verwijs door · verwees door · doorverwezen (hebben)",
+"ex": "De huisarts verwijst mij door.",
+"expt": "O médico de família encaminha-me.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "meebrengen",
+"pt": "trazer consigo",
+"pron": "mêbrengen",
+"cat": "verbo",
+"info": "breng mee · bracht mee · meegebracht (hebben)",
+"ex": "Breng je paspoort mee.",
+"expt": "Traz o teu passaporte.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "meedelen",
+"pt": "comunicar / informar",
+"pron": "mêdêlen",
+"cat": "verbo",
+"info": "deel mee · deelde mee · meegedeeld (hebben)",
+"ex": "Ik deel u het resultaat mee.",
+"expt": "Comunico-lhe o resultado.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "toelichten",
+"pt": "esclarecer",
+"pron": "túlirhten",
+"cat": "verbo",
+"info": "licht toe · lichtte toe · toegelicht (hebben)",
+"ex": "Kunt u dit toelichten?",
+"expt": "Pode esclarecer isto?",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "de opmerking",
+"pt": "a observação",
+"pron": "ópmérking",
+"cat": "substantivo",
+"info": "pl. de opmerkingen",
+"ex": "Ik heb een opmerking.",
+"expt": "Tenho uma observação.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "de toelichting",
+"pt": "a explicação",
+"pron": "túlirhting",
+"cat": "substantivo",
+"info": "pl. de toelichtingen",
+"ex": "Hier is een korte toelichting.",
+"expt": "Aqui está uma breve explicação.",
+"ctx": "quotidiano"
+}
+]

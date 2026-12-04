@@ -1,0 +1,98 @@
+[
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "bovenal",
+"pt": "acima de tudo",
+"pron": "bôvenal",
+"cat": "advérbio",
+"info": "",
+"ex": "Bovenal wil ik gezond blijven.",
+"expt": "Acima de tudo quero manter-me saudável.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "grotendeels",
+"pt": "em grande parte",
+"pron": "rhrôtendêls",
+"cat": "advérbio",
+"info": "",
+"ex": "Het werk is grotendeels klaar.",
+"expt": "O trabalho está em grande parte pronto.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "enigszins",
+"pt": "de certo modo",
+"pron": "ênirhsins",
+"cat": "advérbio",
+"info": "",
+"ex": "Ik ben enigszins teleurgesteld.",
+"expt": "Estou de certo modo desiludido.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "vooralsnog",
+"pt": "por agora / até ver",
+"pron": "vôralsnorh",
+"cat": "advérbio",
+"info": "",
+"ex": "Vooralsnog is er geen probleem.",
+"expt": "Por agora não há problema.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "onlangs",
+"pt": "recentemente",
+"pron": "ónlangs",
+"cat": "advérbio",
+"info": "",
+"ex": "Onlangs ben ik verhuisd.",
+"expt": "Mudei-me recentemente.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "destijds",
+"pt": "na altura",
+"pron": "déstéits",
+"cat": "advérbio",
+"info": "",
+"ex": "Destijds woonde ik in Gent.",
+"expt": "Na altura vivia em Gante.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "voorlopig",
+"pt": "por enquanto",
+"pron": "vôrlôpirh",
+"cat": "advérbio",
+"info": "",
+"ex": "Voorlopig blijf ik thuis.",
+"expt": "Por enquanto fico em casa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "uiteraard",
+"pt": "naturalmente",
+"pron": "êuterárt",
+"cat": "advérbio",
+"info": "",
+"ex": "Uiteraard help ik je.",
+"expt": "Naturalmente ajudo-te.",
+"ctx": "quotidiano"
+}
+]

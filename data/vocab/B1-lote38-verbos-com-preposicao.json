@@ -1,0 +1,98 @@
+[
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "luisteren naar",
+"pt": "ouvir / escutar",
+"pron": "lêusteren nár",
+"cat": "verbo",
+"info": "luister · luisterde · geluisterd (hebben)",
+"ex": "Ik luister naar de radio.",
+"expt": "Ouço a rádio.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "kijken naar",
+"pt": "olhar para / ver",
+"pron": "kêiken nár",
+"cat": "verbo",
+"info": "kijk · keek · gekeken (hebben)",
+"ex": "Wij kijken naar een film.",
+"expt": "Vemos um filme.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "wachten op",
+"pt": "esperar por",
+"pron": "uárhten op",
+"cat": "verbo",
+"info": "wacht · wachtte · gewacht (hebben)",
+"ex": "Ik wacht op de tram.",
+"expt": "Espero pelo elétrico.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "zoeken naar",
+"pt": "procurar (algo)",
+"pron": "zúken nár",
+"cat": "verbo",
+"info": "zoek · zocht · gezocht (hebben)",
+"ex": "Zij zoekt naar haar sleutel.",
+"expt": "Ela procura a chave.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "praten over",
+"pt": "falar sobre",
+"pron": "práten ôver",
+"cat": "verbo",
+"info": "praat · praatte · gepraat (hebben)",
+"ex": "Wij praten over het weekend.",
+"expt": "Falamos sobre o fim de semana.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "denken over",
+"pt": "pensar sobre / opinar",
+"pron": "dénken ôver",
+"cat": "verbo",
+"info": "denk · dacht · gedacht (hebben)",
+"ex": "Wat denk je over dit plan?",
+"expt": "O que pensas deste plano?",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "beginnen met",
+"pt": "começar por / com",
+"pron": "berhínen met",
+"cat": "verbo",
+"info": "begin · begon · begonnen (zijn)",
+"ex": "Wij beginnen met de soep.",
+"expt": "Começamos pela sopa.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "genieten van",
+"pt": "desfrutar de",
+"pron": "rhenítên fan",
+"cat": "verbo",
+"info": "geniet · genoot · genoten (hebben)",
+"ex": "Ik geniet van het weer.",
+"expt": "Desfruto do tempo.",
+"ctx": "quotidiano"
+}
+]

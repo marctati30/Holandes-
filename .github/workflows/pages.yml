@@ -1,0 +1,46 @@
+name: Gerar áudio e publicar o site
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Guardar o áudio já gerado entre execuções
+        uses: actions/cache@v4
+        with:
+          path: audio
+          key: audio-${{ github.run_id }}
+          restore-keys: audio-
+      - run: pip install edge-tts gTTS
+      - name: Gerar o pacote de áudio (voz neural flamenga)
+        run: python3 gerar_pack.py || python3 gerar_pack.py --backend gtts
+      - name: Montar o site
+        run: |
+          mkdir _site
+          rsync -a --exclude='.git*' --exclude='_site' --exclude='*.pdf' --exclude='texto-para-voz' --exclude='data/vocab/' --exclude='data/arquivo' --exclude='*.ipynb' --exclude='*.py' ./ _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

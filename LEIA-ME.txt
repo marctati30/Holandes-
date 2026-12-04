@@ -1,0 +1,58 @@
+HOLANDÊS NA PRÁTICA — manual e publicação
+
+PUBLICAR NO NETLIFY
+1. Descompacta o ZIP e arrasta a pasta para app.netlify.com/drop.
+2. Abre o link https://....netlify.app uma vez com internet; depois funciona offline.
+   (Abrir index.html diretamente do disco não carrega os dados: usa o Netlify.)
+
+UTILIZAÇÃO
+- Painel: progresso por nível, meta diária, histórico, erros, exportar/importar JSON.
+- Vocabulário: filtros por nível, tema, categoria, favoritos e pesquisa.
+- Cartões: revisão espaçada (nova, em aprendizagem, conhecida, a rever).
+- Exercícios: escolha múltipla, tradução escrita, ordenar frases; correção e revisão de erros.
+- Diálogos, Gramática (A1–C1), Pronúncia (botão 🔊, voz nl-NL do dispositivo).
+- O progresso fica guardado no navegador; a aplicação não avalia a pronúncia.
+
+ATUALIZAR CONTEÚDO
+- Vocabulário em data/vocab/*.json (corre python3 build.py) (campos: id, lvl, tema, nl, pt, pron, cat, info, ex, expt).
+- Depois de editar, muda "holandes-v3" para "holandes-v4" em sw.js.
+- Verificação: python3 build.py (total, duplicados, campos em falta, meta de 3.000).
+
+APOSTILA EM PDF (para imprimir)
+- O ficheiro apostila-holandes-na-pratica.pdf já vem pronto (A4, com pronúncia, gramática, diálogos, vocabulário por nível e tema, caixas [ ] para marcar e índices NL–PT e PT–NL).
+- Para a regenerar depois de acrescentar vocabulário: python3 build.py && python3 gerar_apostila.py
+
+GUIA RESUMIDO (estilo Assimil, neerlandês da Bélgica)
+- guia-comunicacao-neerlandes-belga.pdf: método de estudo, plano de 12 semanas, 14 lições com diálogo, notas e exercícios, pronúncia, as 100 palavras e 55 frases mais usadas, variantes flamengas e vocabulário A1.
+- Regenerar: python3 build.py && python3 gerar_guia_belga.py
+- A apostila completa (todas as entradas) regenera-se com gerar_apostila.py.
+
+MÉTODO (resumo)
+- Curso guiado inspirado no Assimil: onda passiva (ouvir, ler, repetir, sem decorar) e onda ativa (a partir da lição 8, traduzir a lição de 7 dias antes), com revisões, antecipação oral (estilo Pimsleur), shadowing e repetição espaçada.
+- No guia PDF: Lição 0 (pronúncia essencial e regras mínimas) vem antes das lições; cada lição tem exercícios A (NL→PT) e B (PT→NL) com soluções no fim.
+
+CURSO EM ÁUDIO (fones de ouvido ou carro)
+1) Na aplicação: separador Áudio (usa as vozes do aparelho; ecrã ligado e app aberta).
+2) Ficheiros MP3: no computador, com Python, ffmpeg e (edge-tts com internet OU Piper offline):
+   pip install edge-tts
+   python3 gerar_audio.py --backend edge --licoes 1-28      -> audio/licao-01.mp3 ...
+   python3 gerar_audio.py --backend edge --palavras         -> audio/100-palavras-mais-usadas.mp3
+   Depois passa os MP3 para o telemóvel e ouve com o ecrã bloqueado ou no carro (Bluetooth).
+   Vozes: nl-BE-ArnaudNeural / nl-BE-DenaNeural (flamengo) e pt-PT-RaquelNeural / pt-PT-DuarteNeural (confirma com: edge-tts --list-voices).
+   Estrutura de cada lição: apresentação, diálogo, repetição lenta com pausas, antecipação (português, tu dizes, ouves a resposta).
+3) Segurança: nunca manuseies o telemóvel enquanto conduzes.
+
+MP3 SEM COMPUTADOR
+- Caderno Criar_audio_do_curso.ipynb: abre em colab.research.google.com (pelo telemóvel), Ambiente de execução > Executar tudo; no fim descarrega o ZIP ou guarda no Google Drive.
+- Alternativa: pasta texto-para-voz/ com os textos para colar em sites de voz.
+
+PROFESSOR (aula só em áudio)
+- Separador Professor: aula falada estilo Michel Thomas/Pimsleur (apresenta a frase, ensina por partes de trás para a frente, pausa para repetires, volta a perguntar a intervalos crescentes). Microfone opcional para verificar respostas.
+- Os MP3 gerados por gerar_audio.py / pelo caderno do Colab seguem a mesma estrutura de aula.
+
+--- NOVIDADES ---
+* Ao abrir pela primeira vez, escolha o idioma: Português (Brasil) ou Français. O botão 🌐 no topo muda a qualquer momento.
+* Novo ecrã Início e barra inferior (Início, Aprender, Praticar, Consultar, Progresso).
+* Voz: a aplicação usa a melhor voz pt-BR (ou francesa) do aparelho. Para soar mais natural, instale vozes Aprimoradas/Premium: iPhone > Ajustes > Acessibilidade > Conteúdo Falado > Vozes.
+* Os MP3 (Colab/computador) agora usam voz pt-BR.
+* As traduções para francês foram escritas por IA e não foram revistas por um falante nativo.

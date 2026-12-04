@@ -1,0 +1,74 @@
+[
+{
+"lvl": "B1",
+"tema": "Documentos e burocracia",
+"nl": "de lidkaart",
+"pt": "o cartão de sócio",
+"pron": "lítkart",
+"cat": "substantivo",
+"info": "pl. de lidkaarten",
+"ex": "Ik heb een lidkaart van de bibliotheek.",
+"expt": "Tenho um cartão de sócio da biblioteca.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Documentos e burocracia",
+"nl": "de portemonnee",
+"pt": "a carteira",
+"pron": "portemoné",
+"cat": "substantivo",
+"info": "pl. de portemonnees",
+"ex": "Mijn portemonnee is leeg.",
+"expt": "A minha carteira está vazia.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "lenen",
+"pt": "pedir emprestado / requisitar",
+"pron": "lênen",
+"cat": "verbo",
+"info": "leen · leende · geleend (hebben)",
+"ex": "Ik leen een boek.",
+"expt": "Requisito um livro.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "uitlenen",
+"pt": "emprestar",
+"pron": "êutlênen",
+"cat": "verbo",
+"info": "leen uit · leende uit · uitgeleend (hebben)",
+"ex": "De bibliotheek leent boeken uit.",
+"expt": "A biblioteca empresta livros.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "teruggeven",
+"pt": "devolver",
+"pron": "trérhrhêven",
+"cat": "verbo",
+"info": "geef terug · gaf terug · teruggegeven (hebben)",
+"ex": "Ik geef het boek terug.",
+"expt": "Devolvo o livro.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "sporten",
+"pt": "fazer desporto",
+"pron": "spórten",
+"cat": "verbo",
+"info": "sport · sportte · gesport (hebben)",
+"ex": "Ik sport drie keer per week.",
+"expt": "Faço desporto três vezes por semana.",
+"ctx": "quotidiano"
+}
+]

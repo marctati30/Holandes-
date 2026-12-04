@@ -1,0 +1,23 @@
+COMO CRIAR O ÁUDIO DO CURSO SÓ COM O TELEMÓVEL (sem computador, sem Colab)
+
+Na aplicação, em cada lição há dois botões: "Copiar texto (para criar áudio)" e "Copiar com pausas". Copiam as frases em neerlandês dessa lição.
+
+--- iPHONE / iPAD ---
+Método A: Atalhos (Shortcuts), sem instalar nada
+1. Abre a app Atalhos > + (novo atalho).
+2. Acrescenta a ação "Texto" e cola o texto copiado.
+3. Acrescenta a ação "Criar áudio falado a partir de texto" (Make Spoken Audio From Text). Escolhe o idioma neerlandês (Bélgica, se aparecer) e a voz, e baixa a velocidade.
+4. Acrescenta "Guardar ficheiro" (Save File) e escolhe a pasta.
+5. Corre o atalho. Repete para cada lição.
+Notas: esta ação usa as vozes instaladas no iPhone (não a voz da Siri). Instala as vozes em Definições > Acessibilidade > Conteúdo falado > Vozes. A lista de idiomas depende do iOS.
+Método B: aplicações que exportam áudio (por exemplo, "Text to Speech!" ou "Text to Speech: Voice Reader"). Algumas têm compras dentro da aplicação e anúncios; vê o preço antes de comprar. Não as testei.
+
+--- ANDROID ---
+1. Instala uma aplicação de texto para voz que exporte MP3 e tenha neerlandês (por exemplo, "Text to Voice - TTS Converter" ou "Offline - Text To Speech"). Não as testei; as opiniões são mistas, por isso escolhe com cuidado.
+2. Em Definições > Sistema > Idiomas > Saída de texto para voz, instala os dados de voz em neerlandês (e português, se quiseres).
+3. Cola o texto copiado, escolhe a voz e a velocidade lenta e exporta o MP3.
+
+--- LIMITES ---
+- Cada ferramenta usa uma só voz por áudio: faz o áudio do neerlandês (repetir com pausas). A parte falada em português fica no separador Áudio da aplicação.
+- Para áudio completo (português + neerlandês + pausas) num só MP3, usa o caderno do Colab ou o script num computador.
+- Segurança: nunca manuseies o telemóvel enquanto conduzes.

@@ -1,0 +1,86 @@
+[
+{
+"lvl": "B1",
+"tema": "Cidade e locais públicos",
+"nl": "de balie",
+"pt": "o balcão de atendimento",
+"pron": "báli",
+"cat": "substantivo",
+"info": "pl. de balies",
+"ex": "Ik wacht aan de balie.",
+"expt": "Espero no balcão.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Cidade e locais públicos",
+"nl": "het vliegveld",
+"pt": "o aeroporto (aeródromo)",
+"pron": "vlírhvelt",
+"cat": "substantivo",
+"info": "pl. de vliegvelden",
+"ex": "Het vliegveld ligt buiten de stad.",
+"expt": "O aeroporto fica fora da cidade.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Cidade e locais públicos",
+"nl": "de taxichauffeur",
+"pt": "o taxista",
+"pron": "táksishofér",
+"cat": "substantivo",
+"info": "pl. de taxichauffeurs",
+"ex": "De taxichauffeur helpt met de koffer.",
+"expt": "O taxista ajuda com a mala.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "de keelpijn",
+"pt": "a dor de garganta",
+"pron": "kêlpein",
+"cat": "substantivo",
+"info": "",
+"ex": "Ik heb keelpijn.",
+"expt": "Tenho dor de garganta.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "noteren",
+"pt": "anotar",
+"pron": "notêren",
+"cat": "verbo",
+"info": "noteer · noteerde · genoteerd (hebben)",
+"ex": "Ik noteer de datum.",
+"expt": "Anoto a data.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "afzeggen",
+"pt": "cancelar (uma marcação)",
+"pron": "áfzérhen",
+"cat": "verbo",
+"info": "zeg af · zei af · afgezegd (hebben)",
+"ex": "Ik moet mijn afspraak afzeggen.",
+"expt": "Tenho de cancelar a minha marcação.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "verzetten",
+"pt": "adiar / mudar (marcação)",
+"pron": "ferzéten",
+"cat": "verbo",
+"info": "verzet · verzette · verzet (hebben)",
+"ex": "Kunnen wij de afspraak verzetten?",
+"expt": "Podemos mudar a marcação?",
+"ctx": "quotidiano"
+}
+]

@@ -1,0 +1,110 @@
+[
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de verdieping",
+"pt": "o andar",
+"pron": "ferdíping",
+"cat": "substantivo",
+"info": "pl. de verdiepingen",
+"ex": "Ik woon op de tweede verdieping.",
+"expt": "Moro no segundo andar.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de proefrit",
+"pt": "o teste (de condução)",
+"pron": "prúfrit",
+"cat": "substantivo",
+"info": "pl. de proefritten",
+"ex": "Ik maak een proefrit met de fiets.",
+"expt": "Faço um teste com a bicicleta.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de camper",
+"pt": "a autocaravana",
+"pron": "kémper",
+"cat": "substantivo",
+"info": "pl. de campers",
+"ex": "Zij reizen met de camper.",
+"expt": "Eles viajam de autocaravana.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "de data",
+"pt": "os dados (móveis)",
+"pron": "dáta",
+"cat": "adjetivo",
+"info": "só plural",
+"ex": "Ik heb veel data nodig.",
+"expt": "Preciso de muitos dados.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de verplichting",
+"pt": "a obrigação / o compromisso",
+"pron": "ferplíkting",
+"cat": "substantivo",
+"info": "pl. de verplichtingen",
+"ex": "Er is geen verplichting.",
+"expt": "Não há compromisso.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de inleiding",
+"pt": "a introdução",
+"pron": "ínleiding",
+"cat": "substantivo",
+"info": "pl. de inleidingen",
+"ex": "De inleiding is kort.",
+"expt": "A introdução é curta.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "beantwoorden",
+"pt": "responder a",
+"pron": "beántvorden",
+"cat": "verbo",
+"info": "beantwoord · beantwoordde · beantwoord (hebben)",
+"ex": "Ik beantwoord de vraag.",
+"expt": "Respondo à pergunta.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "tweedehands",
+"pt": "em segunda mão",
+"pron": "tvêdehands",
+"cat": "substantivo",
+"info": "",
+"ex": "Dit is een tweedehands auto.",
+"expt": "Este é um carro em segunda mão.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Casa e mudanças",
+"nl": "de staat",
+"pt": "o estado (condição)",
+"pron": "stát",
+"cat": "substantivo",
+"info": "pl. de staten",
+"ex": "De fiets is in goede staat.",
+"expt": "A bicicleta está em bom estado.",
+"ctx": "quotidiano"
+}
+]

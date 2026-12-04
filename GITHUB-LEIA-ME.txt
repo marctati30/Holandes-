@@ -1,0 +1,7 @@
+PUBLICAR NO GITHUB (gera os MP3 com voz neural sozinho e dá um link)
+1. Crie uma conta em github.com e um repositório PÚBLICO novo (por exemplo "holandes").
+2. Envie todo o conteúdo desta pasta para o repositório (no telemóvel: Add file > Upload files; a pasta .github precisa de ir também).
+3. Em Settings > Pages, em "Source" escolha "GitHub Actions".
+4. Em Actions > "Gerar áudio e publicar o site" > Run workflow. Demora de 20 a 60 minutos na primeira vez.
+5. O link aparece no fim, no formato https://SEU-USUARIO.github.io/holandes/ . Abra-o com internet e use "Baixar tudo para offline" em Vozes e dicas.
+Cada vez que a pasta mudar, o site e o áudio atualizam sozinhos (só os textos novos geram áudio).

@@ -1,0 +1,17 @@
+FAZER OS 4000 PALAVRAS NO COMPUTADOR (sem conhecimentos técnicos)
+
+ANTES: precisas de uma conta Claude com acesso ao Claude Code (confirma em support.claude.com).
+
+1. Descompacta este ZIP (botão direito > Extrair tudo). Põe a pasta "holandes-na-pratica" na Área de Trabalho.
+2. Vai a claude.ai/download, instala o aplicativo Claude e entra com a tua conta.
+3. Abre o aplicativo e clica no separador "Code".
+4. Quando ele pedir uma pasta, escolhe "holandes-na-pratica".
+5. Abre o ficheiro COMANDO.txt (bloco de notas), copia o texto entre as linhas e cola na caixa de mensagem do Claude Code. Carrega em Enviar.
+6. Quando ele pedir autorização para criar ficheiros ou correr o build.py, aceita.
+7. Demora muito tempo. Se parar ou perguntar algo, escreve: Continua
+8. No fim tem de aparecer: "Meta mínima 3.000: ATINGIDA" e "Erros: 0". Se não aparecer, escreve: Continua até atingir as metas de cada nível.
+9. Vai a app.netlify.com/drop, arrasta a pasta "holandes-na-pratica" e abre o link .netlify.app uma vez com internet. Depois funciona offline.
+   iPhone: abre o link no Safari > Partilhar > Adicionar ao ecrã principal.
+10. Áudio offline: instala a voz neerlandesa nas definições do telemóvel.
+
+SE ALGO NÃO BATER COM O ECRÃ: tira uma captura e mostra-me no chat.

@@ -1,0 +1,62 @@
+[
+{
+"lvl": "B1",
+"tema": "Supermercado e compras",
+"nl": "de klantenkaart",
+"pt": "o cartão de cliente",
+"pron": "klántenkart",
+"cat": "substantivo",
+"info": "pl. de klantenkaarten",
+"ex": "Ik heb een klantenkaart.",
+"expt": "Tenho um cartão de cliente.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Supermercado e compras",
+"nl": "het koekje",
+"pt": "a bolacha",
+"pron": "kúkje",
+"cat": "substantivo",
+"info": "pl. de koekjes",
+"ex": "Ik eet een koekje bij de koffie.",
+"expt": "Como uma bolacha com o café.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "missen",
+"pt": "sentir a falta / perder",
+"pron": "mísen",
+"cat": "verbo",
+"info": "mis · miste · gemist (hebben)",
+"ex": "Ik mis mijn familie.",
+"expt": "Tenho saudades da minha família.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Adjetivos frequentes",
+"nl": "zachter",
+"pt": "mais suave / mais baixo",
+"pron": "zárhter",
+"cat": "adjetivo",
+"info": "",
+"ex": "Zet de muziek zachter.",
+"expt": "Baixa a música.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "liefst",
+"pt": "de preferência",
+"pron": "lífst",
+"cat": "advérbio",
+"info": "",
+"ex": "Ik wil liefst thuisblijven.",
+"expt": "De preferência quero ficar em casa.",
+"ctx": "quotidiano"
+}
+]

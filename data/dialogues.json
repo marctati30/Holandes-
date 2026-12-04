@@ -1,0 +1,302 @@
+[
+{
+"t": "Conhecer alguém",
+"lvl": "A1",
+"ctx": "Dois vizinhos apresentam-se.",
+"who": [
+"Jan",
+"Ana"
+],
+"l": [
+[
+0,
+"Hallo, ik ben Jan. Hoe heet jij?",
+"hálo, ik ben ian. hu hêt iêi",
+"Olá, sou o Jan. Como te chamas?"
+],
+[
+1,
+"Hoi Jan! Ik heet Ana. Ik kom uit Portugal.",
+"hôi ian! ik hêt ána. ik kom êut pórtugal",
+"Olá Jan! Chamo-me Ana. Venho de Portugal."
+],
+[
+0,
+"Leuk je te ontmoeten, Ana. Woon je hier?",
+"lêuk iê te ontmútên, ána. uôn iê hír",
+"Prazer em conhecer-te, Ana. Vives aqui?"
+],
+[
+1,
+"Ja, ik woon in Utrecht.",
+"iá, ik uôn in êutrerht",
+"Sim, vivo em Utreque."
+]
+],
+"n": "“Leuk je te ontmoeten” é a fórmula informal de “prazer em conhecer-te”."
+},
+{
+"t": "Pedir num café",
+"lvl": "A1",
+"ctx": "Uma cliente pede uma bebida.",
+"who": [
+"Empregado",
+"Ana"
+],
+"l": [
+[
+0,
+"Goedemiddag. Wat wilt u drinken?",
+"rhudemídarh. uat uilt ü drínken",
+"Boa tarde. O que deseja beber?"
+],
+[
+1,
+"Een koffie met melk, alstublieft.",
+"en kófi met mélk, alstüblift",
+"Um café com leite, por favor."
+],
+[
+0,
+"Wilt u ook iets eten?",
+"uilt ü ók íts êten",
+"Deseja também algo para comer?"
+],
+[
+1,
+"Nee, dank u. De rekening, alstublieft.",
+"né, dank ü. de rêkening, alstüblift",
+"Não, obrigada. A conta, por favor."
+]
+],
+"n": "“u” é o tratamento formal; entre amigos usa-se “je/jij”."
+},
+{
+"t": "Falar da família",
+"lvl": "A1",
+"ctx": "Dois colegas falam das suas famílias.",
+"who": [
+"Lisa",
+"Tom"
+],
+"l": [
+[
+0,
+"Heb je broers of zussen?",
+"heb iê brurs of zúsen",
+"Tens irmãos?"
+],
+[
+1,
+"Ja, ik heb een broer en twee zussen.",
+"iá ik hep en brur en tvê zúsen",
+"Sim, tenho um irmão e duas irmãs."
+],
+[
+0,
+"Hoe oud zijn ze?",
+"hu aut zéin zê",
+"Que idade têm?"
+],
+[
+1,
+"Mijn broer is twintig en mijn zussen zijn tien en twaalf.",
+"mein brur is tuíntirh en mein zúsen zéin tín en tuálf",
+"O meu irmão tem vinte anos e as minhas irmãs têm dez e doze."
+]
+],
+"n": "“Hoe oud ben je?” pergunta a idade; responde-se com “Ik ben … jaar”."
+},
+{
+"t": "No supermercado",
+"lvl": "A1",
+"ctx": "Uma cliente paga na caixa.",
+"who": [
+"Caixa",
+"Cliente"
+],
+"l": [
+[
+0,
+"Goedemiddag. Heeft u een tas?",
+"rhudemídarh. hêft ü en tas",
+"Boa tarde. Tem um saco?"
+],
+[
+1,
+"Nee, ik wil graag een tas kopen.",
+"né ik uil rhrarh en tas kôpen",
+"Não, queria comprar um saco."
+],
+[
+0,
+"Dat is tien cent. In totaal is het zeven euro.",
+"dat is tín sent. in totál is het zêven êuro",
+"São dez cêntimos. No total são sete euros."
+],
+[
+1,
+"Ik betaal met pin.",
+"ik betál met pin",
+"Pago com cartão."
+]
+],
+"n": "“Betalen met pin” é a forma comum de pagar com cartão multibanco."
+},
+{
+"t": "Marcar uma consulta",
+"lvl": "A2",
+"ctx": "Uma pessoa telefona ao médico de família.",
+"who": [
+"Assistente",
+"Paciente"
+],
+"l": [
+[
+0,
+"Huisartsenpraktijk De Linde, goedemorgen.",
+"hêusartsenpráktéik de línde, rhudemórrhen",
+"Consultório De Linde, bom dia."
+],
+[
+1,
+"Goedemorgen, ik wil graag een afspraak maken.",
+"rhudemórrhen, ik uil rhrarh en afsprák máken",
+"Bom dia, queria marcar uma consulta."
+],
+[
+0,
+"Waar gaat het om?",
+"uár rhát het om",
+"De que se trata?"
+],
+[
+1,
+"Ik heb al drie dagen hoofdpijn.",
+"ik hep al drí dárhen hôftpein",
+"Tenho dor de cabeça há três dias."
+],
+[
+0,
+"U kunt morgen om tien uur komen.",
+"ü kunt mórrhen om tín ür kômen",
+"Pode vir amanhã às dez horas."
+]
+],
+"n": "“U kunt” é a forma formal de “pode”. “Om tien uur” = às dez horas."
+},
+{
+"t": "Pedir direções",
+"lvl": "A2",
+"ctx": "Um turista procura a estação.",
+"who": [
+"Turista",
+"Transeunte"
+],
+"l": [
+[
+0,
+"Pardon, waar is het station?",
+"pardón uár is het státsion",
+"Desculpe, onde é a estação?"
+],
+[
+1,
+"Ga rechtdoor en neem de tweede straat links.",
+"rhá rerhtdôr en nêm de tvêde strát links",
+"Siga em frente e vire na segunda rua à esquerda."
+],
+[
+0,
+"Is het ver lopen?",
+"is het ver lôpen",
+"É longe para ir a pé?"
+],
+[
+1,
+"Nee, het is ongeveer vijf minuten.",
+"né het is onrhevêer veif minüten",
+"Não, são cerca de cinco minutos."
+]
+],
+"n": "“Pardon” é uma forma educada de chamar a atenção de alguém."
+},
+{
+"t": "Entrevista de emprego",
+"lvl": "B1",
+"ctx": "Uma candidata responde a perguntas.",
+"who": [
+"Entrevistador",
+"Candidata"
+],
+"l": [
+[
+0,
+"Waarom wilt u bij ons werken?",
+"uárom vilt ü bêi ons uérken",
+"Porque quer trabalhar connosco?"
+],
+[
+1,
+"Ik zoek een baan waarin ik mijn ervaring kan gebruiken.",
+"ik zôk en ban uárin ik mein ervárring kan rhebrêuken",
+"Procuro um emprego onde possa usar a minha experiência."
+],
+[
+0,
+"Wat is uw grootste sterke punt?",
+"uat is üu rhrótste stérke punt",
+"Qual é o seu maior ponto forte?"
+],
+[
+1,
+"Ik werk nauwkeurig en kan goed samenwerken.",
+"ik uerk náukêurirh en kan rhút sámenuérken",
+"Trabalho com rigor e sei trabalhar bem em equipa."
+],
+[
+0,
+"Wanneer kunt u beginnen?",
+"uanér kunt ü berhínen",
+"Quando pode começar?"
+]
+],
+"n": "Numa entrevista usa-se o tratamento formal “u”."
+},
+{
+"t": "Reclamação numa loja",
+"lvl": "B1",
+"ctx": "Um cliente quer devolver um aparelho avariado.",
+"who": [
+"Cliente",
+"Funcionário"
+],
+"l": [
+[
+0,
+"Ik heb dit apparaat vorige week gekocht, maar het werkt niet.",
+"ik hep dit aparát vôrirhe uêk rhekôkt, mar het uerkt nit",
+"Comprei este aparelho na semana passada, mas não funciona."
+],
+[
+1,
+"Heeft u de bon bij zich?",
+"hêft ü de bon bêi zirh",
+"Tem o recibo consigo?"
+],
+[
+0,
+"Ja, hier is hij. Ik wil graag mijn geld terug.",
+"iá hír is hêi. ik uil rhrarh mein rhelt terúrh",
+"Sim, aqui está. Queria o meu dinheiro de volta."
+],
+[
+1,
+"Ik kan het vervangen, of u krijgt een terugbetaling.",
+"ik kan het fervángen, of ü kréirht en trérhbetáling",
+"Posso substituí-lo, ou recebe um reembolso."
+]
+],
+"n": "“Terugbetaling” = reembolso; “vervangen” = substituir."
+}
+]

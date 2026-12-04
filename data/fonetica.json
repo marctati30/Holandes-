@@ -1,0 +1,310 @@
+[
+{
+"sec": "Vogais curtas",
+"nota": "Nunca são nasaladas (diferente do português) e são pronunciadas depressa.",
+"itens": [
+[
+"a",
+"como o “a” de “mala”, mas curto",
+"man",
+"homem",
+"man"
+],
+[
+"e",
+"como o “é” de “pé”, curto. Em sílabas átonas é um som neutro, quase mudo",
+"bed",
+"cama",
+"bét"
+],
+[
+"i",
+"um “i” curto e relaxado, mais aberto que o português",
+"kind",
+"criança",
+"kint"
+],
+[
+"o",
+"como o “ó” de “pó”, curto",
+"bos",
+"floresta",
+"bós"
+],
+[
+"u",
+"sem equivalente: lábios arredondados e língua em posição de “i” relaxado; aproxima-se de “â”",
+"bus",
+"autocarro",
+"bâs"
+]
+]
+},
+{
+"sec": "Vogais longas",
+"nota": "Escrevem-se com duas letras (aa, ee, oo, uu) ou, em sílaba aberta, com uma só (ma-ken). São mais longas que as curtas.",
+"itens": [
+[
+"aa",
+"“a” longo, com a boca bem aberta",
+"maan",
+"lua",
+"mán"
+],
+[
+"ee",
+"“ê” longo, que acaba levemente em “i”",
+"zee",
+"mar",
+"zê"
+],
+[
+"ie",
+"“i” longo",
+"vier",
+"quatro",
+"vír"
+],
+[
+"oo",
+"“ô” longo, que acaba levemente em “u”",
+"boom",
+"árvore",
+"bôm"
+],
+[
+"oe",
+"como o “u” de “lua”, longo",
+"boek",
+"livro",
+"buk"
+],
+[
+"uu",
+"lábios arredondados a dizer “i” (como o “ü” alemão)",
+"muur",
+"parede",
+"mür"
+],
+[
+"eu",
+"lábios arredondados a dizer “ê” (como o “eu” francês de “peu”)",
+"leuk",
+"giro / agradável",
+"lêuk"
+]
+]
+},
+{
+"sec": "Ditongos",
+"nota": "São sons que mudam a meio. O “ui” é o mais difícil para falantes de português.",
+"itens": [
+[
+"ei / ij",
+"um “é” aberto que desliza para “i”",
+"trein / mijn",
+"comboio / meu",
+"tréin / méin"
+],
+[
+"ui",
+"sem equivalente: lábios arredondados, “ê” que desliza para “u”. Aproximação: “êu-i”",
+"huis",
+"casa",
+"hêus"
+],
+[
+"ou / au",
+"um “ó” aberto que desliza para “u”",
+"oud / blauw",
+"velho / azul",
+"aut / blau"
+],
+[
+"ooi",
+"“ô” longo + “i”",
+"mooi",
+"bonito",
+"môi"
+]
+]
+},
+{
+"sec": "Consoantes que merecem atenção",
+"nota": "",
+"itens": [
+[
+"g",
+"som gutural, soprado do fundo da garganta; não é o “g” português. Aproximação: “rh”",
+"goed",
+"bom",
+"rhut"
+],
+[
+"ch",
+"o mesmo som gutural do “g”",
+"lachen",
+"rir",
+"lárhen"
+],
+[
+"r",
+"pode ser vibrado na ponta da língua ou na garganta; ambos são aceites",
+"rood",
+"vermelho",
+"rôt"
+],
+[
+"w",
+"entre “v” e “u”, com os lábios pouco juntos",
+"water",
+"água",
+"uáter"
+],
+[
+"v",
+"parecido com “v”, mas muitos neerlandeses dizem-no mais perto de “f”",
+"vis",
+"peixe",
+"vis"
+],
+[
+"j",
+"como o “i” de “iate”",
+"jaar",
+"ano",
+"iár"
+],
+[
+"sch",
+"“s” seguido do som gutural: “srh”",
+"school",
+"escola",
+"srrhôl"
+],
+[
+"ng",
+"um só som nasal, sem pronunciar o “g” à parte",
+"lang",
+"longo",
+"lang"
+],
+[
+"tj",
+"“tch” suave",
+"kaartje",
+"bilhete",
+"kártie"
+],
+[
+"h",
+"aspirado, mais suave que o “rr” português",
+"hand",
+"mão",
+"hant"
+]
+]
+},
+{
+"sec": "Regras que ajudam",
+"nota": "",
+"itens": [
+[
+"Consoantes finais",
+"no fim de palavra, d → t, b → p e v → f na pronúncia",
+"hond",
+"cão",
+"hont"
+],
+[
+"Vogal dupla",
+"uma vogal sozinha em sílaba fechada é curta; fica longa se a sílaba for aberta",
+"dag / dagen",
+"dia / dias",
+"darh / dárhen"
+],
+[
+"Prefixos átonos",
+"be-, ge-, ver-, ont- não levam o acento da palavra",
+"begrijpen",
+"compreender",
+"berhrêipen"
+],
+[
+"“e” final",
+"“-e” no fim de uma palavra é um som neutro e curto",
+"de",
+"o / a",
+"de"
+]
+]
+},
+{
+"sec": "Pares para treinar a diferença curta / longa",
+"nota": "Ouve cada palavra e repara na duração da vogal.",
+"itens": [
+[
+"a / aa",
+"vogal curta ou longa",
+"man / maan",
+"homem / lua",
+"man / mán"
+],
+[
+"o / oo",
+"vogal curta ou longa",
+"bos / boos",
+"floresta / zangado",
+"bós / bôs"
+],
+[
+"o / oo",
+"vogal curta ou longa",
+"zon / zoon",
+"sol / filho",
+"zón / zôn"
+],
+[
+"i / ie",
+"vogal curta ou longa",
+"vis / vies",
+"peixe / sujo",
+"vis / vís"
+]
+]
+},
+{
+"sec": "Erros comuns de falantes de português",
+"nota": "",
+"itens": [
+[
+"Nasalização",
+"em neerlandês as vogais nunca são nasais: “man” não é “mã”",
+"man",
+"homem",
+"man"
+],
+[
+"g como em “gato”",
+"o “g” neerlandês é gutural: “goed” não é “gud”",
+"goed",
+"bom",
+"rhut"
+],
+[
+"ui como “ói”",
+"“huis” não se diz “hói”; os lábios fecham em círculo",
+"huis",
+"casa",
+"hêus"
+],
+[
+"ou como “ô”",
+"“oud” tem um “ó” aberto que desliza",
+"oud",
+"velho",
+"aut"
+]
+]
+}
+]

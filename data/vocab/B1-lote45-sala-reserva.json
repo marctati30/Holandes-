@@ -1,0 +1,62 @@
+[
+{
+"lvl": "B1",
+"tema": "Música, cinema e cultura",
+"nl": "de zaal",
+"pt": "a sala / a plateia",
+"pron": "zál",
+"cat": "substantivo",
+"info": "pl. de zalen",
+"ex": "De zaal is vol.",
+"expt": "A sala está cheia.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Música, cinema e cultura",
+"nl": "de boeking",
+"pt": "a reserva",
+"pron": "búking",
+"cat": "substantivo",
+"info": "pl. de boekingen",
+"ex": "De boeking is bevestigd.",
+"expt": "A reserva está confirmada.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Música, cinema e cultura",
+"nl": "de bevestiging",
+"pt": "a confirmação",
+"pron": "bevéstirhing",
+"cat": "substantivo",
+"info": "pl. de bevestigingen",
+"ex": "Ik wacht op de bevestiging.",
+"expt": "Espero pela confirmação.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "snappen",
+"pt": "perceber (coloquial)",
+"pron": "snápen",
+"cat": "verbo",
+"info": "snap · snapte · gesnapt (hebben)",
+"ex": "Ik snap de vraag niet.",
+"expt": "Não percebo a pergunta.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Advérbios e conectores",
+"nl": "gisteravond",
+"pt": "ontem à noite",
+"pron": "rhísterávont",
+"cat": "advérbio",
+"info": "",
+"ex": "Gisteravond was ik thuis.",
+"expt": "Ontem à noite estive em casa.",
+"ctx": "quotidiano"
+}
+]

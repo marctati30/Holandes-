@@ -1,0 +1,62 @@
+[
+{
+"lvl": "B1",
+"tema": "Trabalho e profissões",
+"nl": "het lidgeld",
+"pt": "a quota de sócio",
+"pron": "lítrhelt",
+"cat": "substantivo",
+"info": "",
+"ex": "Het lidgeld is dertig euro.",
+"expt": "A quota é de trinta euros.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Trabalho e profissões",
+"nl": "de functie",
+"pt": "a função / o cargo",
+"pron": "fúnksi",
+"cat": "substantivo",
+"info": "pl. de functies",
+"ex": "Zij heeft een nieuwe functie.",
+"expt": "Ela tem um novo cargo.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Trabalho e profissões",
+"nl": "het vuur",
+"pt": "o fogo / o lume",
+"pron": "vür",
+"cat": "substantivo",
+"info": "pl. de vuren",
+"ex": "Zet de pan op een laag vuur.",
+"expt": "Põe a panela em lume brando.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Verbos frequentes",
+"nl": "schikken",
+"pt": "convir (flamengo)",
+"pron": "srhíken",
+"cat": "verbo",
+"info": "schik · schikte · geschikt (hebben)",
+"ex": "Dinsdag schikt mij goed.",
+"expt": "Terça-feira convém-me.",
+"ctx": "quotidiano"
+},
+{
+"lvl": "B1",
+"tema": "Trabalho e profissões",
+"nl": "de wiskunde",
+"pt": "a matemática",
+"pron": "vískunde",
+"cat": "substantivo",
+"info": "",
+"ex": "Wiskunde is niet moeilijk.",
+"expt": "A matemática não é difícil.",
+"ctx": "quotidiano"
+}
+]
