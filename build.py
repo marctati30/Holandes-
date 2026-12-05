@@ -20,7 +20,7 @@ for l,m in meta.items(): print(f"  {l}: {c[l]}/{m}")
 print("Meta mínima 3.000:","ATINGIDA" if len(V)>=3000 else "NÃO atingida")
 print("Erros:",len(erros));[print("  ",x) for x in erros[:20]]
 m5=hashlib.md5()
-for f in ["index.html","i18n.js","extra.js"]+sorted(glob.glob("data/*.json")): m5.update(open(f,"rb").read())
+for f in ["index.html","i18n.js","extra.js","jogo.js"]+sorted(glob.glob("data/*.json")): m5.update(open(f,"rb").read())
 h=m5.hexdigest()[:8]
 s=open("sw.js",encoding="utf-8").read()
 s=re.sub(r'const V="[^"]*"',f'const V="holandes-{h}"',s,1);open("sw.js","w",encoding="utf-8").write(s)
