@@ -1,0 +1,6 @@
+INSTALAR COMO APLICATIVO (iPhone e Mac) — sem App Store, grátis
+1) Abra https://marctati30.github.io/Holandes-/ no Safari (com internet).
+2) iPhone: botão Compartilhar (quadrado com seta) > "Adicionar à Tela de Início" > Adicionar.
+   Mac (Safari 17+): menu Arquivo > "Adicionar ao Dock…" > Adicionar.
+   Mac (Chrome/Edge): ícone de instalar na barra de endereço > Instalar.
+3) Abra pelo ícone e toque em "Baixar tudo para offline" (Vozes e dicas). Depois funciona sem internet.

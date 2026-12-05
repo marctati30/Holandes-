@@ -1,4 +1,4 @@
-const V="holandes-d61643e2";
+const V="holandes-a469fbe8";
 const FILES=["./","./index.html","./i18n.js","./extra.js","./jogo.js","./manifest.webmanifest","./data/vocab.json","./data/grammar.json","./data/sounds.json","./data/dialogues.json","./data/fonetica.json","./data/essenciais.json","./data/guia.json","./data/belga.json","./data/curso.json","./data/fr.json","./data/imagens.json","./data/lex_br.json","./icons/icon.svg","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
