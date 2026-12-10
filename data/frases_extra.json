@@ -1,0 +1,1257 @@
+[
+ {
+  "sec": "No café e no restaurante",
+  "itens": [
+   [
+    "Mag ik de kaart, alstublieft?",
+    "mar ik de kárt, alstüblift",
+    "Posso ver o cardápio, por favor?"
+   ],
+   [
+    "Ik neem een pintje.",
+    "ik nêm en píntie",
+    "Vou querer uma cerveja pequena."
+   ],
+   [
+    "Een koffie met melk, graag.",
+    "en kófi met mélk, rhrarh",
+    "Um café com leite, por favor."
+   ],
+   [
+    "Een glas water, alstublieft.",
+    "en rhlas uáter, alstüblift",
+    "Um copo d'água, por favor."
+   ],
+   [
+    "Wij zijn met vier.",
+    "uêi zêin met vír",
+    "Somos em quatro."
+   ],
+   [
+    "Hebt u nog een tafeltje vrij?",
+    "hept ü norh en táfeltie vrêi",
+    "Vocês têm uma mesa livre?"
+   ],
+   [
+    "Ik heb gereserveerd op naam van Peeters.",
+    "ik hep rherêzervêrt op nám van pêters",
+    "Reservei no nome de Peeters."
+   ],
+   [
+    "Wat is het dagmenu?",
+    "uat is het dárhmenü",
+    "Qual é o menu do dia?"
+   ],
+   [
+    "Ik neem de soep van de dag.",
+    "ik nêm de súp van de dárh",
+    "Vou querer a sopa do dia."
+   ],
+   [
+    "Is dit vegetarisch?",
+    "is dit vêrhetáris",
+    "Isto é vegetariano?"
+   ],
+   [
+    "Zonder look, alstublieft.",
+    "zónder lôk, alstüblift",
+    "Sem alho, por favor."
+   ],
+   [
+    "Mag ik nog wat brood?",
+    "mar ik norh uat brôt",
+    "Posso pedir mais um pouco de pão?"
+   ],
+   [
+    "Smakelijk eten!",
+    "smákelek êten",
+    "Bom apetite!"
+   ],
+   [
+    "Ik zou graag afrekenen.",
+    "ik zau rhrarh áfrêkenen",
+    "Gostaria de pagar."
+   ],
+   [
+    "Is de bediening inbegrepen?",
+    "is de bedíning inberhrêpen",
+    "O serviço está incluído?"
+   ],
+   [
+    "Kunnen we apart betalen?",
+    "kúnen uê apárt betálen",
+    "Podemos pagar separadamente?"
+   ]
+  ]
+ },
+ {
+  "sec": "No supermercado e nas lojas",
+  "itens": [
+   [
+    "Waar vind ik de melk?",
+    "uár vint ik de mélk",
+    "Onde encontro o leite?"
+   ],
+   [
+    "Heeft u een draagzak?",
+    "hêft ü en drárhzak",
+    "Vocês têm uma sacola?"
+   ],
+   [
+    "Heeft u dit in een andere kleur?",
+    "hêft ü dit in en ándere klêur",
+    "Tem isto em outra cor?"
+   ],
+   [
+    "Mag ik dit passen?",
+    "mar ik dit pásen",
+    "Posso experimentar isto?"
+   ],
+   [
+    "Waar zijn de paskamers?",
+    "uár zêin de páskamers",
+    "Onde ficam os provadores?"
+   ],
+   [
+    "Het is te duur.",
+    "het is te dür",
+    "É caro demais."
+   ],
+   [
+    "Hebt u iets goedkopers?",
+    "hept ü its rhutkôpers",
+    "Tem algo mais barato?"
+   ],
+   [
+    "Ik kijk gewoon even rond.",
+    "ik kêik rhevôn êven ront",
+    "Estou só dando uma olhada."
+   ],
+   [
+    "Ik zoek een cadeautje.",
+    "ik zôk en kadôtie",
+    "Procuro um presentinho."
+   ],
+   [
+    "Kan ik dit ruilen?",
+    "kan ik dit rêulen",
+    "Posso trocar isto?"
+   ],
+   [
+    "Ik wil dit terugbrengen.",
+    "ik uil dit terúrhbrengen",
+    "Quero devolver isto."
+   ],
+   [
+    "Mag ik een kasticket?",
+    "mar ik en kástíket",
+    "Posso ter o recibo?"
+   ],
+   [
+    "Hebt u een klantenkaart?",
+    "hept ü en klántenkart",
+    "Você tem cartão de cliente?"
+   ],
+   [
+    "Betaalt u cash of met kaart?",
+    "betált ü kesh of met kárt",
+    "Paga em dinheiro ou com cartão?"
+   ],
+   [
+    "Hoe laat sluit de winkel?",
+    "hu lát slêut de uínkel",
+    "A que horas a loja fecha?"
+   ],
+   [
+    "Is de winkel zondag open?",
+    "is de uínkel zóndarh ôpen",
+    "A loja abre no domingo?"
+   ],
+   [
+    "Het is in de aanbieding.",
+    "het is in de ánbiding",
+    "Está em promoção."
+   ]
+  ]
+ },
+ {
+  "sec": "No transporte (tram, comboio, autocarro, bicicleta)",
+  "itens": [
+   [
+    "Waar kan ik een ticket kopen?",
+    "uár kan ik en tíket kôpen",
+    "Onde posso comprar um bilhete?"
+   ],
+   [
+    "Een enkele reis naar Gent, alstublieft.",
+    "en énkele rêis nár rhent, alstüblift",
+    "Uma passagem só de ida para Gante, por favor."
+   ],
+   [
+    "Een retourtje naar Brugge, alstublieft.",
+    "en retúrtie nár brürhe, alstüblift",
+    "Uma passagem de ida e volta para Bruges, por favor."
+   ],
+   [
+    "Van welk spoor vertrekt de trein?",
+    "van uélk spôr fertrékt de trêin",
+    "De qual plataforma sai o trem?"
+   ],
+   [
+    "Is dit de trein naar Antwerpen?",
+    "is dit de trêin nár ántuerpen",
+    "Este é o trem para Antuérpia?"
+   ],
+   [
+    "De trein heeft vertraging.",
+    "de trêin hêft fertrárhing",
+    "O trem está atrasado."
+   ],
+   [
+    "De trein is afgeschaft.",
+    "de trêin is áfrhesrhaft",
+    "O trem foi cancelado."
+   ],
+   [
+    "Moet ik overstappen?",
+    "mut ik ôverstapen",
+    "Preciso fazer baldeação?"
+   ],
+   [
+    "Waar moet ik uitstappen?",
+    "uár mut ik êutstapen",
+    "Onde devo descer?"
+   ],
+   [
+    "Stopt deze bus aan het station?",
+    "stopt dêze bus án het státsion",
+    "Este ônibus para na estação?"
+   ],
+   [
+    "Hoe laat is de volgende tram?",
+    "hu lát is de vólrhende trem",
+    "A que horas passa o próximo bonde?"
+   ],
+   [
+    "Waar is de dichtstbijzijnde halte?",
+    "uár is de dirhtsbêizêinde hálte",
+    "Onde fica o ponto mais próximo?"
+   ],
+   [
+    "Ik moet mijn ticket valideren.",
+    "ik mut mêin tíket validêren",
+    "Preciso validar meu bilhete."
+   ],
+   [
+    "Ik ga met de fiets.",
+    "ik rhá met de fits",
+    "Vou de bicicleta."
+   ],
+   [
+    "Waar kan ik mijn fiets stallen?",
+    "uár kan ik mêin fits stálen",
+    "Onde posso guardar minha bicicleta?"
+   ],
+   [
+    "Is deze plaats vrij?",
+    "is dêze plats vrêi",
+    "Este lugar está livre?"
+   ]
+  ]
+ },
+ {
+  "sec": "Pedir ajuda e direções",
+  "itens": [
+   [
+    "Pardon, kunt u mij helpen?",
+    "pardón, kunt ü mêi hélpen",
+    "Com licença, pode me ajudar?"
+   ],
+   [
+    "Ik ben verdwaald.",
+    "ik ben ferduáld",
+    "Estou perdido."
+   ],
+   [
+    "Kunt u dat op de kaart aanwijzen?",
+    "kunt ü dat op de kárt ánuêizen",
+    "Pode mostrar isso no mapa?"
+   ],
+   [
+    "Is het hier in de buurt?",
+    "is het hír in de bürt",
+    "Fica aqui por perto?"
+   ],
+   [
+    "Ga links.",
+    "rhá links",
+    "Vá para a esquerda."
+   ],
+   [
+    "Ga rechts.",
+    "rhá rerhts",
+    "Vá para a direita."
+   ],
+   [
+    "Sla de eerste straat rechts in.",
+    "slá de êrste strat rerhts in",
+    "Entre na primeira rua à direita."
+   ],
+   [
+    "Neem de tweede straat links.",
+    "nêm de tuêde strat links",
+    "Pegue a segunda rua à esquerda."
+   ],
+   [
+    "Het is aan de overkant.",
+    "het is án de ôverkant",
+    "Fica do outro lado."
+   ],
+   [
+    "Het is naast de bakker.",
+    "het is nást de báker",
+    "Fica ao lado da padaria."
+   ],
+   [
+    "Het is tegenover het station.",
+    "het is têrhenôver het státsion",
+    "Fica em frente à estação."
+   ],
+   [
+    "Ga tot aan het kruispunt.",
+    "rhá tot án het krêuspunt",
+    "Vá até o cruzamento."
+   ],
+   [
+    "Het is vijf minuten te voet.",
+    "het is vêif minûten te vut",
+    "São cinco minutos a pé."
+   ],
+   [
+    "Waar is het toilet?",
+    "uár is het tuálet",
+    "Onde fica o banheiro?"
+   ],
+   [
+    "Waar is de dichtstbijzijnde geldautomaat?",
+    "uár is de dirhtsbêizêinde rhéltáutomát",
+    "Onde fica o caixa eletrônico mais próximo?"
+   ],
+   [
+    "Is er een bushalte in de buurt?",
+    "is er en búshálte in de bürt",
+    "Há um ponto de ônibus por perto?"
+   ]
+  ]
+ },
+ {
+  "sec": "Ao telefone e por mensagem",
+  "itens": [
+   [
+    "Spreek ik met mevrouw Maes?",
+    "sprêk ik met mevrau más",
+    "Falo com a senhora Maes?"
+   ],
+   [
+    "Kan ik een boodschap achterlaten?",
+    "kan ik en bôtsrhap árhterláten",
+    "Posso deixar um recado?"
+   ],
+   [
+    "Ik bel voor de afspraak van morgen.",
+    "ik bel vôr de afsprák van mórrhen",
+    "Ligo por causa do compromisso de amanhã."
+   ],
+   [
+    "Ogenblik, ik verbind u door.",
+    "ôrhenblik, ik ferbínt ü dôr",
+    "Um momento, vou transferir a ligação."
+   ],
+   [
+    "Het is in gesprek.",
+    "het is in rhesprék",
+    "Está ocupado."
+   ],
+   [
+    "Er neemt niemand op.",
+    "er nêmt nîmant op",
+    "Ninguém atende."
+   ],
+   [
+    "Kunt u iets luider praten?",
+    "kunt ü its lêuder práten",
+    "Pode falar um pouco mais alto?"
+   ],
+   [
+    "Ik hoor u slecht.",
+    "ik hôr ü slerht",
+    "Estou ouvindo mal."
+   ],
+   [
+    "Ik heb u niet verstaan.",
+    "ik hep ü nit ferstán",
+    "Não entendi o que você disse."
+   ],
+   [
+    "Kunt u dat even spellen?",
+    "kunt ü dat êven spélen",
+    "Pode soletrar isso?"
+   ],
+   [
+    "Wat is uw gsm-nummer?",
+    "uat is üu rhêesém-númer",
+    "Qual é o seu número de celular?"
+   ],
+   [
+    "Ik stuur u een berichtje.",
+    "ik stür ü en berírhtie",
+    "Vou lhe mandar uma mensagem."
+   ],
+   [
+    "Ik heb uw bericht ontvangen.",
+    "ik hep üu berírht ontfángen",
+    "Recebi a sua mensagem."
+   ],
+   [
+    "Stuur me een sms'je.",
+    "stür me en esemésie",
+    "Mande-me uma mensagem de texto."
+   ],
+   [
+    "Mijn batterij is bijna leeg.",
+    "mêin baterêi is bêina lêrh",
+    "Minha bateria está quase no fim."
+   ],
+   [
+    "Ik heb geen bereik.",
+    "ik hep rhên berêik",
+    "Estou sem sinal."
+   ],
+   [
+    "Ik bel u zo terug.",
+    "ik bel ü zô terúrh",
+    "Já ligo de volta para você."
+   ]
+  ]
+ },
+ {
+  "sec": "No médico e na farmácia",
+  "itens": [
+   [
+    "Ik moet naar de dokter.",
+    "ik mut nár de dókter",
+    "Preciso ir ao médico."
+   ],
+   [
+    "Ik heb koorts.",
+    "ik hep kôrts",
+    "Estou com febre."
+   ],
+   [
+    "Ik heb keelpijn.",
+    "ik hep kêlpein",
+    "Estou com dor de garganta."
+   ],
+   [
+    "Ik heb buikpijn.",
+    "ik hep bêukpein",
+    "Estou com dor de barriga."
+   ],
+   [
+    "Ik ben verkouden.",
+    "ik ben ferkauden",
+    "Estou resfriado."
+   ],
+   [
+    "Ik hoest veel.",
+    "ik hust vêl",
+    "Estou tossindo muito."
+   ],
+   [
+    "Mijn rug doet pijn.",
+    "mêin rurh dut pein",
+    "Minhas costas doem."
+   ],
+   [
+    "Het doet hier pijn.",
+    "het dut hír pein",
+    "Dói aqui."
+   ],
+   [
+    "Ik ben misselijk.",
+    "ik ben mísselek",
+    "Estou enjoado."
+   ],
+   [
+    "Ik ben duizelig.",
+    "ik ben dêuzelirh",
+    "Estou tonto."
+   ],
+   [
+    "Ik neem medicijnen voor mijn bloeddruk.",
+    "ik nêm medisêinen vôr mêin blutdruk",
+    "Tomo remédio para a pressão."
+   ],
+   [
+    "Ik ben allergisch voor penicilline.",
+    "ik ben alérrhis vôr penisilíne",
+    "Sou alérgico a penicilina."
+   ],
+   [
+    "Heeft u iets tegen hoofdpijn?",
+    "hêft ü its têrhen hôftpein",
+    "Tem algo para dor de cabeça?"
+   ],
+   [
+    "Hoe vaak moet ik dit innemen?",
+    "hu vák mut ik dit ínnêmen",
+    "Com que frequência devo tomar isto?"
+   ],
+   [
+    "Ik heb een voorschrift.",
+    "ik hep en vôrsrhrift",
+    "Tenho uma receita."
+   ],
+   [
+    "Ik heb een doktersattest nodig.",
+    "ik hep en dóktersatést nôdirh",
+    "Preciso de um atestado médico."
+   ],
+   [
+    "Is het ernstig?",
+    "is het érnstirh",
+    "É grave?"
+   ],
+   [
+    "Ik ben aangesloten bij het ziekenfonds.",
+    "ik ben ánrheslôten bêi het zíkenfonts",
+    "Sou filiado a uma mutualidade (plano de saúde belga)."
+   ]
+  ]
+ },
+ {
+  "sec": "Em casa e com os vizinhos",
+  "itens": [
+   [
+    "Goedemorgen, buurvrouw!",
+    "rhudemórrhen, bürvrau",
+    "Bom dia, vizinha!"
+   ],
+   [
+    "Mag ik even binnenkomen?",
+    "mar ik êven bínenkômen",
+    "Posso entrar um instante?"
+   ],
+   [
+    "Kom binnen!",
+    "kom bínen",
+    "Entre!"
+   ],
+   [
+    "Doe alsof je thuis bent.",
+    "du alsóf iê têus bent",
+    "Fique à vontade."
+   ],
+   [
+    "Wilt u iets drinken?",
+    "uilt ü its drínken",
+    "Quer beber alguma coisa?"
+   ],
+   [
+    "Wilt u uw jas ophangen?",
+    "uilt ü üu iás óphangen",
+    "Quer pendurar o casaco?"
+   ],
+   [
+    "Het spijt me voor de overlast.",
+    "het spêit me vôr de ôverlast",
+    "Desculpe o incômodo."
+   ],
+   [
+    "De lift is kapot.",
+    "de lift is kapót",
+    "O elevador está quebrado."
+   ],
+   [
+    "Er is geen warm water.",
+    "er is rhên uarm uáter",
+    "Não há água quente."
+   ],
+   [
+    "De verwarming werkt niet.",
+    "de feruárming uérkt nit",
+    "O aquecimento não funciona."
+   ],
+   [
+    "Ik moet het huis poetsen.",
+    "ik mut het hêus pútsen",
+    "Preciso limpar a casa."
+   ],
+   [
+    "Ik moet de was doen.",
+    "ik mut de uas dun",
+    "Preciso lavar a roupa."
+   ],
+   [
+    "Wanneer wordt het vuilnis opgehaald?",
+    "uánêr uort het vêulnis óprhehált",
+    "Quando passa a coleta de lixo?"
+   ],
+   [
+    "Ik ben mijn sleutel vergeten.",
+    "ik ben mêin slêutel ferrhéten",
+    "Esqueci minha chave."
+   ],
+   [
+    "Ik woon op de tweede verdieping.",
+    "ik uôn op de tuêde ferdíping",
+    "Moro no segundo andar."
+   ],
+   [
+    "Wij wonen in een appartement.",
+    "uêi uônen in en apartemént",
+    "Moramos em um apartamento."
+   ]
+  ]
+ },
+ {
+  "sec": "No trabalho e na escola",
+  "itens": [
+   [
+    "Ik werk bij een bank.",
+    "ik uerk bêi en bank",
+    "Trabalho em um banco."
+   ],
+   [
+    "Ik werk van thuis uit.",
+    "ik uerk van têus êut",
+    "Trabalho de casa."
+   ],
+   [
+    "Ik heb een vergadering om tien uur.",
+    "ik hep en ferrhádering om tin ür",
+    "Tenho uma reunião às dez horas."
+   ],
+   [
+    "Wanneer is de deadline?",
+    "uánêr is de dédlain",
+    "Quando é o prazo final?"
+   ],
+   [
+    "Kunt u mij dat mailen?",
+    "kunt ü mêi dat mêlen",
+    "Pode me enviar isso por e-mail?"
+   ],
+   [
+    "Ik zit even in overleg.",
+    "ik zit êven in ôverlerh",
+    "Estou numa reunião rápida."
+   ],
+   [
+    "Ik neem een dag verlof.",
+    "ik nêm en darh ferlóf",
+    "Vou tirar um dia de folga."
+   ],
+   [
+    "Ik ben vandaag ziek.",
+    "ik ben vandárh zik",
+    "Estou doente hoje."
+   ],
+   [
+    "Mijn collega is afwezig.",
+    "mêin kolêrha is áfuêzirh",
+    "Meu colega está ausente."
+   ],
+   [
+    "Ik studeer aan de universiteit.",
+    "ik stüdêr án de ünivérsitêit",
+    "Estudo na universidade."
+   ],
+   [
+    "Ik ga naar school.",
+    "ik rhá nár srhôl",
+    "Vou para a escola."
+   ],
+   [
+    "Ik heb volgende week een examen.",
+    "ik hep vólrhende uêk en eksámen",
+    "Tenho uma prova na semana que vem."
+   ],
+   [
+    "Ik moet mijn huiswerk maken.",
+    "ik mut mêin hêusuerk máken",
+    "Preciso fazer minha lição de casa."
+   ],
+   [
+    "Mag ik een vraag stellen?",
+    "mar ik en vrarh stélen",
+    "Posso fazer uma pergunta?"
+   ],
+   [
+    "Kunt u dat uitleggen?",
+    "kunt ü dat êutlerhen",
+    "Pode explicar isso?"
+   ],
+   [
+    "Ik studeer Nederlands.",
+    "ik stüdêr nêderlants",
+    "Estudo neerlandês."
+   ]
+  ]
+ },
+ {
+  "sec": "Fazer planos e convidar",
+  "itens": [
+   [
+    "Heb je zin om iets te drinken?",
+    "hep iê zin om its te drínken",
+    "Quer tomar alguma coisa?"
+   ],
+   [
+    "Zin in een pintje?",
+    "zin in en píntie",
+    "Bora tomar uma cerveja? (coloquial)"
+   ],
+   [
+    "Wat doe je dit weekend?",
+    "uat du iê dit uíkend",
+    "O que você vai fazer neste fim de semana?"
+   ],
+   [
+    "Ben je vrij zaterdag?",
+    "ben iê vrêi zátêrdarh",
+    "Você está livre no sábado?"
+   ],
+   [
+    "Zullen we samen eten?",
+    "zúlen uê sámen êten",
+    "Vamos comer juntos?"
+   ],
+   [
+    "Ik nodig je uit voor mijn verjaardag.",
+    "ik nôdirh iê êut vôr mêin ferrhiárdarh",
+    "Convido você para o meu aniversário."
+   ],
+   [
+    "Wat leuk, ik kom graag!",
+    "uat lêuk, ik kom rhrarh",
+    "Que legal, eu adoraria ir!"
+   ],
+   [
+    "Helaas, ik kan niet komen.",
+    "helás, ik kan nit kômen",
+    "Infelizmente não posso ir."
+   ],
+   [
+    "Hoe laat spreken we af?",
+    "hu lát sprêken uê af",
+    "A que horas combinamos?"
+   ],
+   [
+    "Waar spreken we af?",
+    "uár sprêken uê af",
+    "Onde nos encontramos?"
+   ],
+   [
+    "Ik kom je ophalen.",
+    "ik kom iê ópháalen",
+    "Vou buscar você."
+   ],
+   [
+    "Ik ben er over tien minuten.",
+    "ik ben er ôver tin minûten",
+    "Chego em dez minutos."
+   ],
+   [
+    "Ik ben iets later.",
+    "ik ben its láter",
+    "Vou me atrasar um pouco."
+   ],
+   [
+    "Laat maar weten!",
+    "lát már uêten",
+    "Me avise!"
+   ],
+   [
+    "Dat komt goed uit.",
+    "dat komt rhut êut",
+    "Isso me cai bem."
+   ],
+   [
+    "Mag ik iemand meebrengen?",
+    "mar ik îmant mêbrengen",
+    "Posso levar alguém?"
+   ]
+  ]
+ },
+ {
+  "sec": "Conversa de circunstância (tempo, fim de semana, família)",
+  "itens": [
+   [
+    "Mooi weer vandaag, hé?",
+    "môi uêr vandárh, hé",
+    "Tempo bonito hoje, né?"
+   ],
+   [
+    "Het regent al de hele dag.",
+    "het rêrhent al de hêle darh",
+    "Está chovendo o dia inteiro."
+   ],
+   [
+    "Het is koud buiten.",
+    "het is kaut bêuten",
+    "Está frio lá fora."
+   ],
+   [
+    "Het is warm vandaag.",
+    "het is uarm vandárh",
+    "Está quente hoje."
+   ],
+   [
+    "Wat een slecht weer!",
+    "uat en slerht uêr",
+    "Que tempo ruim!"
+   ],
+   [
+    "Hoe was uw weekend?",
+    "hu uas üu uíkend",
+    "Como foi o seu fim de semana?"
+   ],
+   [
+    "Heb je een leuk weekend gehad?",
+    "hep iê en lêuk uíkend rhehát",
+    "Teve um bom fim de semana?"
+   ],
+   [
+    "Ik heb veel gewandeld.",
+    "ik hep vêl rheuándelt",
+    "Caminhei bastante."
+   ],
+   [
+    "Heb je kinderen?",
+    "hep iê kínderen",
+    "Você tem filhos?"
+   ],
+   [
+    "Ik heb twee kinderen.",
+    "ik hep tuê kínderen",
+    "Tenho dois filhos."
+   ],
+   [
+    "Mijn man werkt in Brussel.",
+    "mêin man uérkt in brüsel",
+    "Meu marido trabalha em Bruxelas."
+   ],
+   [
+    "Mijn vrouw is lerares.",
+    "mêin vrau is lêrarés",
+    "Minha esposa é professora."
+   ],
+   [
+    "Hoelang woon je hier al?",
+    "hulang uôn iê hír al",
+    "Há quanto tempo você mora aqui?"
+   ],
+   [
+    "Ik woon hier sinds twee jaar.",
+    "ik uôn hír sints tuê iár",
+    "Moro aqui há dois anos."
+   ],
+   [
+    "Wat doe je voor werk?",
+    "uat du iê vôr uerk",
+    "Em que você trabalha?"
+   ],
+   [
+    "Ik kom uit Brazilië.",
+    "ik kom êut brazílie",
+    "Venho do Brasil."
+   ],
+   [
+    "Het was gezellig.",
+    "het uas rhezélirh",
+    "Foi uma noite agradável e aconchegante."
+   ]
+  ]
+ },
+ {
+  "sec": "Reclamar e pedir desculpa com educação",
+  "itens": [
+   [
+    "Neem me niet kwalijk.",
+    "nêm me nit kuálek",
+    "Não me leve a mal."
+   ],
+   [
+    "Het spijt me, dat was mijn fout.",
+    "het spêit me, dat uas mêin faut",
+    "Sinto muito, foi culpa minha."
+   ],
+   [
+    "Excuseer, ik heb me vergist.",
+    "ekskuzêr, ik hep me ferrhíst",
+    "Desculpe, me enganei."
+   ],
+   [
+    "Sorry dat ik te laat ben.",
+    "sóri dat ik te lát ben",
+    "Desculpe por chegar tarde."
+   ],
+   [
+    "Dat was niet de bedoeling.",
+    "dat uas nit de bedôling",
+    "Não era essa a intenção."
+   ],
+   [
+    "Ik wil graag een klacht indienen.",
+    "ik uil rhrarh en klarht índinen",
+    "Gostaria de fazer uma reclamação."
+   ],
+   [
+    "Dit werkt niet.",
+    "dit uerkt nit",
+    "Isto não funciona."
+   ],
+   [
+    "Er is een probleem met mijn bestelling.",
+    "er is en problêm met mêin bestéling",
+    "Há um problema com o meu pedido."
+   ],
+   [
+    "Ik heb dit niet besteld.",
+    "ik hep dit nit bestélt",
+    "Eu não pedi isto."
+   ],
+   [
+    "Mijn eten is koud.",
+    "mêin êten is kaut",
+    "Minha comida está fria."
+   ],
+   [
+    "Kunt u dit oplossen?",
+    "kunt ü dit óplosen",
+    "Pode resolver isto?"
+   ],
+   [
+    "Ik wil graag mijn geld terug.",
+    "ik uil rhrarh mêin rhelt terúrh",
+    "Quero meu dinheiro de volta."
+   ],
+   [
+    "Mag ik uw manager spreken?",
+    "mar ik üu ménejer sprêken",
+    "Posso falar com o seu gerente?"
+   ],
+   [
+    "Dat is niet acceptabel.",
+    "dat is nit akseptábel",
+    "Isso não é aceitável."
+   ],
+   [
+    "Kunt u dat nog eens nakijken?",
+    "kunt ü dat norh éns nákêiken",
+    "Pode conferir isso mais uma vez?"
+   ],
+   [
+    "Het is niet erg.",
+    "het is nit erh",
+    "Não tem problema, não é grave."
+   ]
+  ]
+ },
+ {
+  "sec": "Frases de sobrevivência (não entendo, repita, mais devagar)",
+  "itens": [
+   [
+    "Sorry, ik versta u niet.",
+    "sóri, ik ferstá ü nit",
+    "Desculpe, não entendo você."
+   ],
+   [
+    "Ik versta het niet goed.",
+    "ik ferstá het nit rhut",
+    "Não entendo bem."
+   ],
+   [
+    "Kunt u dat nog eens zeggen?",
+    "kunt ü dat norh éns zérhen",
+    "Pode dizer isso mais uma vez?"
+   ],
+   [
+    "Wat zegt u?",
+    "uat zerht ü",
+    "O que o senhor disse?"
+   ],
+   [
+    "Wat betekent dat woord?",
+    "uat betêkent dat uort",
+    "O que significa essa palavra?"
+   ],
+   [
+    "Hoe zeg je dat in het Nederlands?",
+    "hu zerh iê dat in het nêderlants",
+    "Como se diz isso em neerlandês?"
+   ],
+   [
+    "Hoe spel je dat?",
+    "hu spel iê dat",
+    "Como se escreve isso?"
+   ],
+   [
+    "Kunt u het opschrijven?",
+    "kunt ü het opsrhrêiven",
+    "Pode escrever isso?"
+   ],
+   [
+    "Ik spreek een beetje Nederlands.",
+    "ik sprêk en bêtie nêderlants",
+    "Falo um pouco de neerlandês."
+   ],
+   [
+    "Ik leer nog Nederlands.",
+    "ik lêr norh nêderlants",
+    "Ainda estou aprendendo neerlandês."
+   ],
+   [
+    "Kunt u iets trager praten?",
+    "kunt ü its trárher práten",
+    "Pode falar um pouco mais devagar?"
+   ],
+   [
+    "Ik begrijp u een beetje.",
+    "ik berhrêip ü en bêtie",
+    "Entendo você um pouco."
+   ],
+   [
+    "Ik heb hulp nodig.",
+    "ik hep hulp nôdirh",
+    "Preciso de ajuda."
+   ],
+   [
+    "Is er iemand die Engels spreekt?",
+    "is er îmant di énrhels sprêkt",
+    "Tem alguém que fale inglês?"
+   ],
+   [
+    "Ik weet het niet.",
+    "ik uêt het nit",
+    "Não sei."
+   ],
+   [
+    "Een moment, alstublieft.",
+    "en momént, alstüblift",
+    "Um momento, por favor."
+   ],
+   [
+    "Wat bedoelt u?",
+    "uat bedôlt ü",
+    "O que o senhor quer dizer?"
+   ],
+   [
+    "Ik heb het begrepen.",
+    "ik hep het berhrêpen",
+    "Entendi."
+   ]
+  ]
+ },
+ {
+  "sec": "Expressões flamengas úteis (coloquiais)",
+  "itens": [
+   [
+    "Allez, kom!",
+    "alé, kom",
+    "Vamos lá! (coloquial flamengo)"
+   ],
+   [
+    "Amai, dat is veel!",
+    "amái, dat is vêl",
+    "Nossa, é muita coisa! (coloquial flamengo)"
+   ],
+   [
+    "Salut!",
+    "salü",
+    "Oi! / Tchau! (coloquial flamengo)"
+   ],
+   [
+    "Merci!",
+    "mersí",
+    "Valeu! (coloquial flamengo)"
+   ],
+   [
+    "Ça va?",
+    "sa va",
+    "Tudo bem? (coloquial flamengo)"
+   ],
+   [
+    "Wacht eens even!",
+    "uart éns êven",
+    "Espere um pouquinho! (coloquial)"
+   ],
+   [
+    "Dat is plezant.",
+    "dat is plezánt",
+    "Isso é agradável. (flamengo)"
+   ],
+   [
+    "Dat is tof!",
+    "dat is tof",
+    "Que legal! (coloquial)"
+   ],
+   [
+    "Dat is echt zot!",
+    "dat is erht zot",
+    "Isso é muito maluco! (coloquial flamengo)"
+   ],
+   [
+    "Een frietje met mayonaise, alstublieft.",
+    "en frítie met maionêze, alstüblift",
+    "Uma porção de batata frita com maionese, por favor."
+   ],
+   [
+    "Ik ga naar de frituur.",
+    "ik rhá nár de frütür",
+    "Vou à lanchonete de batata frita (frituur)."
+   ],
+   [
+    "Het is gezellig hier.",
+    "het is rhezélirh hír",
+    "É aconchegante aqui."
+   ],
+   [
+    "Dat is lekker.",
+    "dat is lêker",
+    "Isso é gostoso."
+   ],
+   [
+    "Ik ben content.",
+    "ik ben kontán",
+    "Estou contente. (flamengo)"
+   ],
+   [
+    "Tot straks!",
+    "tot strâks",
+    "Até daqui a pouco!"
+   ],
+   [
+    "Bedankt, hé!",
+    "bedánkt, hé",
+    "Obrigado, hein! (coloquial)"
+   ],
+   [
+    "Gewoon doen!",
+    "rhevôn dun",
+    "Vai em frente! (coloquial)"
+   ],
+   [
+    "Ge hebt gelijk.",
+    "rhe hept rhelêik",
+    "Você tem razão. (coloquial flamengo: ge = tu)"
+   ]
+  ]
+ },
+ {
+  "sec": "Emoções e reações (que bom!, que pena!, não faz mal)",
+  "itens": [
+   [
+    "Wat leuk!",
+    "uat lêuk",
+    "Que bom!"
+   ],
+   [
+    "Wat jammer!",
+    "uat iámer",
+    "Que pena!"
+   ],
+   [
+    "Wat erg!",
+    "uat erh",
+    "Que terrível!"
+   ],
+   [
+    "Echt waar?",
+    "erht uár",
+    "Sério?"
+   ],
+   [
+    "Dat meen je niet!",
+    "dat mên iê nit",
+    "Não pode ser!"
+   ],
+   [
+    "Gefeliciteerd!",
+    "rhefelisitêrt",
+    "Parabéns!"
+   ],
+   [
+    "Proficiat!",
+    "profisiát",
+    "Parabéns! (usado na Bélgica)"
+   ],
+   [
+    "Veel geluk!",
+    "vêl rhelúk",
+    "Boa sorte!"
+   ],
+   [
+    "Succes!",
+    "sükses",
+    "Sucesso!"
+   ],
+   [
+    "Maak je geen zorgen.",
+    "mák iê rhên zórrhen",
+    "Não se preocupe."
+   ],
+   [
+    "Het geeft niet.",
+    "het rhêft nit",
+    "Não faz mal."
+   ],
+   [
+    "Wat een goed idee!",
+    "uat en rhut idê",
+    "Que boa ideia!"
+   ],
+   [
+    "Ik ben blij.",
+    "ik ben blêi",
+    "Estou feliz."
+   ],
+   [
+    "Ik ben moe.",
+    "ik ben mu",
+    "Estou cansado."
+   ],
+   [
+    "Ik ben boos.",
+    "ik ben bôs",
+    "Estou com raiva."
+   ],
+   [
+    "Ik ben verrast.",
+    "ik ben ferást",
+    "Estou surpreso."
+   ],
+   [
+    "Ik heb honger.",
+    "ik hep hónrher",
+    "Estou com fome."
+   ],
+   [
+    "Ik heb dorst.",
+    "ik hep dorst",
+    "Estou com sede."
+   ],
+   [
+    "Beterschap!",
+    "bêtersrhap",
+    "Melhoras!"
+   ],
+   [
+    "Dat doet me plezier.",
+    "dat dut me plezír",
+    "Fico contente com isso."
+   ]
+  ]
+ }
+]
