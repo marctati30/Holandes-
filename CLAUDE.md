@@ -61,3 +61,5 @@ Nota: lote "COT" (data/vocab/COT1–COT4: vocabulário quotidiano e da Flandres,
 Nota: data/imagens.json tem 829 emojis (chave = campo nl). Animações CSS (.anim, .emi, .typ) e Imagens > Animação (imShow em jogo.js: palavra animada + voz). decorate() em jogo.js põe o emoji ao lado das palavras NL (usa typeof IM, pois IM é let).
 
 Nota: voz.js (depois de jogo.js): separador Vozes (Praticar) grava frases (Essenciais + Curso) com MediaRecorder, guarda em IndexedDB "hnp_voz" (chave = fnv do texto) e embrulha packPlay() para tocar a gravação antes do pacote neural; exportar/importar JSON.
+
+Nota: visual v4 (bloco <style> antes de </head>): paleta azul/ouro, fundo em malha, modo escuro; planCard() em jogo.js = "Plano de hoje" (4 passos) no Início.

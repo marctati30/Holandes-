@@ -80,6 +80,33 @@ button.rec{background:#dc2626!important;border-color:#dc2626!important;animation
 .stage .emo{font-size:7rem;line-height:1;animation:popin .7s cubic-bezier(.2,1.6,.4,1),bob 3s 0.7s ease-in-out infinite}.typ{font-size:1.9rem;font-weight:800;color:var(--ac2);min-height:2.6rem;letter-spacing:.01em}.typ::after{content:"▍";opacity:.5;animation:blink 1s infinite}
 .fade{animation:fadein .6s both}@keyframes popin{from{transform:scale(.1) rotate(-25deg);opacity:0}}@keyframes fadein{from{opacity:0;transform:translateY(8px)}}@keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><style>
+/* ===== visual v4: estúdio flamengo ===== */
+:root{--bg:#f3f4f8;--card:#ffffff;--tx:#0b1226;--mu:#5d6985;--ac:#2346e0;--ac2:#0b1b44;--bd:#e4e8f2;--gd:#f2b01e;--rd:#e0314b;--sh:0 1px 1px #0b122608,0 8px 24px #0b12260f;--r:22px}
+@media(prefers-color-scheme:dark){:root{--bg:#070b17;--card:#10172b;--tx:#eef1fb;--mu:#98a4c0;--ac:#7c97ff;--ac2:#c3d1ff;--bd:#1f2945;--sh:0 1px 1px #0006,0 10px 30px #0005}}
+body{background:radial-gradient(900px 420px at 85% -8%,#f2b01e22,transparent 60%),radial-gradient(700px 400px at -10% 0,#2346e01f,transparent 55%),var(--bg);background-attachment:fixed;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+.c{border-radius:var(--r);border:1px solid var(--bd);box-shadow:var(--sh);background:var(--card)}
+h2,h3,.ph b{letter-spacing:-.02em}
+button{border-radius:14px;transition:transform .12s,box-shadow .2s,background .2s}button:active{transform:scale(.96)}
+button.on{background:linear-gradient(135deg,#2346e0,#0b1b44);border-color:transparent;box-shadow:0 6px 16px #2346e044}
+.hero{border-radius:28px;padding:24px 20px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-30px;bottom:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#f2b01e66,transparent 70%)}
+.hero .hf{font-size:2.2rem;background:#ffffff22;border-radius:18px;padding:10px;backdrop-filter:blur(6px)}
+.plan{padding:16px}.plan h4{margin:0 0 2px;font-size:1.05rem;letter-spacing:-.02em}.plan .eb{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}
+.pl{display:flex;flex-direction:column;margin-top:10px}
+.ps{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;background:transparent;padding:9px 4px;position:relative;border-radius:14px}
+.ps:not(:last-child):after{content:"";position:absolute;left:21px;top:42px;bottom:-8px;width:2px;background:var(--bd)}
+.ps i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:1.05rem;background:var(--bg);border:2px solid var(--bd);z-index:1}
+.ps.dn i{background:linear-gradient(135deg,#16a34a,#34d399);border-color:transparent;color:#fff}
+.ps.nx i{border-color:var(--ac);box-shadow:0 0 0 4px #2346e022}
+.ps b{display:block;font-size:.95rem}.ps span{font-size:.8rem;color:var(--mu)}
+.ps.nx{background:linear-gradient(90deg,#2346e010,transparent)}
+nav,#nav,.bn{border-radius:26px}
+.chips button,#tabs button{border-radius:999px}
+.bar{height:8px;border-radius:99px}.bar i{border-radius:99px;background:linear-gradient(90deg,#2346e0,#f2b01e)}
+.opt{border-radius:16px;padding:14px}
+.mc{border-radius:26px;box-shadow:var(--sh)}
+@media(min-width:700px){body{max-width:640px;margin:0 auto}}
 </style></head><body><main>
 <div class="top"><span style="font-size:2rem">🇧🇪</span><h1 id="ttl">Holandês <span>na Prática</span></h1><button class="lg" id="lgb" data-langopen="1" aria-label="Idioma">🌐</button></div>
 <nav id="nav"></nav><div id="vb" class="row"></div><div id="v">A carregar…</div>
@@ -136,7 +163,7 @@ else if(k=="mem"){const i=+v,c=mm.C[i];if(mm.open.length>=2||mm.open.includes(i)
 if(mm.open.length==2){mm.mv++;const[x,y]=mm.open.map(j=>mm.C[j]);if(x.w==y.w&&x.t!=y.t){mm.done.push(x.w.nl);grade(x.w,true);mm.open=[]}else setTimeout(()=>{mm.open=[];render()},1100)}}
 render()},true);
 function Início(){const nx=CU.find(l=>!S.cd.includes(l.n))||CU[0],a1=W.filter(w=>w.lvl=="A1"),wd=a1[Math.floor(Date.now()/864e5)%a1.length],g=Math.min(100,Math.round(100*S.n/Math.max(1,S.goal))),stk=pstreak(),k=W.filter(known).length;
-V.innerHTML=`<div class="hero"><div class="hf">🇧🇪</div><div><b>Neerlandês da Bélgica</b><div class="hs">Aprenda neerlandês da Bélgica, passo a passo.</div></div></div>
+V.innerHTML=`<div class="hero"><div class="hf">🇧🇪</div><div><b>Neerlandês da Bélgica</b><div class="hs">Aprenda neerlandês da Bélgica, passo a passo.</div></div></div>${window.planCard?planCard():""}
 ${window.homeGame?homeGame():""}
 <div class="c"><b>Continuar a aprender</b><div class="row"><button class="on big" data-go="${nx.n}">Continuar: lição ${nx.n}</button></div><div class="mu">${esc(nx.t)}</div></div>
 ${PK.set?"":S.neu&&!NEU.dead?`<div class="c"><b>🎙️ ${tx("Voz natural ativada","Voix naturelle activée")}</b> <button data-neu="off">${tx("Desativar","Désactiver")}</button><div class="mu" id="neus">${esc(NEU.status)}</div></div>`:`<div class="c"><b>🎙️ ${tx("Voz natural (neerlandês da Bélgica)","Voix naturelle (néerlandais de Belgique)")}</b><div class="mu">${tx("Voz neural Piper, bem mais natural. Precisa de internet só na primeira vez (cerca de 60 MB) e depois fica no aparelho.","Voix neuronale Piper, bien plus naturelle. Internet requis seulement la première fois (environ 60 Mo), puis elle reste sur l’appareil.")}</div><div class="row"><button class="on big" data-neu="on">${tx("Ativar voz natural","Activer la voix naturelle")}</button></div><div class="mu" id="neus">${esc(NEU.status)}</div></div>`}
