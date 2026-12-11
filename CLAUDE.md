@@ -57,3 +57,5 @@ Nota: gerar_pack.py gera também audio/pt (pt-BR-FranciscaNeural) e audio/fr (fr
 Nota: o botão de velocidade toca uma frase de demonstração; a velocidade usa playbackRate nos MP3 e utterance.rate na voz do aparelho.
 Nota: jogo.js (camada lúdica, ligado depois de extra.js): níveis por XP, missões diárias + baú, conquistas, mascote Leo, calendário de 7 dias, sons/vibração/confete. Embrulha grade() e render(); mark("f"|"l"|"d") regista actividade. homeGame()/badgesHTML() são injectados em Início e Painel.
 Nota: lote "COT" (data/vocab/COT1–COT4: vocabulário quotidiano e da Flandres, 706 entradas) e data/vocab_fr/*.json (traduções francesas por lote, já fundidas em data/fr.json "m"). 14 secções novas de frases do dia a dia foram acrescentadas a data/essenciais.json (frases_extra*.json são a origem). Total do vocabulário: 3169 (meta mínima atingida).
+
+Nota: data/imagens.json tem 829 emojis (chave = campo nl). Animações CSS (.anim, .emi, .typ) e Imagens > Animação (imShow em jogo.js: palavra animada + voz). decorate() em jogo.js põe o emoji ao lado das palavras NL (usa typeof IM, pois IM é let).

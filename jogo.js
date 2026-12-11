@@ -37,6 +37,17 @@ ${open?`<div class="row"><button class="on big" data-j="chest">🎁 ${T("Abrir o
 window.badgesHTML=function(){const B=badges();return`<div class="c"><b>🏅 ${T("Conquistas","Succès")} ${B.filter(x=>x[2]).length}/${B.length}</b><div class="bdg">${B.map(([i,t,ok])=>`<div class="bd ${ok?"":"lk"}"><span>${i}</span><small>${esc(t)}</small></div>`).join("")}</div><div class="row"><button data-j="snd">${snd()?"🔊 ":"🔇 "}${T("Sons de jogo","Sons du jeu")}: ${snd()?"on":"off"}</button></div></div>`};
 const g0=window.grade;window.grade=function(w,ok){g0.apply(this,arguments);fx(ok);mark("d")};
 const r0=window.render;window.render=function(){r0.apply(this,arguments);check()};
+
+/* ---------- imagens + animações ---------- */
+let SH=null,LT=null;const TM=[];const clr=()=>{while(TM.length)clearTimeout(TM.pop());};
+window.imShow=function(bar,pool){clr();if(!SH||SH.lv!=S.lv||SH.L.length!=pool.length)SH={lv:S.lv,L:shuf(pool),i:0,play:SH?SH.play:false};
+ const w=SH.L[SH.i%SH.L.length],txt=w.nl;
+ V.innerHTML=bar+`<div class="c stage"><div class="emo">${IM.get(w.nl)}</div><div class="typ" id="typ"></div><div class="pr fade" id="shp" style="opacity:0">${esc(w.pron||"")}</div><div class="mu fade" id="shg" style="opacity:0;font-size:1.1rem">${esc(w.pt)}</div></div><div class="row" style="justify-content:center"><button data-sh="prev">‹</button><button class="on big" data-sh="play">${SH.play?"⏸":"▶"} ${SH.play?T("Pausar","Pause"):T("Auto","Auto")}</button><button data-sh="next">›</button></div><div class="mu ctr">${SH.i%SH.L.length+1}/${SH.L.length}</div>`;
+ const el=$("#typ");let k=0;const step=()=>{if(!$("#typ"))return;k++;el.textContent=txt.slice(0,k);if(k<txt.length)TM.push(setTimeout(step,65));else{["#shp","#shg"].forEach((q,n)=>{TM.push(setTimeout(()=>{const e=$(q);if(e)e.style.opacity=1},250+n*350))});TM.push(setTimeout(()=>say(txt),150));if(SH.play)TM.push(setTimeout(()=>{SH.i++;render()},3600))}};TM.push(setTimeout(step,500))};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-sh]");if(!b||!SH)return;e.stopImmediatePropagation();const a=b.dataset.sh;if(a=="play")SH.play=!SH.play;else if(a=="next")SH.i++;else SH.i=Math.max(0,SH.i-1);render()},true);
+let lastTab=null;
+function decorate(){if(S.tab=="Imagens"||typeof IM=="undefined"||!IM.size)return;V.querySelectorAll(".nl").forEach(el=>{if(el.dataset.em)return;el.dataset.em=1;const n=el.firstChild&&el.firstChild.nodeType==3?el.firstChild.nodeValue.trim():"";const e=n&&IM.get(n);if(e){const s=document.createElement("span");s.className="emi";s.textContent=e;el.insertBefore(s,el.firstChild)}})}
+const r1=window.render;window.render=function(){r1.apply(this,arguments);if(S.tab!="Imagens")clr();decorate();if(lastTab!==S.tab){lastTab=S.tab;V.classList.add("anim");setTimeout(()=>V.classList.remove("anim"),800)}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(!b)return;e.stopImmediatePropagation();e.preventDefault();const[k,a]=b.dataset.j.split(":");
  if(k=="snd"){S.snd=snd()?0:1;save();if(snd())fx(1)}else if(k=="chest"){if(S.chest!==td()){S.chest=td();S.chestN=(S.chestN||0)+1;S.pc.xp=(S.pc.xp||0)+50;save();confetti();toast("🎁 +50 XP")}}else if(k=="go"){S.tab=a}
  render()},true);
