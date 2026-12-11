@@ -10,9 +10,9 @@ O aplicativo toca automaticamente audio/nl/<id>.mp3 quando existir e usa a voz d
 Corre sozinho no GitHub (ver .github/workflows/pages.yml), onde há internet."""
 import argparse,asyncio,json,os,re,subprocess,sys,time
 ap=argparse.ArgumentParser();ap.add_argument("--backend",default="edge",choices=["edge","gtts","teste"])
-ap.add_argument("--idiomas",default="nl,pt,fr");ap.add_argument("--saida",default="audio");ap.add_argument("--max",type=int,default=0)
+ap.add_argument("--idiomas",default="nl,pt,fr,en,es,it,de");ap.add_argument("--saida",default="audio");ap.add_argument("--max",type=int,default=0)
 ap.add_argument("--paralelo",type=int,default=6);A=ap.parse_args()
-VOZ={"nl":"nl-BE-ArnaudNeural","pt":"pt-BR-FranciscaNeural","fr":"fr-FR-DeniseNeural"}
+VOZ={"nl":"nl-BE-ArnaudNeural","pt":"pt-BR-FranciscaNeural","fr":"fr-FR-DeniseNeural","en":"en-GB-SoniaNeural","es":"es-ES-ElviraNeural","it":"it-IT-ElsaNeural","de":"de-DE-KatjaNeural"}
 M=0xffffffffffffffff
 def fnv(t):
     h=0xcbf29ce484222325
