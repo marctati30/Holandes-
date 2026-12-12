@@ -63,3 +63,5 @@ Nota: data/imagens.json tem 829 emojis (chave = campo nl). Animações CSS (.ani
 Nota: voz.js (depois de jogo.js): separador Vozes (Praticar) grava frases (Essenciais + Curso) com MediaRecorder, guarda em IndexedDB "hnp_voz" (chave = fnv do texto) e embrulha packPlay() para tocar a gravação antes do pacote neural; exportar/importar JSON.
 
 Nota: visual v4 (bloco <style> antes de </head>): paleta azul/ouro, fundo em malha, modo escuro; planCard() em jogo.js = "Plano de hoje" (4 passos) no Início.
+
+Nota: v5 (estúdio de áudio): classes .stu/.eq/.disc/.ctl/.steps4/.rng em index.html; Áudio e Professor com cabeçalho em gradiente e leitor com disco e equalizador.
