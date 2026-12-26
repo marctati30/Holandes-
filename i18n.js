@@ -49,6 +49,7 @@ var D={},PT=[];
 function A(k,br,fr){D[k]=[br,fr]}
 function P(re,br,fr){PT.push([re,br,fr])}
 /* ---------- abas e navegação ---------- */
+A("Modo áudio",null,"Mode audio");A("Temas",null,"Thèmes");A("Ditado",null,"Dictée");
 A("Início",null,"Accueil");A("Curso",null,"Cours");A("Percurso",null,"Parcours");A("Professor",null,"Professeur");A("Áudio",null,"Audio");
 A("Painel",null,"Tableau de bord");A("Essenciais",null,"Essentiels");A("Guia",null,"Guide");A("Vídeos",null,"Vidéos");A("Belga",null,"Belge");
 A("Vocabulário",null,"Vocabulaire");A("Dicionário",null,"Dictionnaire");A("Cartões",null,"Cartes");A("Exercícios",null,"Exercices");A("Quiz",null,"Quiz");
