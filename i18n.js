@@ -6,8 +6,20 @@
 (function(){
 "use strict";
 var KEY="hnp_lang",L=null;
-try{L=localStorage.getItem(KEY)}catch(e){}
-if(L!=="pt"&&L!=="fr")L=null;
+var TG="nl";
+try{L=localStorage.getItem(KEY);TG=localStorage.getItem("hnp_tgt")||"nl"}catch(e){}
+var LANGS={pt:"pt-BR",fr:"fr-FR",en:"en-GB",es:"es-ES",it:"it-IT",de:"de-DE",nl:"nl-BE"};
+if(!LANGS[L])L=null;
+if(!LANGS[TG]||TG===L)TG=(L==="nl"?"en":"nl");
+var LF=L==="fr",NEWL=L==="en"||L==="es"||L==="it"||L==="de"||L==="nl",NIDX={en:0,es:1,it:2,de:3,nl:4},UIX=null;
+function nrm(s){return s.replace(/\d+/g,"#")}
+function ux(t,base){
+  if(!UIX)return base;
+  var ds=t.match(/\d+/g)||[],k=nrm(base),e=UIX[k]||UIX[nrm(t)],th=null;
+  if(!e){var m=/^(🔒 )?(.+?)( \d+)?$/.exec(base);if(m&&UIX[m[2]]){e=UIX[m[2]];return(m[1]||"")+e[NIDX[L]]+(m[3]||"")}return base}
+  var r=e[NIDX[L]];if(!r)return base;var i=0;return r.replace(/#/g,function(){return ds[i]!==undefined?ds[i++]:"#"})
+}
+function setUIX(j){UIX=j;cache.clear()}
 var LEX=[],EXA={},cache=new Map();
 var LET="A-Za-zÀ-ÿ";
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
@@ -222,10 +234,10 @@ function themeFR(s){
 }
 function fill(tpl,m){return tpl.replace(/\$(\d)/g,function(_,i){return m[+i]===undefined?"":m[+i]})}
 function trCore(s){
-  var e=D[s];if(e){var r=L==="fr"?e[1]:e[0];if(r===null||r===undefined)r=L==="fr"?s:lex(s);return r}
-  if(L==="fr"&&FRDATA&&FRDATA.m){var hm=FRDATA.m[s];if(hm!==undefined)return hm}
-  for(var i=0;i<PT.length;i++){var m=PT[i][0].exec(s);if(m){var o=L==="fr"?PT[i][2]:PT[i][1];if(o===null||o===undefined){if(L==="fr")continue;return lex(s)}return typeof o==="function"?o(m):fill(o,m)}}
-  if(L==="fr"){var c=CAT[s];if(c)return c[1];var t=themeFR(s);if(t)return t}
+  var e=D[s];if(e){var r=LF?e[1]:e[0];if(r===null||r===undefined)r=LF?s:lex(s);return r}
+  if(LF&&FRDATA&&FRDATA.m){var hm=FRDATA.m[s];if(hm!==undefined)return hm}
+  for(var i=0;i<PT.length;i++){var m=PT[i][0].exec(s);if(m){var o=LF?PT[i][2]:PT[i][1];if(o===null||o===undefined){if(LF)continue;return lex(s)}return typeof o==="function"?o(m):fill(o,m)}}
+  if(LF){var c=CAT[s];if(c)return c[1];var t=themeFR(s);if(t)return t}
   else{var c2=CAT[s];if(c2)return c2[0]}
   return null;
 }
@@ -240,7 +252,8 @@ function tr(s){
       r=ch?out.join(" · "):null;
     }
     if(r===null){var mm=/^(.+?)(\s*·\s*)$/.exec(t);if(mm){var q0=trCore(mm[1]);if(q0!==null)r=q0+mm[2]}}
-    if(r===null)r=L==="fr"?t:lex(t);
+    if(NEWL){var base=r===null?lex(t):r;var xr=ux(t,base);r=(xr===base&&r===null)?t:xr}
+    else if(r===null)r=LF?t:lex(t);
     hit=r;cache.set(t,hit);
   }
   if(hit===t)return s;
@@ -248,7 +261,7 @@ function tr(s){
 }
 /* conteúdo: conversão PT-PT->BR (e francês quando existir) */
 function cv(s){return s?lex(s):s}
-function pr(s){return L==="fr"?frp2(s):s}
+function pr(s){return LF?frp2(s):s}
 /* ---------- DOM ---------- */
 var SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1};
 var DONE=new WeakMap();
@@ -256,7 +269,8 @@ function doText(n){
   var p=n.parentNode;if(!p||SKIP[p.nodeName])return;
   var v=n.nodeValue;if(DONE.get(n)===v)return;
   if(p.closest&&p.closest("[data-nt]"))return;
-  if(p.closest&&p.closest(".pr")){if(L==="fr"){var q=frp2(v);if(q!==v){n.nodeValue=q;DONE.set(n,q);return}}DONE.set(n,v);return}
+  if(TG!=="nl"&&p.closest&&p.closest(".nl"))return;
+  if(p.closest&&p.closest(".pr")){if(LF){var q=frp2(v);if(q!==v){n.nodeValue=q;DONE.set(n,q);return}}DONE.set(n,v);return}
   var r=tr(v);if(r!==v)n.nodeValue=r;DONE.set(n,r);
 }
 function doEl(el){
@@ -281,7 +295,7 @@ function walk(root){
 var obs=null;
 function start(){
   if(L===null||obs)return;
-  document.documentElement.lang=L==="fr"?"fr":"pt-BR";
+  document.documentElement.lang=LANGS[L].slice(0,2);
   walk(document.body);
   obs=new MutationObserver(function(ms){
     for(var i=0;i<ms.length;i++){var m=ms[i];
@@ -295,13 +309,15 @@ var _al=window.alert.bind(window),_cf=window.confirm.bind(window);
 window.alert=function(m){return _al(tr(m))};window.confirm=function(m){return _cf(tr(m))};
 window.I18N={
   get lang(){return L},
-  get loc(){return L==="fr"?"fr-FR":"pt-BR"},
-  get ttsLang(){return L==="fr"?"fr-FR":"pt-BR"},
-  set:function(l){try{localStorage.setItem(KEY,l)}catch(e){}location.reload()},
+  get loc(){return LANGS[L]||"pt-BR"},get tgt(){return TG},LANGS:LANGS,
+  tl:function(l){return TG!=="nl"&&/^nl/i.test(l||"")?LANGS[TG]:l},
+  get ttsLang(){return LANGS[L]||"pt-BR"},
+  set:function(l,t){try{localStorage.setItem(KEY,l);if(t)localStorage.setItem("hnp_tgt",t)}catch(e){}location.reload()},
   tr:tr,cv:cv,pr:pr,lex:lex,start:start,walk:walk,setLex:setLex,setFR:setFR,
   loadAux:function(){
     var p=[fetch("data/lex_br.json").then(function(r){return r.json()}).then(setLex).catch(function(){})];
-    if(L==="fr")p.push(fetch("data/fr.json").then(function(r){return r.json()}).then(setFR).catch(function(){}));
+    if(LF)p.push(fetch("data/fr.json").then(function(r){return r.json()}).then(setFR).catch(function(){}));
+    if(NEWL)p.push(fetch("data/ui.json").then(function(r){return r.json()}).then(setUIX).catch(function(){}));
     return Promise.all(p);
   },
   get fr(){return FRDATA}

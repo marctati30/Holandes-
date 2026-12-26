@@ -25,10 +25,40 @@ def dedup(T):
         t=(t or "").strip()
         if t and t not in seen: seen[fnv(t)]=t
     return seen
+def _lex():
+    import re
+    j=json.load(open("data/lex_br.json",encoding="utf-8"));ex=j.get("exatas",{});pares=sorted(j.get("pares",[]),key=lambda p:-len(p[0]))
+    LET="A-Za-zÀ-ÿ"
+    rx=[(re.compile("(^|[^"+LET+"-])("+re.escape(p[0])+")(?![A-Za-zÀ-ÿ])",re.I),p[1]) for p in pares]
+    def cap(a,b): return b[:1].upper()+b[1:] if a[:1]!=a[:1].lower() and a[:1]==a[:1].upper() else b
+    def f(t):
+        k=t.strip().lower()
+        if k in ex: return cap(t.strip(),ex[k])
+        for r,to in rx: t=r.sub(lambda m:m.group(1)+cap(m.group(2),to),t)
+        return t
+    return f
+def palavras(lg):
+    """palavras do vocabulário na língua lg (para quem aprende essa língua); texto igual ao que o app fala"""
+    V=J("vocab");T=[]
+    if lg in("en","es","it","de"):
+        tr=J("tr");o={"en":0,"es":2,"it":4,"de":6}[lg]
+        for i in range(len(V)):
+            r=tr.get(str(i+1))
+            if r: T.append(r[o])
+    elif lg=="fr":
+        m=J("fr")["m"]
+        T=[m.get(w["pt"],"") for w in V]
+    elif lg=="pt":
+        f=_lex();T=[f(w["pt"]) for w in V]
+    return T
 def textos(lg):
     if lg!="nl":
-        try: return dedup(J("falas")[lg])
-        except Exception: return {}
+        T=[]
+        try: T=list(J("falas")[lg])
+        except Exception: pass
+        try: T+=palavras(lg)
+        except Exception as e: print("palavras",lg,e)
+        return dedup(T)
     T=["Goedemorgen, hoe gaat het met u?"]
     for w in J("vocab"): T+=[w["nl"],w.get("ex","")]
     for l in J("curso"): T+=[x[1] for x in l["l"]]

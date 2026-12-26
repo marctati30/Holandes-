@@ -27,8 +27,11 @@ function msg(){const h=new Date().getHours(),st=stk(),g=S.goal||10,n=S.n||0,sd=h
  if(n>=g)return T("Meta de hoje batida! Que tal uma conversa guiada para fechar o dia?","Objectif du jour atteint ! Et si on faisait une conversation guidée ?");
  if(n==0)return sd+"! "+(st>=3?T("Você está com "+st+" dias seguidos. Vamos manter?","Tu es à "+st+" jours d’affilée. On continue ?"):T("Vamos começar com 5 minutinhos?","On commence par 5 petites minutes ?"));
  return T("Faltam "+(g-n)+" respostas para a meta de hoje. Você consegue!","Il reste "+(g-n)+" réponses pour l’objectif. Tu peux le faire !")}
-window.planCard=function(){const q=dq(),g=S.goal||10,n=S.n||0,nx=(CU.find(l=>!S.cd.includes(l.n))||CU[0]),
- st=[{i:"🃏",t:tx("Aquecer","Échauffement"),d:tx("Revise cartões","Révise les cartes"),go:"Cartões",ok:!!S.fe||n>0},
+window.planCard=function(){const q=dq(),g=S.goal||10,n=S.n||0,R=window.LG&&LG.restricted(),nx=(CU.find(l=>!S.cd.includes(l.n))||CU[0]),
+ st=R?[{i:"🃏",t:tx("Aquecer","Échauffement"),d:tx("Revise cartões","Révise les cartes"),go:"Cartões",ok:n>0},
+ {i:"🖼️",t:tx("Imagens","Images"),d:tx("Veja e ouça as palavras","Vois et écoute les mots"),go:"Imagens",ok:n>=Math.ceil(g/2)},
+ {i:"🗺️",t:tx("Praticar","Pratiquer"),d:n+"/"+g+" "+tx("perguntas","questions"),go:"Percurso",ok:n>=g},
+ {i:"❓",t:"Quiz",d:tx("Teste o que aprendeu","Teste ce que tu as appris"),go:"Quiz",ok:!!q.d}]:[{i:"🃏",t:tx("Aquecer","Échauffement"),d:tx("Revise cartões","Révise les cartes"),go:"Cartões",ok:!!S.fe||n>0},
  {i:"📘",t:tx("Lição","Leçon")+" "+nx.n,d:nx.t,go:"Curso",ok:!!q.l},
  {i:"🗺️",t:tx("Praticar","Pratiquer"),d:n+"/"+g+" "+tx("perguntas","questions"),go:"Percurso",ok:n>=g},
  {i:"🎤",t:tx("Falar","Parler"),d:tx("Repita em voz alta","Répète à voix haute"),go:"Fala",ok:!!q.f}],

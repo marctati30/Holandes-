@@ -1,0 +1,946 @@
+[
+ [
+  "#. Aprenda o par BE/NL",
+  "#. Learn the BE/NL pair",
+  "#. Aprende el par BE/NL",
+  "#. Impara la coppia BE/NL",
+  "#. Lerne das Paar BE/NL",
+  "#. Leer het BE/NL-paar"
+ ],
+ [
+  "#. Aprende o par BE/NL",
+  "#. Learn the BE/NL pair",
+  "#. Aprende el par BE/NL",
+  "#. Impara la coppia BE/NL",
+  "#. Lerne das Paar BE/NL",
+  "#. Leer het BE/NL-paar"
+ ],
+ [
+  "#. Comece por “u” e “je”",
+  "#. Start with “u” and “je”",
+  "#. Empieza por “u” y “je”",
+  "#. Inizia con “u” e “je”",
+  "#. Fang mit „u“ und „je“ an",
+  "#. Begin met “u” en “je”"
+ ],
+ [
+  "#. Começa por “u” e “je”",
+  "#. Start with “u” and “je”",
+  "#. Empieza por “u” y “je”",
+  "#. Inizia con “u” e “je”",
+  "#. Fang mit „u“ und „je“ an",
+  "#. Begin met “u” en “je”"
+ ],
+ [
+  "#. Em Bruxelas ouve-se muito francês",
+  "#. In Brussels you hear a lot of French",
+  "#. En Bruselas se oye mucho francés",
+  "#. A Bruxelles si sente molto francese",
+  "#. In Brüssel hört man viel Französisch",
+  "#. In Brussel hoor je veel Frans"
+ ],
+ [
+  "#. O “g” é mais suave",
+  "#. The “g” is softer",
+  "#. La “g” es más suave",
+  "#. La “g” è più dolce",
+  "#. Das „g“ ist weicher",
+  "#. De “g” is zachter"
+ ],
+ [
+  "#. Padrão para escrever, flamengo para ouvir",
+  "#. Standard for writing, Flemish for listening",
+  "#. Estándar para escribir, flamenco para escuchar",
+  "#. Standard per scrivere, fiammingo per ascoltare",
+  "#. Standard zum Schreiben, Flämisch zum Hören",
+  "#. Standaard om te schrijven, Vlaams om te luisteren"
+ ],
+ [
+  "#. Procura cursos locais",
+  "#. Look for local courses",
+  "#. Busca cursos locales",
+  "#. Cerca corsi locali",
+  "#. Suche nach lokalen Kursen",
+  "#. Zoek lokale cursussen"
+ ],
+ [
+  "#. “Dag” serve para dizer olá e adeus (muito usado na Flandres).",
+  "#. “Dag” is used to say hello and goodbye (very common in Flanders).",
+  "#. “Dag” sirve para saludar y despedirse (muy usado en Flandes).",
+  "#. “Dag” serve per salutare e congedarsi (molto usato nelle Fiandre).",
+  "#. „Dag“ dient zum Grüßen und Verabschieden (in Flandern sehr verbreitet).",
+  "#. “Dag” gebruik je om hallo en tot ziens te zeggen (heel gewoon in Vlaanderen)."
+ ],
+ [
+  "#. “Hoe gaat het?” = Como vai? Responde-se “Goed, dank u”.",
+  "#. “Hoe gaat het?” = How are you? Answer: “Goed, dank u”.",
+  "#. “Hoe gaat het?” = ¿Cómo estás? Se responde “Goed, dank u”.",
+  "#. “Hoe gaat het?” = Come va? Si risponde “Goed, dank u”.",
+  "#. „Hoe gaat het?“ = Wie geht’s? Antwort: „Goed, dank u“.",
+  "#. “Hoe gaat het?” — antwoord: “Goed, dank u”."
+ ],
+ [
+  "#. “U” é o tratamento formal; “je” é o informal.",
+  "#. “U” is the formal form of address; “je” is informal.",
+  "#. “U” es el tratamiento formal; “je” es el informal.",
+  "#. “U” è il tu formale; “je” è quello informale.",
+  "#. „U“ ist die förmliche Anrede; „je“ ist die informelle.",
+  "#. “U” is de beleefde aanspreekvorm; “je” is informeel."
+ ],
+ [
+  "#/# gravadas · # no total",
+  "#/# recorded · # in total",
+  "#/# grabadas · # en total",
+  "#/# registrate · # in totale",
+  "#/# aufgenommen · # insgesamt",
+  "#/# opgenomen · # in totaal"
+ ],
+ [
+  "#/# perguntas",
+  "#/# questions",
+  "#/# preguntas",
+  "#/# domande",
+  "#/# Fragen",
+  "#/# vragen"
+ ],
+ [
+  "#/# respostas",
+  "#/# answers",
+  "#/# respuestas",
+  "#/# risposte",
+  "#/# Antworten",
+  "#/# antwoorden"
+ ],
+ [
+  "(base atual abaixo da meta de #.#)",
+  "(current base is below the goal of #.#)",
+  "(base actual por debajo de la meta de #.#)",
+  "(base attuale sotto l’obiettivo di #.#)",
+  "(aktuelle Basis unter dem Ziel von #.#)",
+  "(huidige basis onder het doel van #.#)"
+ ],
+ [
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "A"
+ ],
+ [
+  "A baixar áudio:",
+  "Downloading audio:",
+  "Descargando audio:",
+  "Scaricamento audio:",
+  "Audio wird heruntergeladen:",
+  "Audio downloaden:"
+ ],
+ [
+  "A carregar a biblioteca de voz…",
+  "Loading the voice library…",
+  "Cargando la biblioteca de voz…",
+  "Caricamento della libreria vocale…",
+  "Stimmbibliothek wird geladen…",
+  "Stemmenbibliotheek laden…"
+ ],
+ [
+  "A carregar…",
+  "Loading…",
+  "Cargando…",
+  "Caricamento…",
+  "Wird geladen…",
+  "Laden…"
+ ],
+ [
+  "A garota lê um livro.",
+  "The girl is reading a book.",
+  "La chica lee un libro.",
+  "La ragazza legge un libro.",
+  "Das Mädchen liest ein Buch.",
+  "Het meisje leest een boek."
+ ],
+ [
+  "A pronúncia escrita é aproximada. A aplicação não avalia a tua pronúncia.",
+  "The written pronunciation is approximate. The app does not assess your pronunciation.",
+  "La pronunciación escrita es aproximada. La aplicación no evalúa tu pronunciación.",
+  "La pronuncia scritta è approssimativa. L’app non valuta la tua pronuncia.",
+  "Die geschriebene Aussprache ist ungefähr. Die App bewertet deine Aussprache nicht.",
+  "De geschreven uitspraak is benaderend. De app beoordeelt je uitspraak niet."
+ ],
+ [
+  "A pronúncia escrita é aproximada. O aplicativo não avalia a sua pronúncia.",
+  "The written pronunciation is approximate. The app does not assess your pronunciation.",
+  "La pronunciación escrita es aproximada. La aplicación no evalúa su pronunciación.",
+  "La pronuncia scritta è approssimativa. L’app non valuta la sua pronuncia.",
+  "Die geschriebene Aussprache ist ungefähr. Die App bewertet Ihre Aussprache nicht.",
+  "De geschreven uitspraak is benaderend. De app beoordeelt uw uitspraak niet."
+ ],
+ [
+  "A rever:",
+  "To review:",
+  "Para repasar:",
+  "Da ripassare:",
+  "Zum Wiederholen:",
+  "Te herhalen:"
+ ],
+ [
+  "A tua vez: diz em voz alta",
+  "Your turn: say it out loud",
+  "Tu turno: dilo en voz alta",
+  "Tocca a te: dillo ad alta voce",
+  "Du bist dran: sprich laut",
+  "Jouw beurt: zeg het hardop"
+ ],
+ [
+  "Abrir",
+  "Open",
+  "Abrir",
+  "Apri",
+  "Öffnen",
+  "Openen"
+ ],
+ [
+  "Abrir noutra janela",
+  "Open in another window",
+  "Abrir en otra ventana",
+  "Apri in un’altra finestra",
+  "In anderem Fenster öffnen",
+  "Openen in een ander venster"
+ ],
+ [
+  "Acertei",
+  "I got it right",
+  "Acerté",
+  "Ho indovinato",
+  "Richtig gemacht",
+  "Goed geraden"
+ ],
+ [
+  "Adicionar vídeo",
+  "Add video",
+  "Añadir vídeo",
+  "Aggiungi video",
+  "Video hinzufügen",
+  "Video toevoegen"
+ ],
+ [
+  "Agora diz a frase em neerlandês antes de a ouvires.",
+  "Now say the sentence in Dutch before you hear it.",
+  "Ahora di la frase en neerlandés antes de escucharla.",
+  "Ora di la frase in olandese prima di ascoltarla.",
+  "Sag den Satz jetzt auf Niederländisch, bevor du ihn hörst.",
+  "Zeg nu de zin in het Nederlands voordat je hem hoort."
+ ],
+ [
+  "Agora ouve o diálogo completo.",
+  "Now listen to the full dialogue.",
+  "Ahora escucha el diálogo completo.",
+  "Ora ascolta il dialogo completo.",
+  "Hör dir jetzt den ganzen Dialog an.",
+  "Luister nu naar de volledige dialoog."
+ ],
+ [
+  "Agora repete cada frase depois de a ouvires.",
+  "Now repeat each sentence after you hear it.",
+  "Ahora repite cada frase después de escucharla.",
+  "Ora ripeti ogni frase dopo averla ascoltata.",
+  "Wiederhole jetzt jeden Satz, nachdem du ihn gehört hast.",
+  "Herhaal nu elke zin nadat je hem hebt gehoord."
+ ],
+ [
+  "Agora tu.",
+  "Now you.",
+  "Ahora tú.",
+  "Ora tocca a te.",
+  "Jetzt du.",
+  "Nu jij."
+ ],
+ [
+  "Ainda não há desenhos para este nível. Escolha A# ou A#.",
+  "There are no pictures for this level yet. Choose A# or A#.",
+  "Todavía no hay dibujos para este nivel. Elige A# o A#.",
+  "Non ci sono ancora disegni per questo livello. Scegli A# o A#.",
+  "Für diese Stufe gibt es noch keine Bilder. Wähle A# oder A#.",
+  "Er zijn nog geen tekeningen voor dit niveau. Kies A# of A#."
+ ],
+ [
+  "Ainda não há vídeos.",
+  "No videos yet.",
+  "Todavía no hay vídeos.",
+  "Non ci sono ancora video.",
+  "Noch keine Videos.",
+  "Nog geen video’s."
+ ],
+ [
+  "Ainda vazio.",
+  "Still empty.",
+  "Todavía vacío.",
+  "Ancora vuoto.",
+  "Noch leer.",
+  "Nog leeg."
+ ],
+ [
+  "Ajustes → Acessibilidade → Conteúdo Falado → Vozes → escolha “Português (Brasil)” e “Neerlandês (Bélgica)” e baixe as versões",
+  "Settings → Accessibility → Spoken content → Voices → choose “Portuguese (Brazil)” and “Dutch (Belgium)” and download the versions",
+  "Ajustes → Accesibilidad → Contenido hablado → Voces → elige “Portugués (Brasil)” y “Neerlandés (Bélgica)” y descarga las versiones",
+  "Impostazioni → Accessibilità → Contenuto parlato → Voci → scegli “Portoghese (Brasile)” e “Olandese (Belgio)” e scarica le versioni",
+  "Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → „Portugiesisch (Brasilien)“ und „Niederländisch (Belgien)“ wählen und die Versionen herunterladen",
+  "Instellingen → Toegankelijkheid → Gesproken inhoud → Stemmen → kies “Portugees (Brazilië)” en “Nederlands (België)” en download de versies"
+ ],
+ [
+  "Ana:",
+  "Ana:",
+  "Ana:",
+  "Ana:",
+  "Ana:",
+  "Ana:"
+ ],
+ [
+  "Android:",
+  "Android:",
+  "Android:",
+  "Android:",
+  "Android:",
+  "Android:"
+ ],
+ [
+  "Android: Configurações → Sistema → Idiomas → Saída de texto para voz → motor Google → Instalar dados de voz (Português do Brasil, Neerlandês da Bélgica).",
+  "Android: Settings → System → Languages → Text-to-speech output → Google engine → Install voice data (Portuguese (Brazil), Dutch (Belgium)).",
+  "Android: Ajustes → Sistema → Idiomas → Salida de texto a voz → motor de Google → Instalar datos de voz (portugués de Brasil, neerlandés de Bélgica).",
+  "Android: Impostazioni → Sistema → Lingue → Uscita sintesi vocale → motore Google → Installa dati vocali (portoghese brasiliano, olandese belga).",
+  "Android: Einstellungen → System → Sprachen → Sprachausgabe → Google-Engine → Sprachdaten installieren (Portugiesisch (Brasilien), Niederländisch (Belgien)).",
+  "Android: Instellingen → Systeem → Talen → Tekst-naar-spraak → Google-engine → Spraakgegevens installeren (Portugees (Brazilië), Nederlands (België))."
+ ],
+ [
+  "Animação",
+  "Animation",
+  "Animación",
+  "Animazione",
+  "Animation",
+  "Animatie"
+ ],
+ [
+  "Antecipação",
+  "Anticipation",
+  "Anticipación",
+  "Anticipazione",
+  "Vorausahnen",
+  "Anticipatie"
+ ],
+ [
+  "Apagar progresso",
+  "Reset progress",
+  "Borrar progreso",
+  "Cancella progressi",
+  "Fortschritt löschen",
+  "Voortgang wissen"
+ ],
+ [
+  "Apagar todo o progresso?",
+  "Erase all progress?",
+  "¿Borrar todo el progreso?",
+  "Cancellare tutti i progressi?",
+  "Gesamten Fortschritt löschen?",
+  "Alle voortgang wissen?"
+ ],
+ [
+  "Aprenda neerlandês da Bélgica, passo a passo.",
+  "Learn Belgian Dutch, step by step.",
+  "Aprende neerlandés de Bélgica, paso a paso.",
+  "Impara l’olandese del Belgio, passo dopo passo.",
+  "Lerne Niederländisch aus Belgien, Schritt für Schritt.",
+  "Leer Belgisch-Nederlands, stap voor stap."
+ ],
+ [
+  "Aprender",
+  "Learn",
+  "Aprender",
+  "Impara",
+  "Lernen",
+  "Leren"
+ ],
+ [
+  "Apresentação",
+  "Presentation",
+  "Presentación",
+  "Presentazione",
+  "Präsentation",
+  "Presentatie"
+ ],
+ [
+  "Aprimorada",
+  "Improved",
+  "Mejorada",
+  "Migliorata",
+  "Verbessert",
+  "Verbeterd"
+ ],
+ [
+  "Aquecer",
+  "Warm up",
+  "Calentar",
+  "Riscaldamento",
+  "Aufwärmen",
+  "Opwarmen"
+ ],
+ [
+  "Associação de pares",
+  "Pair matching",
+  "Asociación de pares",
+  "Abbinamento a coppie",
+  "Paarzuordnung",
+  "Woordparen koppelen"
+ ],
+ [
+  "Ativar",
+  "Enable",
+  "Activar",
+  "Attiva",
+  "Aktivieren",
+  "Activeren"
+ ],
+ [
+  "Ativar e baixar vozes",
+  "Enable and download voices",
+  "Activar y descargar voces",
+  "Attiva e scarica le voci",
+  "Stimmen aktivieren und herunterladen",
+  "Stemmen activeren en downloaden"
+ ],
+ [
+  "Ativar voz natural",
+  "Enable natural voice",
+  "Activar voz natural",
+  "Attiva voce naturale",
+  "Natürliche Stimme aktivieren",
+  "Natuurlijke stem activeren"
+ ],
+ [
+  "Até",
+  "Until",
+  "Hasta",
+  "Fino a",
+  "Bis",
+  "Tot"
+ ],
+ [
+  "Aula concluída",
+  "Lesson completed",
+  "Lección completada",
+  "Lezione completata",
+  "Lektion abgeschlossen",
+  "Les voltooid"
+ ],
+ [
+  "Aula concluída 🎉",
+  "Lesson completed 🎉",
+  "Lección completada 🎉",
+  "Lezione completata 🎉",
+  "Lektion abgeschlossen 🎉",
+  "Les voltooid 🎉"
+ ],
+ [
+  "Aula falada: ele apresenta, ensina por partes, pausa para você responder e volta a perguntar mais tarde.",
+  "Spoken lesson: he introduces, teaches in parts, pauses for you to answer and asks again later.",
+  "Clase hablada: él presenta, enseña por partes, hace pausas para que respondas y vuelve a preguntar más tarde.",
+  "Lezione parlata: lui presenta, insegna a parti, fa una pausa per la tua risposta e richiede più tardi.",
+  "Gesprochene Lektion: Er stellt vor, erklärt in Teilen, macht Pausen für deine Antwort und fragt später noch einmal nach.",
+  "Gesproken les: hij introduceert, leert in stukjes, pauzeert zodat jij antwoordt en vraagt later opnieuw."
+ ],
+ [
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B"
+ ],
+ [
+  "Baixa uma vez as vozes Piper (neerlandês da Bélgica e português do Brasil, dezenas de MB cada; use Wi-Fi) e depois fala offline. Só funciona na versão do Netlify.",
+  "Download the Piper voices once (Belgian Dutch and Brazilian Portuguese, tens of MB each; use Wi-Fi), then speak offline. Only works in the Netlify version.",
+  "Descarga una vez las voces Piper (neerlandés de Bélgica y portugués de Brasil, decenas de MB cada una; usa Wi-Fi) y luego habla sin conexión. Solo funciona en la versión de Netlify.",
+  "Scarica una volta le voci Piper (olandese belga e portoghese brasiliano, decine di MB ciascuna; usa il Wi-Fi) e poi parla offline. Funziona solo nella versione Netlify.",
+  "Lade die Piper-Stimmen einmal herunter (Belgisches Niederländisch und brasilianisches Portugiesisch, je mehrere zehn MB; am besten mit WLAN). Danach funktioniert alles offline. Nur in der Netlify-Version verfügbar.",
+  "Download eenmalig de Piper-stemmen (Belgisch Nederlands en Braziliaans Portugees, tientallen MB per stuk; gebruik wifi) en spreek daarna offline. Werkt alleen in de Netlify-versie."
+ ],
+ [
+  "Baixar tudo para offline",
+  "Download everything for offline",
+  "Descargar todo para usar sin conexión",
+  "Scarica tutto per l’uso offline",
+  "Alles für offline herunterladen",
+  "Alles downloaden voor offline gebruik"
+ ],
+ [
+  "Belga",
+  "Belgian",
+  "Belga",
+  "Belga",
+  "Belgisch",
+  "Belgisch"
+ ],
+ [
+  "Boa tarde! Vamos começar com # minutinhos?",
+  "Good afternoon! Shall we start with # minutes?",
+  "¡Buenas tardes! ¿Empezamos con # minutitos?",
+  "Buon pomeriggio! Cominciamo con # minuti?",
+  "Guten Tag! Fangen wir mit # Minuten an?",
+  "Goedemiddag! Zullen we beginnen met # minuutjes?"
+ ],
+ [
+  "Boa!",
+  "Nice!",
+  "¡Bien!",
+  "Bravo!",
+  "Super!",
+  "Goed zo!"
+ ],
+ [
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C"
+ ],
+ [
+  "Caixa:",
+  "Box:",
+  "Caja:",
+  "Casella:",
+  "Kasten:",
+  "Vak:"
+ ],
+ [
+  "Cartas",
+  "Cards",
+  "Cartas",
+  "Carte",
+  "Karten",
+  "Kaarten"
+ ],
+ [
+  "Cartões",
+  "Flashcards",
+  "Tarjetas",
+  "Schede",
+  "Karteikarten",
+  "Flashcards"
+ ],
+ [
+  "Celular e aplicativos",
+  "Phone and apps",
+  "Móvil y aplicaciones",
+  "Cellulare e app",
+  "Handy und Apps",
+  "Telefoon en apps"
+ ],
+ [
+  "Celular e internet",
+  "Phone and internet",
+  "Móvil e internet",
+  "Cellulare e internet",
+  "Handy und Internet",
+  "Telefoon en internet"
+ ],
+ [
+  "Cliente:",
+  "Customer:",
+  "Cliente:",
+  "Cliente:",
+  "Kunde:",
+  "Klant:"
+ ],
+ [
+  "Começar",
+  "Start",
+  "Empezar",
+  "Inizia",
+  "Starten",
+  "Beginnen"
+ ],
+ [
+  "Começar (# perguntas)",
+  "Start (# questions)",
+  "Empezar (# preguntas)",
+  "Inizia (# domande)",
+  "Starten (# Fragen)",
+  "Beginnen (# vragen)"
+ ],
+ [
+  "Começar a aula",
+  "Start the lesson",
+  "Empezar la lección",
+  "Inizia la lezione",
+  "Lektion starten",
+  "Begin de les"
+ ],
+ [
+  "Começar o teste",
+  "Start the test",
+  "Empezar la prueba",
+  "Inizia il test",
+  "Test starten",
+  "Start de toets"
+ ],
+ [
+  "Como funciona o método",
+  "How the method works",
+  "Cómo funciona el método",
+  "Come funziona il metodo",
+  "So funktioniert die Methode",
+  "Zo werkt de methode"
+ ],
+ [
+  "Como se diz em neerlandês?",
+  "How do you say it in Dutch?",
+  "¿Cómo se dice en neerlandés?",
+  "Come si dice in olandese?",
+  "Wie sagt man das auf Niederländisch?",
+  "Hoe zeg je dat in het Nederlands?"
+ ],
+ [
+  "Complete a frase",
+  "Complete the sentence",
+  "Completa la frase",
+  "Completa la frase",
+  "Ergänze den Satz",
+  "Vul de zin aan"
+ ],
+ [
+  "Concluir uma unidade ou lição",
+  "Finish a unit or lesson",
+  "Completar una unidad o lección",
+  "Completa un’unità o una lezione",
+  "Eine Einheit oder Lektion abschließen",
+  "Een eenheid of les afronden"
+ ],
+ [
+  "Configurações → Sistema → Idiomas → Saída de texto para voz → Google, e instale os dados de voz.",
+  "Settings → System → Languages → Text-to-speech output → Google, and install the voice data.",
+  "Ajustes → Sistema → Idiomas → Salida de texto a voz → Google, e instala los datos de voz.",
+  "Impostazioni → Sistema → Lingue → Uscita sintesi vocale → Google, e installa i dati vocali.",
+  "Einstellungen → System → Sprachen → Sprachausgabe → Google, und die Sprachdaten installieren.",
+  "Instellingen → Systeem → Talen → Tekst-naar-spraak → Google, en installeer de spraakgegevens."
+ ],
+ [
+  "Consultar",
+  "Look up",
+  "Consultar",
+  "Consulta",
+  "Nachschlagen",
+  "Opzoeken"
+ ],
+ [
+  "Continuar",
+  "Continue",
+  "Continuar",
+  "Continua",
+  "Weiter",
+  "Doorgaan"
+ ],
+ [
+  "Continuar a aprender",
+  "Keep learning",
+  "Seguir aprendiendo",
+  "Continua a imparare",
+  "Weiterlernen",
+  "Blijf leren"
+ ],
+ [
+  "Continuar de onde parei",
+  "Continue where I left off",
+  "Continuar donde lo dejé",
+  "Continua da dove ho lasciato",
+  "Dort weitermachen, wo ich aufgehört habe",
+  "Verder waar ik gebleven was"
+ ],
+ [
+  "Continuar o percurso",
+  "Continue the path",
+  "Seguir el recorrido",
+  "Continua il percorso",
+  "Weiter im Lernpfad",
+  "Verder met het traject"
+ ],
+ [
+  "Continuar onde parei",
+  "Continue where I left off",
+  "Continuar donde lo dejé",
+  "Continua da dove ho lasciato",
+  "Dort weitermachen, wo ich aufgehört habe",
+  "Verder waar ik gebleven was"
+ ],
+ [
+  "Continuar: lição #",
+  "Continue: lesson #",
+  "Continuar: lección #",
+  "Continua: lezione #",
+  "Weiter: Lektion #",
+  "Verder: les #"
+ ],
+ [
+  "Conversa",
+  "Conversation",
+  "Conversación",
+  "Conversazione",
+  "Gespräch",
+  "Gesprek"
+ ],
+ [
+  "Conversa guiada",
+  "Guided conversation",
+  "Conversación guiada",
+  "Conversazione guidata",
+  "Geführtes Gespräch",
+  "Begeleid gesprek"
+ ],
+ [
+  "Converse com um personagem: ele fala, você escolhe a resposta.",
+  "Talk with a character: they speak, you choose the reply.",
+  "Conversa con un personaje: él habla, tú eliges la respuesta.",
+  "Parla con un personaggio: lui parla, tu scegli la risposta.",
+  "Sprich mit einer Figur: Sie spricht, du wählst die Antwort.",
+  "Praat met een personage: die spreekt, jij kiest het antwoord."
+ ],
+ [
+  "Correto!",
+  "Correct!",
+  "¡Correcto!",
+  "Corretto!",
+  "Richtig!",
+  "Juist!"
+ ],
+ [
+  "Curso",
+  "Course",
+  "Curso",
+  "Corso",
+  "Kurs",
+  "Cursus"
+ ],
+ [
+  "Curso concluído: continua a rever as lições.",
+  "Course completed: keep reviewing the lessons.",
+  "Curso completado: sigue repasando las lecciones.",
+  "Corso completato: continua a ripassare le lezioni.",
+  "Kurs abgeschlossen: Wiederhole die Lektionen weiter.",
+  "Cursus voltooid: blijf de lessen herhalen."
+ ],
+ [
+  "Curso guiado",
+  "Guided course",
+  "Curso guiado",
+  "Corso guidato",
+  "Geführter Kurs",
+  "Begeleide cursus"
+ ],
+ [
+  "Cursos, áudio, exercícios e jogos, tudo no seu celular.",
+  "Courses, audio, exercises and games, all on your phone.",
+  "Cursos, audio, ejercicios y juegos, todo en tu móvil.",
+  "Corsi, audio, esercizi e giochi, tutto sul tuo telefono.",
+  "Kurse, Audio, Übungen und Spiele, alles auf deinem Handy.",
+  "Cursussen, audio, oefeningen en spelletjes, allemaal op je telefoon."
+ ],
+ [
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D"
+ ],
+ [
+  "De",
+  "From",
+  "De",
+  "Da",
+  "Von",
+  "Van"
+ ],
+ [
+  "Deixa a aplicação aberta e o ecrã ligado. Não manuseies o telemóvel enquanto conduzes.",
+  "Keep the app open and the screen on. Don’t handle your phone while driving.",
+  "Deja la aplicación abierta y la pantalla encendida. No manipules el móvil mientras conduces.",
+  "Lascia l’app aperta e lo schermo acceso. Non usare il telefono mentre guidi.",
+  "Lass die App geöffnet und den Bildschirm an. Bedien das Handy nicht während der Fahrt.",
+  "Laat de app open en het scherm aan. Bedien je telefoon niet terwijl je rijdt."
+ ],
+ [
+  "Deixa a aplicação aberta e o ecrã ligado. Não manuseies o telemóvel enquanto conduzes. A voz é a do aparelho; para MP# com ecrã bloqueado usa o caderno do Colab.",
+  "Keep the app open and the screen on. Don’t handle your phone while driving. The voice is the device’s own; for MP# with the screen locked, use the Colab notebook.",
+  "Deja la aplicación abierta y la pantalla encendida. No manipules el móvil mientras conduces. La voz es la del dispositivo; para MP# con la pantalla bloqueada usa el cuaderno de Colab.",
+  "Lascia l’app aperta e lo schermo acceso. Non usare il telefono mentre guidi. La voce è quella del dispositivo; per MP# con lo schermo bloccato usa il notebook di Colab.",
+  "Lass die App geöffnet und den Bildschirm an. Bedien das Handy nicht während der Fahrt. Die Stimme kommt vom Gerät; für MP# bei gesperrtem Bildschirm nutze das Colab-Notebook.",
+  "Laat de app open en het scherm aan. Bedien je telefoon niet terwijl je rijdt. De stem is die van het toestel; voor MP# met vergrendeld scherm gebruik je het Colab-notebook."
+ ],
+ [
+  "Deixe o app aberto e a tela ligada.",
+  "Keep the app open and the screen on.",
+  "Deja la aplicación abierta y la pantalla encendida.",
+  "Lascia l’app aperta e lo schermo acceso.",
+  "Lass die App geöffnet und den Bildschirm an.",
+  "Laat de app open en het scherm aan."
+ ],
+ [
+  "Desativar",
+  "Disable",
+  "Desactivar",
+  "Disattiva",
+  "Deaktivieren",
+  "Uitschakelen"
+ ],
+ [
+  "Descubra o seu nível",
+  "Find your level",
+  "Descubre tu nivel",
+  "Scopri il tuo livello",
+  "Finde dein Niveau heraus",
+  "Ontdek je niveau"
+ ],
+ [
+  "Devagar",
+  "Slowly",
+  "Despacio",
+  "Piano",
+  "Langsam",
+  "Langzaam"
+ ],
+ [
+  "Dia completo! 🎉",
+  "Day complete! 🎉",
+  "¡Día completado! 🎉",
+  "Giornata completata! 🎉",
+  "Tag abgeschlossen! 🎉",
+  "Dag voltooid! 🎉"
+ ],
+ [
+  "Dicas",
+  "Tips",
+  "Consejos",
+  "Suggerimenti",
+  "Tipps",
+  "Tips"
+ ],
+ [
+  "Dicionário",
+  "Dictionary",
+  "Diccionario",
+  "Dizionario",
+  "Wörterbuch",
+  "Woordenboek"
+ ],
+ [
+  "Diz em voz alta e mostra a resposta",
+  "Say it out loud and show the answer",
+  "Dilo en voz alta y muestra la respuesta",
+  "Dillo ad alta voce e mostra la risposta",
+  "Sag es laut und zeig die Antwort",
+  "Zeg het hardop en toon het antwoord"
+ ],
+ [
+  "Diálogo",
+  "Dialogue",
+  "Diálogo",
+  "Dialogo",
+  "Dialog",
+  "Dialoog"
+ ],
+ [
+  "Diálogos",
+  "Dialogues",
+  "Diálogos",
+  "Dialoghi",
+  "Dialoge",
+  "Dialogen"
+ ],
+ [
+  "Dois colegas falam das suas famílias. Interlocutores: Lisa, Tom",
+  "Two colleagues talk about their families. Speakers: Lisa, Tom",
+  "Dos compañeros hablan de sus familias. Interlocutores: Lisa, Tom",
+  "Due colleghi parlano delle loro famiglie. Interlocutori: Lisa, Tom",
+  "Zwei Kollegen sprechen über ihre Familien. Sprecher: Lisa, Tom",
+  "Twee collega’s praten over hun families. Gesprekspartners: Lisa, Tom"
+ ],
+ [
+  "Dois vizinhos apresentam-se. Interlocutores: Jan, Ana",
+  "Two neighbours introduce themselves. Speakers: Jan, Ana",
+  "Dos vecinos se presentan. Interlocutores: Jan, Ana",
+  "Due vicini si presentano. Interlocutori: Jan, Ana",
+  "Zwei Nachbarn stellen sich vor. Sprecher: Jan, Ana",
+  "Twee buren stellen zichzelf voor. Gesprekspartners: Jan, Ana"
+ ],
+ [
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ [
+  "Em neerlandês diz-se:",
+  "In Dutch you say:",
+  "En neerlandés se dice:",
+  "In olandese si dice:",
+  "Auf Niederländisch sagt man:",
+  "In het Nederlands zeg je:"
+ ],
+ [
+  "Empregado:",
+  "Staff member:",
+  "Empleado:",
+  "Impiegato:",
+  "Angestellte(r):",
+  "Medewerker:"
+ ],
+ [
+  "En",
+  "And",
+  "Y",
+  "E",
+  "Und",
+  "En"
+ ],
+ [
+  "Encontre o desenho e o seu nome.",
+  "Find the picture and its name.",
+  "Encuentra el dibujo y su nombre.",
+  "Trova il disegno e il suo nome.",
+  "Finde das Bild und seinen Namen.",
+  "Zoek de tekening en de naam ervan."
+ ],
+ [
+  "Errei",
+  "I got it wrong",
+  "Fallé",
+  "Ho sbagliato",
+  "Falsch",
+  "Fout"
+ ],
+ [
+  "Erros para revisar:",
+  "Mistakes to review:",
+  "Errores para repasar:",
+  "Errori da rivedere:",
+  "Fehler zum Wiederholen:",
+  "Fouten om te herhalen:"
+ ],
+ [
+  "Erros por rever:",
+  "Mistakes to review:",
+  "Errores por repasar:",
+  "Errori da rivedere:",
+  "Fehler zum Wiederholen:",
+  "Fouten om te herhalen:"
+ ],
+ [
+  "Escolha o seu idioma",
+  "Choose your language",
+  "Elige tu idioma",
+  "Scegli la tua lingua",
+  "Wähle deine Sprache",
+  "Kies je taal"
+ ]
+]

@@ -1,0 +1,938 @@
+[
+ [
+  "grande ·",
+  "big ·",
+  "grande ·",
+  "grande ·",
+  "groß ·",
+  "groot ·"
+ ],
+ [
+  "homem / lua ·",
+  "man / moon ·",
+  "hombre / luna ·",
+  "uomo / luna ·",
+  "Mann / Mond ·",
+  "man / maan ·"
+ ],
+ [
+  "homem ·",
+  "man ·",
+  "hombre ·",
+  "uomo ·",
+  "Mann ·",
+  "man ·"
+ ],
+ [
+  "iPhone:",
+  "iPhone:",
+  "iPhone:",
+  "iPhone:",
+  "iPhone:",
+  "iPhone:"
+ ],
+ [
+  "iPhone: Ajustes → Acessibilidade → Conteúdo Falado → Vozes. Escolha Português (Brasil) → Luciana, Neerlandês (Bélgica) e Francês, e toque em Aprimorada/Premium.",
+  "iPhone: Settings → Accessibility → Spoken Content → Voices. Choose Portuguese (Brazil) → Luciana, Dutch (Belgium) and French, and tap Enhanced/Premium.",
+  "iPhone: Ajustes → Accesibilidad → Contenido hablado → Voces. Elige portugués (Brasil) → Luciana, neerlandés (Bélgica) y francés, y toca Mejorada/Premium.",
+  "iPhone: Impostazioni → Accessibilità → Contenuto parlato → Voci. Scegli portoghese (Brasile) → Luciana, olandese (Belgio) e francese, e tocca Avanzata/Premium.",
+  "iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen. Wähle Portugiesisch (Brasilien) → Luciana, Niederländisch (Belgien) und Französisch und tippe auf Erweitert/Premium.",
+  "iPhone: Instellingen → Toegankelijkheid → Gesproken inhoud → Stemmen. Kies Portugees (Brazilië) → Luciana, Nederlands (België) en Frans, en tik op Verbeterd/Premium."
+ ],
+ [
+  "janeiro ·",
+  "January ·",
+  "enero ·",
+  "gennaio ·",
+  "Januar ·",
+  "januari ·"
+ ],
+ [
+  "jogadas",
+  "games played",
+  "partidas",
+  "partite",
+  "Partien",
+  "potjes"
+ ],
+ [
+  "julho ·",
+  "July ·",
+  "julio ·",
+  "luglio ·",
+  "Juli ·",
+  "juli ·"
+ ],
+ [
+  "junho ·",
+  "June ·",
+  "junio ·",
+  "giugno ·",
+  "Juni ·",
+  "juni ·"
+ ],
+ [
+  "laranja ·",
+  "orange ·",
+  "naranja ·",
+  "arancione ·",
+  "Orange ·",
+  "oranje ·"
+ ],
+ [
+  "ler ·",
+  "read ·",
+  "leer ·",
+  "leggere ·",
+  "lesen ·",
+  "lezen ·"
+ ],
+ [
+  "livro ·",
+  "book ·",
+  "libro ·",
+  "libro ·",
+  "Buch ·",
+  "boek ·"
+ ],
+ [
+  "longo ·",
+  "long ·",
+  "largo ·",
+  "lungo ·",
+  "lang ·",
+  "lang ·"
+ ],
+ [
+  "lua ·",
+  "moon ·",
+  "luna ·",
+  "luna ·",
+  "Mond ·",
+  "maan ·"
+ ],
+ [
+  "maio ·",
+  "May ·",
+  "mayo ·",
+  "maggio ·",
+  "Mai ·",
+  "mei ·"
+ ],
+ [
+  "mar ·",
+  "sea ·",
+  "mar ·",
+  "mare ·",
+  "Meer ·",
+  "zee ·"
+ ],
+ [
+  "março ·",
+  "March ·",
+  "marzo ·",
+  "marzo ·",
+  "März ·",
+  "maart ·"
+ ],
+ [
+  "mau ·",
+  "bad ·",
+  "malo ·",
+  "cattivo ·",
+  "schlecht ·",
+  "slecht ·"
+ ],
+ [
+  "meneer",
+  "Mr.",
+  "Señor",
+  "Signor",
+  "Herr",
+  "meneer"
+ ],
+ [
+  "mevrouw",
+  "Mrs.",
+  "Señora",
+  "Signora",
+  "Frau",
+  "mevrouw"
+ ],
+ [
+  "mond",
+  "mouth",
+  "boca",
+  "bocca",
+  "Mund",
+  "mond"
+ ],
+ [
+  "mão ·",
+  "hand ·",
+  "mano ·",
+  "mano ·",
+  "Hand ·",
+  "hand ·"
+ ],
+ [
+  "na Prática",
+  "in Practice",
+  "en la práctica",
+  "in pratica",
+  "in der Praxis",
+  "in de praktijk"
+ ],
+ [
+  "novas: # · aprendendo: # · conhecidas: # · para revisar: #",
+  "new: # · learning: # · known: # · to review: #",
+  "nuevas: # · aprendiendo: # · conocidas: # · para repasar: #",
+  "nuove: # · in apprendimento: # · conosciute: # · da ripassare: #",
+  "neu: # · am Lernen: # · bekannt: # · zu wiederholen: #",
+  "nieuw: # · aan het leren: # · bekend: # · te herhalen: #"
+ ],
+ [
+  "novembro ·",
+  "November ·",
+  "noviembre ·",
+  "novembre ·",
+  "November ·",
+  "november ·"
+ ],
+ [
+  "novo ·",
+  "new ·",
+  "nuevo ·",
+  "nuovo ·",
+  "neu ·",
+  "nieuw ·"
+ ],
+ [
+  "o / a ·",
+  "the ·",
+  "el / la ·",
+  "il / la ·",
+  "der / die / das ·",
+  "de / het ·"
+ ],
+ [
+  "o avô ·",
+  "grandfather ·",
+  "el abuelo ·",
+  "il nonno ·",
+  "der Großvater ·",
+  "de grootvader ·"
+ ],
+ [
+  "o bebé ·",
+  "the baby ·",
+  "el bebé ·",
+  "il bebè ·",
+  "das Baby ·",
+  "de baby ·"
+ ],
+ [
+  "o braço ·",
+  "the arm ·",
+  "el brazo ·",
+  "il braccio ·",
+  "der Arm ·",
+  "de arm ·"
+ ],
+ [
+  "o café ·",
+  "the coffee ·",
+  "el café ·",
+  "il caffè ·",
+  "der Kaffee ·",
+  "de koffie ·"
+ ],
+ [
+  "o coração ·",
+  "the heart ·",
+  "el corazón ·",
+  "il cuore ·",
+  "das Herz ·",
+  "het hart ·"
+ ],
+ [
+  "o dia ·",
+  "the day ·",
+  "el día ·",
+  "il giorno ·",
+  "der Tag ·",
+  "de dag ·"
+ ],
+ [
+  "o filho ·",
+  "the son ·",
+  "el hijo ·",
+  "il figlio ·",
+  "der Sohn ·",
+  "de zoon ·"
+ ],
+ [
+  "o homem / o marido ·",
+  "the man / the husband ·",
+  "el hombre / el marido ·",
+  "l'uomo / il marito ·",
+  "der Mann / der Ehemann ·",
+  "de man / de echtgenoot ·"
+ ],
+ [
+  "o inverno ·",
+  "winter ·",
+  "el invierno ·",
+  "l'inverno ·",
+  "der Winter ·",
+  "de winter ·"
+ ],
+ [
+  "o nariz ·",
+  "the nose ·",
+  "la nariz ·",
+  "il naso ·",
+  "die Nase ·",
+  "de neus ·"
+ ],
+ [
+  "o nome ·",
+  "the name ·",
+  "el nombre ·",
+  "il nome ·",
+  "der Name ·",
+  "de naam ·"
+ ],
+ [
+  "o número de telefone ·",
+  "the phone number ·",
+  "el número de teléfono ·",
+  "il numero di telefono ·",
+  "die Telefonnummer ·",
+  "het telefoonnummer ·"
+ ],
+ [
+  "o número ·",
+  "the number ·",
+  "el número ·",
+  "il numero ·",
+  "die Zahl ·",
+  "het getal ·"
+ ],
+ [
+  "o olho ·",
+  "the eye ·",
+  "el ojo ·",
+  "l'occhio ·",
+  "das Auge ·",
+  "het oog ·"
+ ],
+ [
+  "o outono ·",
+  "autumn ·",
+  "el otoño ·",
+  "l'autunno ·",
+  "der Herbst ·",
+  "de herfst ·"
+ ],
+ [
+  "o ouvido ·",
+  "the ear ·",
+  "el oído ·",
+  "l'orecchio ·",
+  "das Ohr ·",
+  "het oor ·"
+ ],
+ [
+  "o pai ·",
+  "the father ·",
+  "el padre ·",
+  "il padre ·",
+  "der Vater ·",
+  "de vader ·"
+ ],
+ [
+  "o país ·",
+  "the country ·",
+  "el país ·",
+  "il paese ·",
+  "das Land ·",
+  "het land ·"
+ ],
+ [
+  "o pé ·",
+  "the foot ·",
+  "el pie ·",
+  "il piede ·",
+  "der Fuß ·",
+  "de voet ·"
+ ],
+ [
+  "o rapaz ·",
+  "the boy ·",
+  "el chico ·",
+  "il ragazzo ·",
+  "der Junge ·",
+  "de jongen ·"
+ ],
+ [
+  "o tempo (duração) ·",
+  "time (duration) ·",
+  "el tiempo (duración) ·",
+  "il tempo (durata) ·",
+  "die Zeit (Dauer) ·",
+  "de tijd (duur) ·"
+ ],
+ [
+  "o tio ·",
+  "the uncle ·",
+  "el tío ·",
+  "lo zio ·",
+  "der Onkel ·",
+  "de oom ·"
+ ],
+ [
+  "o verão ·",
+  "summer ·",
+  "el verano ·",
+  "l'estate ·",
+  "der Sommer ·",
+  "de zomer ·"
+ ],
+ [
+  "onda ativa",
+  "active wave",
+  "onda activa",
+  "onda attiva",
+  "aktive Welle",
+  "actieve golf"
+ ],
+ [
+  "onze ·",
+  "eleven ·",
+  "once ·",
+  "undici ·",
+  "elf ·",
+  "elf ·"
+ ],
+ [
+  "outubro ·",
+  "October ·",
+  "octubre ·",
+  "ottobre ·",
+  "Oktober ·",
+  "oktober ·"
+ ],
+ [
+  "paard",
+  "horse",
+  "caballo",
+  "cavallo",
+  "Pferd",
+  "paard"
+ ],
+ [
+  "palavras aprendidas de #",
+  "words learned from #",
+  "palabras aprendidas de #",
+  "parole imparate da #",
+  "gelernte Wörter von #",
+  "geleerde woorden van #"
+ ],
+ [
+  "palavras e frases em neerlandês com voz neural. Toque para guardar tudo no aparelho e usar offline.",
+  "words and phrases in Dutch with neural voice. Tap to save everything on your device and use it offline.",
+  "palabras y frases en neerlandés con voz neuronal. Toca para guardar todo en el dispositivo y usarlo sin conexión.",
+  "parole e frasi in olandese con voce neurale. Tocca per salvare tutto sul dispositivo e usarlo offline.",
+  "Wörter und Sätze auf Niederländisch mit neuronaler Stimme. Tippen, um alles auf dem Gerät zu speichern und offline zu nutzen.",
+  "woorden en zinnen in het Nederlands met neurale stem. Tik om alles op je toestel op te slaan en offline te gebruiken."
+ ],
+ [
+  "parede ·",
+  "wall ·",
+  "pared ·",
+  "parete ·",
+  "Wand ·",
+  "muur ·"
+ ],
+ [
+  "peixe / sujo ·",
+  "fish / dirty ·",
+  "pez / sucio ·",
+  "pesce / sporco ·",
+  "Fisch / schmutzig ·",
+  "vis / vies ·"
+ ],
+ [
+  "peixe ·",
+  "fish ·",
+  "pez ·",
+  "pesce ·",
+  "Fisch ·",
+  "vis ·"
+ ],
+ [
+  "pequeno ·",
+  "small ·",
+  "pequeño ·",
+  "piccolo ·",
+  "klein ·",
+  "klein ·"
+ ],
+ [
+  "perguntas",
+  "questions",
+  "preguntas",
+  "domande",
+  "Fragen",
+  "vragen"
+ ],
+ [
+  "poder / saber ·",
+  "to be able / to know ·",
+  "poder / saber ·",
+  "potere / sapere ·",
+  "können / wissen ·",
+  "kunnen / weten ·"
+ ],
+ [
+  "preto ·",
+  "black ·",
+  "negro ·",
+  "nero ·",
+  "schwarz ·",
+  "zwart ·"
+ ],
+ [
+  "printer",
+  "printer",
+  "impresora",
+  "stampante",
+  "Drucker",
+  "printer"
+ ],
+ [
+  "próximo",
+  "next",
+  "siguiente",
+  "prossimo",
+  "nächste",
+  "volgende"
+ ],
+ [
+  "quarenta ·",
+  "forty ·",
+  "cuarenta ·",
+  "quaranta ·",
+  "vierzig ·",
+  "veertig ·"
+ ],
+ [
+  "quarta-feira ·",
+  "Wednesday ·",
+  "miércoles ·",
+  "mercoledì ·",
+  "Mittwoch ·",
+  "woensdag ·"
+ ],
+ [
+  "quatro ·",
+  "four ·",
+  "cuatro ·",
+  "quattro ·",
+  "vier ·",
+  "vier ·"
+ ],
+ [
+  "quente ·",
+  "hot ·",
+  "caliente ·",
+  "caldo ·",
+  "heiß ·",
+  "heet ·"
+ ],
+ [
+  "quinta-feira ·",
+  "Thursday ·",
+  "jueves ·",
+  "giovedì ·",
+  "Donnerstag ·",
+  "donderdag ·"
+ ],
+ [
+  "quinze ·",
+  "fifteen ·",
+  "quince ·",
+  "quindici ·",
+  "fünfzehn ·",
+  "vijftien ·"
+ ],
+ [
+  "revisão",
+  "review",
+  "repaso",
+  "ripasso",
+  "Wiederholung",
+  "herhaling"
+ ],
+ [
+  "rir ·",
+  "laugh ·",
+  "reír ·",
+  "ridere ·",
+  "lachen ·",
+  "lachen ·"
+ ],
+ [
+  "roxo ·",
+  "purple ·",
+  "morado ·",
+  "viola ·",
+  "lila ·",
+  "paars ·"
+ ],
+ [
+  "saboroso ·",
+  "tasty ·",
+  "sabroso ·",
+  "saporito ·",
+  "lecker ·",
+  "lekker ·"
+ ],
+ [
+  "segunda-feira ·",
+  "Monday ·",
+  "lunes ·",
+  "lunedì ·",
+  "Montag ·",
+  "maandag ·"
+ ],
+ [
+  "setembro ·",
+  "September ·",
+  "septiembre ·",
+  "settembre ·",
+  "September ·",
+  "september ·"
+ ],
+ [
+  "sexta-feira ·",
+  "Friday ·",
+  "viernes ·",
+  "venerdì ·",
+  "Freitag ·",
+  "vrijdag ·"
+ ],
+ [
+  "sol / filho ·",
+  "sun / son ·",
+  "sol / hijo ·",
+  "sole / figlio ·",
+  "Sonne / Sohn ·",
+  "zon / zoon ·"
+ ],
+ [
+  "sábado ·",
+  "Saturday ·",
+  "sábado ·",
+  "sabato ·",
+  "Samstag ·",
+  "zaterdag ·"
+ ],
+ [
+  "terça-feira ·",
+  "Tuesday ·",
+  "martes ·",
+  "martedì ·",
+  "Dienstag ·",
+  "dinsdag ·"
+ ],
+ [
+  "toca para ver a tradução",
+  "tap to see the translation",
+  "toca para ver la traducción",
+  "tocca per vedere la traduzione",
+  "tippen, um die Übersetzung zu sehen",
+  "tik om de vertaling te zien"
+ ],
+ [
+  "toque para ver a tradução",
+  "tap to see the translation",
+  "toca para ver la traducción",
+  "tocca per vedere la traduzione",
+  "tippen, um die Übersetzung zu sehen",
+  "tik om de vertaling te zien"
+ ],
+ [
+  "trabalhar ·",
+  "work ·",
+  "trabajar ·",
+  "lavorare ·",
+  "arbeiten ·",
+  "werken ·"
+ ],
+ [
+  "trem / meu ·",
+  "train / my ·",
+  "tren / mi ·",
+  "treno / mio ·",
+  "Zug / mein ·",
+  "trein / mijn ·"
+ ],
+ [
+  "treze ·",
+  "thirteen ·",
+  "trece ·",
+  "tredici ·",
+  "dreizehn ·",
+  "dertien ·"
+ ],
+ [
+  "trinta ·",
+  "thirty ·",
+  "treinta ·",
+  "trenta ·",
+  "dreißig ·",
+  "dertig ·"
+ ],
+ [
+  "velho / azul ·",
+  "old / blue ·",
+  "viejo / azul ·",
+  "vecchio / blu ·",
+  "alt / blau ·",
+  "oud / blauw ·"
+ ],
+ [
+  "velho ·",
+  "old ·",
+  "viejo ·",
+  "vecchio ·",
+  "alt ·",
+  "oud ·"
+ ],
+ [
+  "vermelho ·",
+  "red ·",
+  "rojo ·",
+  "rosso ·",
+  "rot ·",
+  "rood ·"
+ ],
+ [
+  "vinte ·",
+  "twenty ·",
+  "veinte ·",
+  "venti ·",
+  "zwanzig ·",
+  "twintig ·"
+ ],
+ [
+  "vir ·",
+  "come ·",
+  "venir ·",
+  "venire ·",
+  "kommen ·",
+  "komen ·"
+ ],
+ [
+  "~auvir, ler a pronúnkia, repetir",
+  "~listen, read the pronunciation, repeat",
+  "~escuchar, leer la pronunciación, repetir",
+  "~ascoltare, leggere la pronuncia, ripetere",
+  "~anhören, die Aussprache lesen, wiederholen",
+  "~luisteren, de uitspraak lezen, herhalen"
+ ],
+ [
+  "~de man, het hêus",
+  "~de man, het hêus",
+  "~de man, het hêus",
+  "~de man, het hêus",
+  "~de man, het hêus",
+  "~de man, het hêus"
+ ],
+ [
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus",
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus",
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus",
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus",
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus",
+  "~de rhrote stad / het rhrote hêus / ên rhrôt hêus"
+ ],
+ [
+  "~drink ie koffi?",
+  "~drink ie koffi?",
+  "~drink ie koffi?",
+  "~drink ie koffi?",
+  "~drink ie koffi?",
+  "~drink ie koffi?"
+ ],
+ [
+  "~fazer uma rodada",
+  "~buy a round",
+  "~invitar a una ronda",
+  "~offrire un giro",
+  "~eine Runde ausgeben",
+  "~een rondje geven"
+ ],
+ [
+  "~fitsen → fitste; uonen → uônde",
+  "~fitsen → fitste; uonen → uônde",
+  "~fitsen → fitste; uonen → uônde",
+  "~fitsen → fitste; uonen → uônde",
+  "~fitsen → fitste; uonen → uônde",
+  "~fitsen → fitste; uonen → uônde"
+ ],
+ [
+  "~het hêusie",
+  "~het hêusie",
+  "~het hêusie",
+  "~het hêusie",
+  "~het hêusie",
+  "~het hêusie"
+ ],
+ [
+  "~hêus",
+  "~hêus",
+  "~hêus",
+  "~hêus",
+  "~hêus",
+  "~hêus"
+ ],
+ [
+  "~ik bel ie op.",
+  "~ik bel ie op.",
+  "~ik bel ie op.",
+  "~ik bel ie op.",
+  "~ik bel ie op.",
+  "~ik bel ie op."
+ ],
+ [
+  "~ik ben nár hêus rherhán. ik heb rherheten.",
+  "~ik ben nár hêus rherhán. ik heb rherheten.",
+  "~ik ben nár hêus rherhán. ik heb rherheten.",
+  "~ik ben nár hêus rherhán. ik heb rherheten.",
+  "~ik ben nár hêus rherhán. ik heb rherheten.",
+  "~ik ben nár hêus rherhán. ik heb rherheten."
+ ],
+ [
+  "~ik blêif têus omdat ik mu ben.",
+  "~ik blêif têus omdat ik mu ben.",
+  "~ik blêif têus omdat ik mu ben.",
+  "~ik blêif têus omdat ik mu ben.",
+  "~ik blêif têus omdat ik mu ben.",
+  "~ik blêif têus omdat ik mu ben."
+ ],
+ [
+  "~ik drink koffi.",
+  "~ik drink koffi.",
+  "~ik drink koffi.",
+  "~ik drink koffi.",
+  "~ik drink koffi.",
+  "~ik drink koffi."
+ ],
+ [
+  "~ik drink rhên koffi. / ik ben nit mu.",
+  "~ik drink rhên koffi. / ik ben nit mu.",
+  "~ik drink rhên koffi. / ik ben nit mu.",
+  "~ik drink rhên koffi. / ik ben nit mu.",
+  "~ik drink rhên koffi. / ik ben nit mu.",
+  "~ik drink rhên koffi. / ik ben nit mu."
+ ],
+ [
+  "~ik heb rheuerkt. ik ben rherhán.",
+  "~ik heb rheuerkt. ik ben rherhán.",
+  "~ik heb rheuerkt. ik ben rherhán.",
+  "~ik heb rheuerkt. ik ben rherhán.",
+  "~ik heb rheuerkt. ik ben rherhán.",
+  "~ik heb rheuerkt. ik ben rherhán."
+ ],
+ [
+  "~ik heb ên niue fits.",
+  "~ik heb ên niue fits.",
+  "~ik heb ên niue fits.",
+  "~ik heb ên niue fits.",
+  "~ik heb ên niue fits.",
+  "~ik heb ên niue fits."
+ ],
+ [
+  "~ik rha morrhen met de fits nár srhôl.",
+  "~ik rha morrhen met de fits nár srhôl.",
+  "~ik rha morrhen met de fits nár srhôl.",
+  "~ik rha morrhen met de fits nár srhôl.",
+  "~ik rha morrhen met de fits nár srhôl.",
+  "~ik rha morrhen met de fits nár srhôl."
+ ],
+ [
+  "~ik uerk, hêi uerkt, uerk iêi?",
+  "~ik uerk, hêi uerkt, uerk iêi?",
+  "~ik uerk, hêi uerkt, uerk iêi?",
+  "~ik uerk, hêi uerkt, uerk iêi?",
+  "~ik uerk, hêi uerkt, uerk iêi?",
+  "~ik uerk, hêi uerkt, uerk iêi?"
+ ],
+ [
+  "~mán / man",
+  "~mán / man",
+  "~mán / man",
+  "~mán / man",
+  "~mán / man",
+  "~mán / man"
+ ],
+ [
+  "~rever as palavras que falhaste",
+  "~review the words you missed",
+  "~repasa las palabras que fallaste",
+  "~ripassa le parole che hai sbagliato",
+  "~wiederhole die Wörter, die du falsch hattest",
+  "~herhaal de woorden die je fout had"
+ ],
+ [
+  "~rhud, larhen",
+  "~rhud, larhen",
+  "~rhud, larhen",
+  "~rhud, larhen",
+  "~rhud, larhen",
+  "~rhud, larhen"
+ ],
+ [
+  "~strát → straten; tafel → tafels",
+  "~strát → straten; tafel → tafels",
+  "~strát → straten; tafel → tafels",
+  "~strát → straten; tafel → tafels",
+  "~strát → straten; tafel → tafels",
+  "~strát → straten; tafel → tafels"
+ ],
+ [
+  "~uerken → uerkte; spelen → spêlde",
+  "~uerken → uerkte; spelen → spêlde",
+  "~uerken → uerkte; spelen → spêlde",
+  "~uerken → uerkte; spelen → spêlde",
+  "~uerken → uerkte; spelen → spêlde",
+  "~uerken → uerkte; spelen → spêlde"
+ ],
+ [
+  "~vandárh drink ik koffi.",
+  "~vandárh drink ik koffi.",
+  "~vandárh drink ik koffi.",
+  "~vandárh drink ik koffi.",
+  "~vandárh drink ik koffi.",
+  "~vandárh drink ik koffi."
+ ],
+ [
+  "~…dat ik ie opbel.",
+  "~…dat ik ie opbel.",
+  "~…dat ik ie opbel.",
+  "~…dat ik ie opbel.",
+  "~…dat ik ie opbel.",
+  "~…dat ik ie opbel."
+ ],
+ [
+  "Áudio",
+  "Audio",
+  "Audio",
+  "Audio",
+  "Audio",
+  "Audio"
+ ]
+]

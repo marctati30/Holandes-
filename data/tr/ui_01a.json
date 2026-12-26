@@ -1,0 +1,938 @@
+[
+ [
+  "# XP",
+  "# XP",
+  "# XP",
+  "# XP",
+  "# XP",
+  "# XP"
+ ],
+ [
+  "# dias seguidos",
+  "# days in a row",
+  "# días seguidos",
+  "# giorni di fila",
+  "# Tage in Folge",
+  "# dagen op rij"
+ ],
+ [
+  "# entradas neste nível · # no total",
+  "# entries at this level · # in total",
+  "# entradas en este nivel · # en total",
+  "# voci a questo livello · # in totale",
+  "# Einträge auf dieser Stufe · # insgesamt",
+  "# items op dit niveau · # in totaal"
+ ],
+ [
+  "# palavras",
+  "# words",
+  "# palabras",
+  "# parole",
+  "# Wörter",
+  "# woorden"
+ ],
+ [
+  "# perguntas rápidas, de A# a C#. Descubra por onde começar.",
+  "# quick questions, from A# to C#. Find out where to start.",
+  "# preguntas rápidas, de A# a C#. Descubre por dónde empezar.",
+  "# domande rapide, da A# a C#. Scopri da dove iniziare.",
+  "# schnelle Fragen, von A# bis C#. Finde heraus, wo du anfängst.",
+  "# snelle vragen, van A# tot C#. Ontdek waar je begint."
+ ],
+ [
+  "# · Antecipar e falar",
+  "# · Anticipate and speak",
+  "# · Anticipar y hablar",
+  "# · Anticipare e parlare",
+  "# · Vorausahnen und sprechen",
+  "# · Anticiperen en spreken"
+ ],
+ [
+  "# · Ler e repetir",
+  "# · Read and repeat",
+  "# · Leer y repetir",
+  "# · Leggere e ripetere",
+  "# · Lesen und wiederholen",
+  "# · Lezen en herhalen"
+ ],
+ [
+  "# · Só ouvir",
+  "# · Listen only",
+  "# · Solo escuchar",
+  "# · Solo ascolto",
+  "# · Nur zuhören",
+  "# · Alleen luisteren"
+ ],
+ [
+  "# — Aangifte doen",
+  "# — Aangifte doen",
+  "# — Aangifte doen",
+  "# — Aangifte doen",
+  "# — Aangifte doen",
+  "# — Aangifte doen"
+ ],
+ [
+  "# — Afscheid",
+  "# — Saying goodbye",
+  "# — Despedirse",
+  "# — Congedarsi",
+  "# — Abschied",
+  "# — Afscheid nemen"
+ ],
+ [
+  "# — Afscheid van een collega",
+  "# — Saying goodbye to a colleague",
+  "# — Despedirse de un compañero",
+  "# — Salutare un collega",
+  "# — Abschied von einem Kollegen",
+  "# — Afscheid van een collega"
+ ],
+ [
+  "# — Bij de apotheek",
+  "# — At the pharmacy",
+  "# — En la farmacia",
+  "# — In farmacia",
+  "# — In der Apotheke",
+  "# — Bij de apotheek"
+ ],
+ [
+  "# — Bij de bakker",
+  "# — At the bakery",
+  "# — En la panadería",
+  "# — Dal panettiere",
+  "# — Beim Bäcker",
+  "# — Bij de bakker"
+ ],
+ [
+  "# — Bij de bank",
+  "# — At the bank",
+  "# — En el banco",
+  "# — In banca",
+  "# — Bei der Bank",
+  "# — Bij de bank"
+ ],
+ [
+  "# — Bij de dokter",
+  "# — At the doctor's",
+  "# — En el médico",
+  "# — Dal dottore",
+  "# — Beim Arzt",
+  "# — Bij de dokter"
+ ],
+ [
+  "# — Bij de garage",
+  "# — At the garage",
+  "# — En el taller",
+  "# — Dal meccanico",
+  "# — In der Werkstatt",
+  "# — Bij de garage"
+ ],
+ [
+  "# — Bij de huisarts",
+  "# — At the GP",
+  "# — En el médico de cabecera",
+  "# — Dal medico di base",
+  "# — Beim Hausarzt",
+  "# — Bij de huisarts"
+ ],
+ [
+  "# — Bij de kapper",
+  "# — At the hairdresser",
+  "# — En la peluquería",
+  "# — Dal parrucchiere",
+  "# — Beim Friseur",
+  "# — Bij de kapper"
+ ],
+ [
+  "# — Bij de kassa",
+  "# — At the checkout",
+  "# — En la caja",
+  "# — Alla cassa",
+  "# — An der Kasse",
+  "# — Bij de kassa"
+ ],
+ [
+  "# — Bij de klantendienst",
+  "# — At customer service",
+  "# — En atención al cliente",
+  "# — Al servizio clienti",
+  "# — Beim Kundendienst",
+  "# — Bij de klantendienst"
+ ],
+ [
+  "# — Bij de opticien",
+  "# — At the optician's",
+  "# — En la óptica",
+  "# — Dall'ottico",
+  "# — Beim Optiker",
+  "# — Bij de opticien"
+ ],
+ [
+  "# — Bij de sportclub",
+  "# — At the sports club",
+  "# — En el club deportivo",
+  "# — Al centro sportivo",
+  "# — Im Sportverein",
+  "# — Bij de sportclub"
+ ],
+ [
+  "# — Bij de tandarts",
+  "# — At the dentist",
+  "# — En el dentista",
+  "# — Dal dentista",
+  "# — Beim Zahnarzt",
+  "# — Bij de tandarts"
+ ],
+ [
+  "# — Bij oma op bezoek",
+  "# — Visiting grandma",
+  "# — De visita en casa de la abuela",
+  "# — In visita dalla nonna",
+  "# — Bei Oma zu Besuch",
+  "# — Bij oma op bezoek"
+ ],
+ [
+  "# — Bij vrienden",
+  "# — At friends' place",
+  "# — En casa de amigos",
+  "# — Dagli amici",
+  "# — Bei Freunden",
+  "# — Bij vrienden"
+ ],
+ [
+  "# — Boodschappen doen",
+  "# — Doing the shopping",
+  "# — Hacer la compra",
+  "# — Fare la spesa",
+  "# — Einkaufen gehen",
+  "# — Boodschappen doen"
+ ],
+ [
+  "# — Brugge",
+  "# — Bruges",
+  "# — Brujas",
+  "# — Bruges",
+  "# — Brügge",
+  "# — Brugge"
+ ],
+ [
+  "# — Dag!",
+  "# — Hi there!",
+  "# — ¡Hola!",
+  "# — Ciao!",
+  "# — Hallo!",
+  "# — Dag!"
+ ],
+ [
+  "# — De buren",
+  "# — The neighbours",
+  "# — Los vecinos",
+  "# — I vicini",
+  "# — Die Nachbarn",
+  "# — De buren"
+ ],
+ [
+  "# — De weg vragen",
+  "# — Asking for directions",
+  "# — Preguntar el camino",
+  "# — Chiedere la strada",
+  "# — Nach dem Weg fragen",
+  "# — De weg vragen"
+ ],
+ [
+  "# — Een abonnement afsluiten",
+  "# — Taking out a subscription",
+  "# — Contratar una suscripción",
+  "# — Sottoscrivere un abbonamento",
+  "# — Ein Abo abschließen",
+  "# — Een abonnement afsluiten"
+ ],
+ [
+  "# — Een afspraak afzeggen",
+  "# — Cancelling an appointment",
+  "# — Cancelar una cita",
+  "# — Disdire un appuntamento",
+  "# — Einen Termin absagen",
+  "# — Een afspraak afzeggen"
+ ],
+ [
+  "# — Een afspraak maken",
+  "# — Making an appointment",
+  "# — Pedir una cita",
+  "# — Fissare un appuntamento",
+  "# — Einen Termin vereinbaren",
+  "# — Een afspraak maken"
+ ],
+ [
+  "# — Een afspraak verzetten",
+  "# — Rescheduling an appointment",
+  "# — Cambiar una cita",
+  "# — Spostare un appuntamento",
+  "# — Einen Termin verschieben",
+  "# — Een afspraak verzetten"
+ ],
+ [
+  "# — Een bankautomaat",
+  "# — At the cash machine",
+  "# — En el cajero automático",
+  "# — Al bancomat",
+  "# — Am Geldautomaten",
+  "# — Een geldautomaat"
+ ],
+ [
+  "# — Een bericht sturen",
+  "# — Sending a message",
+  "# — Enviar un mensaje",
+  "# — Mandare un messaggio",
+  "# — Eine Nachricht schicken",
+  "# — Een bericht sturen"
+ ],
+ [
+  "# — Een brief schrijven",
+  "# — Writing a letter",
+  "# — Escribir una carta",
+  "# — Scrivere una lettera",
+  "# — Einen Brief schreiben",
+  "# — Een brief schrijven"
+ ],
+ [
+  "# — Een cadeau kopen",
+  "# — Buying a gift",
+  "# — Comprar un regalo",
+  "# — Comprare un regalo",
+  "# — Ein Geschenk kaufen",
+  "# — Een cadeau kopen"
+ ],
+ [
+  "# — Een concert",
+  "# — A concert",
+  "# — Un concierto",
+  "# — Un concerto",
+  "# — Ein Konzert",
+  "# — Een concert"
+ ],
+ [
+  "# — Een feest van een collega",
+  "# — A colleague's party",
+  "# — La fiesta de un compañero",
+  "# — La festa di un collega",
+  "# — Die Feier eines Kollegen",
+  "# — Een feest van een collega"
+ ],
+ [
+  "# — Een fiets kopen",
+  "# — Buying a bicycle",
+  "# — Comprar una bici",
+  "# — Comprare una bici",
+  "# — Ein Fahrrad kaufen",
+  "# — Een fiets kopen"
+ ],
+ [
+  "# — Een foto vragen",
+  "# — Asking for a photo",
+  "# — Pedir una foto",
+  "# — Chiedere una foto",
+  "# — Um ein Foto bitten",
+  "# — Een foto vragen"
+ ],
+ [
+  "# — Een fout op de rekening",
+  "# — A mistake on the bill",
+  "# — Un error en la cuenta",
+  "# — Un errore in fattura",
+  "# — Ein Fehler auf der Rechnung",
+  "# — Een fout op de rekening"
+ ],
+ [
+  "# — Een hobby",
+  "# — A hobby",
+  "# — Un pasatiempo",
+  "# — Un hobby",
+  "# — Ein Hobby",
+  "# — Een hobby"
+ ],
+ [
+  "# — Een huis bezoeken",
+  "# — Visiting a house",
+  "# — Visitar una casa",
+  "# — Visitare una casa",
+  "# — Ein Haus besichtigen",
+  "# — Een huis bezoeken"
+ ],
+ [
+  "# — Een kamer huren",
+  "# — Renting a room",
+  "# — Alquilar una habitación",
+  "# — Affittare una stanza",
+  "# — Ein Zimmer mieten",
+  "# — Een kamer huren"
+ ],
+ [
+  "# — Een kapotte wasmachine",
+  "# — A broken washing machine",
+  "# — Una lavadora rota",
+  "# — Una lavatrice rotta",
+  "# — Eine kaputte Waschmaschine",
+  "# — Een kapotte wasmachine"
+ ],
+ [
+  "# — Een klacht",
+  "# — A complaint",
+  "# — Una queja",
+  "# — Un reclamo",
+  "# — Eine Beschwerde",
+  "# — Een klacht"
+ ],
+ [
+  "# — Een klant ontvangen",
+  "# — Receiving a client",
+  "# — Recibir a un cliente",
+  "# — Ricevere un cliente",
+  "# — Einen Kunden empfangen",
+  "# — Een klant ontvangen"
+ ],
+ [
+  "# — Een lekke band",
+  "# — A flat tyre",
+  "# — Un pinchazo",
+  "# — Una gomma a terra",
+  "# — Ein Platten",
+  "# — Een lekke band"
+ ],
+ [
+  "# — Een medicijn afhalen",
+  "# — Collecting medicine",
+  "# — Recoger un medicamento",
+  "# — Ritirare un medicinale",
+  "# — Ein Medikament abholen",
+  "# — Een medicijn afhalen"
+ ],
+ [
+  "# — Een nieuwe baan",
+  "# — A new job",
+  "# — Un nuevo trabajo",
+  "# — Un nuovo lavoro",
+  "# — Ein neuer Job",
+  "# — Een nieuwe baan"
+ ],
+ [
+  "# — Een nieuwe collega inwerken",
+  "# — Training a new colleague",
+  "# — Formar a un nuevo compañero",
+  "# — Introdurre un nuovo collega",
+  "# — Eine neue Kollegin einarbeiten",
+  "# — Een nieuwe collega inwerken"
+ ],
+ [
+  "# — Een nieuwe vriend",
+  "# — A new friend",
+  "# — Un nuevo amigo",
+  "# — Un nuovo amico",
+  "# — Ein neuer Freund",
+  "# — Een nieuwe vriend"
+ ],
+ [
+  "# — Een pakje afhalen",
+  "# — Collecting a parcel",
+  "# — Recoger un paquete",
+  "# — Ritirare un pacco",
+  "# — Ein Paket abholen",
+  "# — Een pakje afhalen"
+ ],
+ [
+  "# — Een pakje versturen",
+  "# — Sending a parcel",
+  "# — Enviar un paquete",
+  "# — Spedire un pacco",
+  "# — Ein Paket verschicken",
+  "# — Een pakje versturen"
+ ],
+ [
+  "# — Een pakket volgen",
+  "# — Tracking a package",
+  "# — Seguir un paquete",
+  "# — Seguire un pacco",
+  "# — Ein Paket verfolgen",
+  "# — Een pakket volgen"
+ ],
+ [
+  "# — Een parkeerboete",
+  "# — A parking fine",
+  "# — Una multa de aparcamiento",
+  "# — Una multa per parcheggio",
+  "# — Ein Strafzettel",
+  "# — Een parkeerboete"
+ ],
+ [
+  "# — Een presentatie geven",
+  "# — Giving a presentation",
+  "# — Dar una presentación",
+  "# — Fare una presentazione",
+  "# — Eine Präsentation halten",
+  "# — Een presentatie geven"
+ ],
+ [
+  "# — Een probleem met de buren",
+  "# — A problem with the neighbours",
+  "# — Un problema con los vecinos",
+  "# — Un problema con i vicini",
+  "# — Ein Problem mit den Nachbarn",
+  "# — Een probleem met de buren"
+ ],
+ [
+  "# — Een recept vragen",
+  "# — Asking for a recipe",
+  "# — Pedir una receta",
+  "# — Chiedere una ricetta",
+  "# — Nach einem Rezept fragen",
+  "# — Een recept vragen"
+ ],
+ [
+  "# — Een reis annuleren",
+  "# — Cancelling a trip",
+  "# — Cancelar un viaje",
+  "# — Annullare un viaggio",
+  "# — Eine Reise stornieren",
+  "# — Een reis annuleren"
+ ],
+ [
+  "# — Een reis plannen",
+  "# — Planning a trip",
+  "# — Planear un viaje",
+  "# — Pianificare un viaggio",
+  "# — Eine Reise planen",
+  "# — Een reis plannen"
+ ],
+ [
+  "# — Een restaurant aanbevelen",
+  "# — Recommending a restaurant",
+  "# — Recomendar un restaurante",
+  "# — Consigliare un ristorante",
+  "# — Ein Restaurant empfehlen",
+  "# — Een restaurant aanbevelen"
+ ],
+ [
+  "# — Een sollicitatie",
+  "# — A job interview",
+  "# — Una solicitud de empleo",
+  "# — Una candidatura",
+  "# — Ein Bewerbungsgespräch",
+  "# — Een sollicitatie"
+ ],
+ [
+  "# — Een stage zoeken",
+  "# — Looking for an internship",
+  "# — Buscar unas prácticas",
+  "# — Cercare un tirocinio",
+  "# — Ein Praktikum suchen",
+  "# — Een stage zoeken"
+ ],
+ [
+  "# — Een taart bestellen",
+  "# — Ordering a cake",
+  "# — Encargar una tarta",
+  "# — Ordinare una torta",
+  "# — Eine Torte bestellen",
+  "# — Een taart bestellen"
+ ],
+ [
+  "# — Een taxi nemen",
+  "# — Taking a taxi",
+  "# — Tomar un taxi",
+  "# — Prendere un taxi",
+  "# — Ein Taxi nehmen",
+  "# — Een taxi nemen"
+ ],
+ [
+  "# — Een uitleg vragen",
+  "# — Asking for an explanation",
+  "# — Pedir una explicación",
+  "# — Chiedere una spiegazione",
+  "# — Um eine Erklärung bitten",
+  "# — Een uitleg vragen"
+ ],
+ [
+  "# — Een uitnodiging afslaan",
+  "# — Declining an invitation",
+  "# — Rechazar una invitación",
+  "# — Declinare un invito",
+  "# — Eine Einladung ablehnen",
+  "# — Een uitnodiging afslaan"
+ ],
+ [
+  "# — Een vergadering",
+  "# — A meeting",
+  "# — Una reunión",
+  "# — Una riunione",
+  "# — Eine Besprechung",
+  "# — Een vergadering"
+ ],
+ [
+  "# — Een verhuiswagen huren",
+  "# — Renting a removal van",
+  "# — Alquilar una furgoneta de mudanza",
+  "# — Noleggiare un furgone per il trasloco",
+  "# — Einen Umzugswagen mieten",
+  "# — Een verhuiswagen huren"
+ ],
+ [
+  "# — Een verhuizing",
+  "# — A move",
+  "# — Una mudanza",
+  "# — Un trasloco",
+  "# — Ein Umzug",
+  "# — Een verhuizing"
+ ],
+ [
+  "# — Een verjaardagsfeestje",
+  "# — A birthday party",
+  "# — Una fiesta de cumpleaños",
+  "# — Una festa di compleanno",
+  "# — Eine Geburtstagsparty",
+  "# — Een verjaardagsfeestje"
+ ],
+ [
+  "# — Een vriend bellen",
+  "# — Calling a friend",
+  "# — Llamar a un amigo",
+  "# — Chiamare un amico",
+  "# — Einen Freund anrufen",
+  "# — Een vriend bellen"
+ ],
+ [
+  "# — Een weekendje weg",
+  "# — A weekend away",
+  "# — Un fin de semana fuera",
+  "# — Un weekend fuori",
+  "# — Ein Wochenende weg",
+  "# — Een weekendje weg"
+ ],
+ [
+  "# — Eten en drinken",
+  "# — Eating and drinking",
+  "# — Comer y beber",
+  "# — Mangiare e bere",
+  "# — Essen und Trinken",
+  "# — Eten en drinken"
+ ],
+ [
+  "# — Gent bezoeken",
+  "# — Visiting Ghent",
+  "# — Visitar Gante",
+  "# — Visitare Gand",
+  "# — Gent besuchen",
+  "# — Gent bezoeken"
+ ],
+ [
+  "# — Het weer",
+  "# — The weather",
+  "# — El tiempo",
+  "# — Il tempo",
+  "# — Das Wetter",
+  "# — Het weer"
+ ],
+ [
+  "# — Hoe laat is het?",
+  "# — What time is it?",
+  "# — ¿Qué hora es?",
+  "# — Che ore sono?",
+  "# — Wie spät ist es?",
+  "# — Hoe laat is het?"
+ ],
+ [
+  "# — Ik heet Ana",
+  "# — My name is Ana",
+  "# — Me llamo Ana",
+  "# — Mi chiamo Ana",
+  "# — Ich heiße Ana",
+  "# — Ik heet Ana"
+ ],
+ [
+  "# — In de bibliotheek",
+  "# — In the library",
+  "# — En la biblioteca",
+  "# — In biblioteca",
+  "# — In der Bibliothek",
+  "# — In de bibliotheek"
+ ],
+ [
+  "# — In de bus",
+  "# — On the bus",
+  "# — En el autobús",
+  "# — In autobus",
+  "# — Im Bus",
+  "# — In de bus"
+ ],
+ [
+  "# — In de winkel",
+  "# — In the shop",
+  "# — En la tienda",
+  "# — In negozio",
+  "# — Im Laden",
+  "# — In de winkel"
+ ],
+ [
+  "# — In het café",
+  "# — In the café",
+  "# — En la cafetería",
+  "# — Al bar",
+  "# — Im Café",
+  "# — In het café"
+ ],
+ [
+  "# — In het museum",
+  "# — In the museum",
+  "# — En el museo",
+  "# — Al museo",
+  "# — Im Museum",
+  "# — In het museum"
+ ],
+ [
+  "# — In het restaurant",
+  "# — In the restaurant",
+  "# — En el restaurante",
+  "# — Al ristorante",
+  "# — Im Restaurant",
+  "# — In het restaurant"
+ ],
+ [
+  "# — In het weekend",
+  "# — At the weekend",
+  "# — El fin de semana",
+  "# — Nel weekend",
+  "# — Am Wochenende",
+  "# — In het weekend"
+ ],
+ [
+  "# — In het ziekenhuis",
+  "# — In the hospital",
+  "# — En el hospital",
+  "# — In ospedale",
+  "# — Im Krankenhaus",
+  "# — In het ziekenhuis"
+ ],
+ [
+  "# — Inchecken in het hotel",
+  "# — Checking in at the hotel",
+  "# — Registrarse en el hotel",
+  "# — Fare il check-in in hotel",
+  "# — Im Hotel einchecken",
+  "# — Inchecken in het hotel"
+ ],
+ [
+  "# — Internet en wifi",
+  "# — Internet and wifi",
+  "# — Internet y wifi",
+  "# — Internet e wifi",
+  "# — Internet und WLAN",
+  "# — Internet en wifi"
+ ],
+ [
+  "# — Kaart verloren",
+  "# — Lost card",
+  "# — Tarjeta perdida",
+  "# — Carta smarrita",
+  "# — Karte verloren",
+  "# — Kaart verloren"
+ ],
+ [
+  "# — Kerstmis",
+  "# — Christmas",
+  "# — Navidad",
+  "# — Natale",
+  "# — Weihnachten",
+  "# — Kerstmis"
+ ],
+ [
+  "# — Koken",
+  "# — Cooking",
+  "# — Cocinar",
+  "# — Cucinare",
+  "# — Kochen",
+  "# — Koken"
+ ],
+ [
+  "# — Met de huisbaas praten",
+  "# — Talking to the landlord",
+  "# — Hablar con el casero",
+  "# — Parlare con il padrone di casa",
+  "# — Mit dem Vermieter sprechen",
+  "# — Met de huisbaas praten"
+ ],
+ [
+  "# — Met een kind naar de dokter",
+  "# — Taking a child to the doctor",
+  "# — Ir al médico con un niño",
+  "# — Dal dottore con un bambino",
+  "# — Mit einem Kind zum Arzt",
+  "# — Met een kind naar de dokter"
+ ],
+ [
+  "# — Mijn familie",
+  "# — My family",
+  "# — Mi familia",
+  "# — La mia famiglia",
+  "# — Meine Familie",
+  "# — Mijn familie"
+ ],
+ [
+  "# — Naar de bioscoop",
+  "# — Going to the cinema",
+  "# — Al cine",
+  "# — Al cinema",
+  "# — Ins Kino",
+  "# — Naar de bioscoop"
+ ],
+ [
+  "# — Ontbijt in het hotel",
+  "# — Breakfast at the hotel",
+  "# — Desayuno en el hotel",
+  "# — Colazione in hotel",
+  "# — Frühstück im Hotel",
+  "# — Ontbijt in het hotel"
+ ],
+ [
+  "# — Op de bus",
+  "# — On the bus",
+  "# — En el autobús",
+  "# — Sull'autobus",
+  "# — Im Bus",
+  "# — Op de bus"
+ ],
+ [
+  "# — Op de camping",
+  "# — At the campsite",
+  "# — En el camping",
+  "# — In campeggio",
+  "# — Auf dem Campingplatz",
+  "# — Op de camping"
+ ],
+ [
+  "# — Op de markt",
+  "# — At the market",
+  "# — En el mercado",
+  "# — Al mercato",
+  "# — Auf dem Markt",
+  "# — Op de markt"
+ ],
+ [
+  "# — Op het station",
+  "# — At the station",
+  "# — En la estación",
+  "# — In stazione",
+  "# — Am Bahnhof",
+  "# — Op het station"
+ ],
+ [
+  "# — Op het terras",
+  "# — On the terrace",
+  "# — En la terraza",
+  "# — Sulla terrazza",
+  "# — Auf der Terrasse",
+  "# — Op het terras"
+ ],
+ [
+  "# — Op het vliegveld",
+  "# — At the airport",
+  "# — En el aeropuerto",
+  "# — All'aeroporto",
+  "# — Am Flughafen",
+  "# — Op het vliegveld"
+ ],
+ [
+  "# — Op het werk",
+  "# — At work",
+  "# — En el trabajo",
+  "# — Al lavoro",
+  "# — Bei der Arbeit",
+  "# — Op het werk"
+ ],
+ [
+  "# — Op school",
+  "# — At school",
+  "# — En la escuela",
+  "# — A scuola",
+  "# — In der Schule",
+  "# — Op school"
+ ],
+ [
+  "# — Oudergesprek",
+  "# — Parent-teacher meeting",
+  "# — Reunión con los padres",
+  "# — Colloquio con i genitori",
+  "# — Elterngespräch",
+  "# — Oudergesprek"
+ ],
+ [
+  "# — Revisão (lições #–#)",
+  "# — Review (lessons #–#)",
+  "# — Repaso (lecciones #–#)",
+  "# — Ripasso (lezioni #–#)",
+  "# — Wiederholung (Lektionen #–#)",
+  "# — Herhaling (lessen #–#)"
+ ],
+ [
+  "# — Sparen",
+  "# — Saving",
+  "# — Ahorrar",
+  "# — Risparmiare",
+  "# — Sparen",
+  "# — Sparen"
+ ],
+ [
+  "# — Sporten",
+  "# — Exercising",
+  "# — Hacer deporte",
+  "# — Fare sport",
+  "# — Sport treiben",
+  "# — Sporten"
+ ],
+ [
+  "# — Taken verdelen",
+  "# — Sharing out tasks",
+  "# — Repartir tareas",
+  "# — Ripartire i compiti",
+  "# — Aufgaben verteilen",
+  "# — Taken verdelen"
+ ],
+ [
+  "# — Uitgaan",
+  "# — Going out",
+  "# — Salir de fiesta",
+  "# — Uscire",
+  "# — Ausgehen",
+  "# — Uitgaan"
+ ],
+ [
+  "# — Vakantieplannen",
+  "# — Holiday plans",
+  "# — Planes de vacaciones",
+  "# — Progetti per le vacanze",
+  "# — Urlaubspläne",
+  "# — Vakantieplannen"
+ ],
+ [
+  "# — Vertraging op de luchthaven",
+  "# — Delay at the airport",
+  "# — Retraso en el aeropuerto",
+  "# — Ritardo in aeroporto",
+  "# — Verspätung am Flughafen",
+  "# — Vertraging op de luchthaven"
+ ],
+ [
+  "# — Waar woont u?",
+  "# — Where do you live?",
+  "# — ¿Dónde vive usted?",
+  "# — Dove abita?",
+  "# — Wo wohnen Sie?",
+  "# — Waar woont u?"
+ ],
+ [
+  "# — Ziek melden",
+  "# — Reporting sick",
+  "# — Avisar de una baja",
+  "# — Segnalare una malattia",
+  "# — Sich krankmelden",
+  "# — Ziek melden"
+ ]
+]
