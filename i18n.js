@@ -11,15 +11,16 @@ try{L=localStorage.getItem(KEY);TG=localStorage.getItem("hnp_tgt")||"nl"}catch(e
 var LANGS={pt:"pt-BR",fr:"fr-FR",en:"en-GB",es:"es-ES",it:"it-IT",de:"de-DE",nl:"nl-BE"};
 if(!LANGS[L])L=null;
 if(!LANGS[TG]||TG===L)TG=(L==="nl"?"en":"nl");
-var LF=L==="fr",NEWL=L==="en"||L==="es"||L==="it"||L==="de"||L==="nl",NIDX={en:0,es:1,it:2,de:3,nl:4},UIX=null;
+var LF=L==="fr",NEWL=L==="en"||L==="es"||L==="it"||L==="de"||L==="nl",NIDX={en:0,es:1,it:2,de:3,nl:4},UIX=null,CONT=null;
 function nrm(s){return s.replace(/\d+/g,"#")}
 function ux(t,base){
   if(!UIX)return base;
   var ds=t.match(/\d+/g)||[],k=nrm(base),e=UIX[k]||UIX[nrm(t)],th=null;
-  if(!e){var m=/^(🔒 )?(.+?)( \d+)?$/.exec(base);if(m&&UIX[m[2]]){e=UIX[m[2]];return(m[1]||"")+e[NIDX[L]]+(m[3]||"")}return base}
+  if(!e){var m=/^(🔒 )?(.+?)( \d+)?$/.exec(base);if(m&&UIX[m[2]]){e=UIX[m[2]];return(m[1]||"")+e[NIDX[L]]+(m[3]||"")}var c=CONT&&NIDX[L]<4&&CONT[t.trim()];return c&&c[NIDX[L]]?c[NIDX[L]]:base}
   var r=e[NIDX[L]];if(!r)return base;var i=0;return r.replace(/#/g,function(){return ds[i]!==undefined?ds[i++]:"#"})
 }
 function setUIX(j){UIX=j;cache.clear()}
+function setCONT(j){CONT=j;cache.clear()}
 var LEX=[],EXA={},cache=new Map();
 var LET="A-Za-zÀ-ÿ";
 function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
@@ -318,7 +319,7 @@ window.I18N={
   loadAux:function(){
     var p=[fetch("data/lex_br.json").then(function(r){return r.json()}).then(setLex).catch(function(){})];
     if(LF)p.push(fetch("data/fr.json").then(function(r){return r.json()}).then(setFR).catch(function(){}));
-    if(NEWL)p.push(fetch("data/ui.json").then(function(r){return r.json()}).then(setUIX).catch(function(){}));
+    if(NEWL)p.push(fetch("data/cont.json").then(function(r){return r.json()}).then(setCONT).catch(function(){}));if(NEWL)p.push(fetch("data/ui.json").then(function(r){return r.json()}).then(setUIX).catch(function(){}));
     return Promise.all(p);
   },
   get fr(){return FRDATA}
