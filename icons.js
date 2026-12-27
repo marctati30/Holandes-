@@ -19,7 +19,7 @@ function tidy(root){
   var vb=document.querySelector("#vb");
   if(vb){var sp=vb.querySelector(":scope>span");if(sp&&sp.textContent.trim()==="🔊"){sp.innerHTML=svg("_spk",2);sp.className="vs"}var sm=vb.querySelector("summary");if(sm&&/⚙/.test(sm.textContent)){sm.innerHTML=svg("_gear",2)+"<span>"+sm.textContent.replace(/⚙️?/,"").trim()+"</span>"}}
 }
-var EM={"🃏":"Cartões","📘":"Curso","🗺️":"Percurso","🗺":"Percurso","🎤":"Fala","🔥":"_flame","⭐":"_star","🎯":"Nível","🎁":"_gift","⏰":"_alarm-clock","🎙️":"Fala","🎙":"Fala","🏆":"_trophy"};
+var EM={"🃏":"Cartões","📘":"Curso","🗺️":"Percurso","🗺":"Percurso","🎤":"Fala","🔥":"_flame","⭐":"_star","🎯":"Nível","🎁":"_gift","⏰":"_alarm-clock","🎙️":"Fala","🎙":"Fala","🏆":"_trophy","🎬":"Vídeos"};
 var EMR=new RegExp(Object.keys(EM).sort(function(a,b){return b.length-a.length}).join("|"),"g");
 function emo(root){root.querySelectorAll(".plan,.hud,.mas,#v .c>b:first-child,.ph .pi,.hero .hf,.qs,.bd span,.hs2 b").forEach(function(el){if(!EMR.test(el.innerHTML)){EMR.lastIndex=0;return}EMR.lastIndex=0;el.innerHTML=el.innerHTML.replace(EMR,function(m){var k=EM[m];return'<span class="ei" data-e="'+k+'">'+svg(k,2)+'</span>'})})}
 function run(){if(busy)return;busy=true;try{tidy(document.body);emo(document.body);logo()}catch(e){}busy=false}

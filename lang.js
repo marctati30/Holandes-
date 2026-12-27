@@ -7,7 +7,7 @@ var NAME={pt:["🇧🇷","Português (Brasil)"],fr:["🇫🇷","Français"],en:[
 var WANT={pt:"Quero aprender",fr:"Je veux apprendre",en:"I want to learn",es:"Quiero aprender",it:"Voglio imparare",de:"Ich möchte lernen",nl:"Ik wil leren"};
 var FULL={pt:"curso completo",fr:"cours complet",en:"full course",es:"curso completo",it:"corso completo",de:"voller Kurs",nl:"volledige cursus"};
 var VOC={pt:"vocabulário e prática",fr:"vocabulaire et pratique",en:"vocabulary and practice",es:"vocabulario y práctica",it:"vocabolario e pratica",de:"Vokabeln und Übungen",nl:"woordenschat en oefenen"};
-var ORDER=["nl","pt","fr","en","es","it","de"],DIS=["Curso","Professor","Áudio","Leitura","Nível","Lacunas","Fala","Conversa","Vozes","Diálogos","Gramática","Pronúncia","Guia","Essenciais","Belga","Vídeos"];
+var ORDER=["nl","pt","fr","en","es","it","de"],DIS=["Curso","Professor","Áudio","Leitura","Nível","Lacunas","Fala","Conversa","Vozes","Diálogos","Gramática","Pronúncia","Guia","Essenciais","Belga","Vídeos","Vídeo interativo"];
 var TRD=null,FRM={},nat=I18N.lang,tgt=I18N.tgt,pick=null;
 function same(){return nat&&(nat==="pt"||nat==="fr")&&tgt==="nl"}
 function btn(a,lg,sub){return'<button data-'+a+'="'+lg+'" class="lgbtn"><span class="fl">'+NAME[lg][0]+'</span><span><b>'+NAME[lg][1]+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span></button>'}
