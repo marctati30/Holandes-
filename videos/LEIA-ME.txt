@@ -1,1 +1,3 @@
-Coloca aqui ficheiros .mp4 (por exemplo licao1.mp4) e adiciona-os no separador Vídeos com o caminho videos/licao1.mp4.
+Vídeos MP4 gerados por gerar_videos.py (voz flamenga neural Piper nl_BE: nathalie e rdh; imagem renderizada com Playwright; montagem com ffmpeg).
+Legendas gravadas no vídeo: neerlandês + tradução em português do Brasil. index.json lista os vídeos (usado pelo separador Vídeos).
+Para refazer: python3 gerar_videos.py --piper DIR_PIPER --vozes DIR_VOZES (ver cabeçalho do script).

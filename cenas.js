@@ -177,6 +177,35 @@ document.addEventListener("click",function(e){
     say1(w.textContent.replace(/[.,!?;:]/g,""),cur().s%2,function(){});setTimeout(function(){tip.remove();w.classList.remove("tp")},2600)}
 },true);
 function quiz2(){var o=document.querySelector(".cn-q");if(o)o.remove();quiz()}
+
+/* ---------- Vídeo-aulas prontas (MP4 gerados por gerar_videos.py) no separador Vídeos ---------- */
+var D2={
+vt:{pt:"Vídeo-aulas com voz flamenga",fr:"Vidéo-leçons avec voix flamande",en:"Video lessons with a Flemish voice",es:"Vídeo-lecciones con voz flamenca",it:"Video-lezioni con voce fiamminga",de:"Videolektionen mit flämischer Stimme",nl:"Videolessen met Vlaamse stem"},
+vd:{pt:"Vídeos MP4 prontos: escute, leia a tradução e repita na sua vez. Podem ser baixados.",fr:"Vidéos MP4 prêtes : écoute, lis la traduction et répète à ton tour. Téléchargeables.",en:"Ready-made MP4 videos: listen, read the translation and repeat on your turn. You can download them.",es:"Vídeos MP4 listos: escucha, lee la traducción y repite en tu turno. Se pueden descargar.",it:"Video MP4 pronti: ascolta, leggi la traduzione e ripeti al tuo turno. Si possono scaricare.",de:"Fertige MP4-Videos: hören, Übersetzung lesen und beim Zug nachsprechen. Zum Herunterladen.",nl:"Kant-en-klare mp4-video’s: luister, lees de vertaling en herhaal als jij aan de beurt bent. Te downloaden."},
+dn:{pt:"Baixar",fr:"Télécharger",en:"Download",es:"Descargar",it:"Scarica",de:"Herunterladen",nl:"Downloaden"},
+more:{pt:"Mostrar mais",fr:"Afficher plus",en:"Show more",es:"Mostrar más",it:"Mostra altro",de:"Mehr anzeigen",nl:"Meer tonen"},
+none:{pt:"Os vídeos ainda não estão neste pacote.",fr:"Les vidéos ne sont pas encore dans ce paquet.",en:"The videos are not in this package yet.",es:"Los vídeos aún no están en este paquete.",it:"I video non sono ancora in questo pacchetto.",de:"Die Videos sind noch nicht in diesem Paket.",nl:"De video’s zitten nog niet in dit pakket."},
+min:{pt:"min",fr:"min",en:"min",es:"min",it:"min",de:"Min.",nl:"min"}};
+function T2(k){var o=D2[k]||{};return o[I18N.lang]||o.en||o.pt||k}
+var VL={idx:null,f:"all",open:null,n:24,ld:0};
+function fmt(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
+window.VL=function(){
+  if(VL.idx===null&&!VL.ld){VL.ld=1;fetch("videos/index.json").then(function(r){return r.ok?r.json():[]}).then(function(a){VL.idx=a;if(S.tab==="Vídeos")render()}).catch(function(){VL.idx=[];if(S.tab==="Vídeos")render()})}
+  var h='<div class="ph"><span class="pi">🎬</span><div><b>'+T2("vt")+'</b><div class="mu">'+T2("vd")+'</div></div></div>';
+  if(VL.idx===null)return h;
+  if(!VL.idx.length)return h+'<div class="c mu">'+T2("none")+'</div>';
+  var seg=[["all",T("all")],["d",T("dl")],["l",T("ls")]].map(function(a){return'<button class="'+(VL.f===a[0]?"on":"")+'" data-vl="f:'+a[0]+'">'+a[1]+'</button>'}).join("");
+  var L=VL.idx.filter(function(v){return VL.f==="all"||(VL.f==="d"&&v.id[0]==="d")||(VL.f==="l"&&v.id[0]==="c")});
+  var more=L.length>VL.n;L=L.slice(0,VL.n);
+  return h+'<div class="cn-top">'+seg+'</div>'+L.map(function(v){
+    var op=VL.open===v.id;
+    return'<div class="c" style="padding:10px"><div class="cn-card" style="border:0;margin:0;padding:0;background:none" data-vl="o:'+v.id+'" role="button"><span class="cn-th" style="width:60px;height:84px;background:#0b1b44 url(videos/'+v.id+'.jpg) center/cover"></span><span><b>'+esc(v.t)+'</b><small>'+esc(v.sub||"")+' · '+fmt(v.dur)+' · '+Math.round(v.size/1024)+' KB</small></span></div>'+
+    (op?'<video controls playsinline autoplay preload="auto" poster="videos/'+v.id+'.jpg" src="videos/'+v.id+'.mp4" style="width:100%;max-height:70vh;border-radius:14px;margin-top:10px;background:#000"></video><div class="row"><a class="big" style="text-decoration:none;display:inline-block;padding:10px 16px;border-radius:12px;border:1px solid var(--bd)" href="videos/'+v.id+'.mp4" download="'+esc(v.id)+'.mp4">⬇ '+T2("dn")+'</a></div>':'')+'</div>'}).join("")+(more?'<div class="row" style="justify-content:center"><button data-vl="more">'+T2("more")+'</button></div>':'');
+};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-vl]");if(!b)return;e.stopImmediatePropagation();var x=b.dataset.vl.split(":");
+  if(x[0]==="f"){VL.f=x[1];VL.n=24}else if(x[0]==="o"){VL.open=VL.open===x[1]?null:x[1]}else if(x[0]==="more"){VL.n+=24}
+  render()},true);
+
 /* separador */
 function VI(){if(C.v==="list"){List();return}Play()}
 window.XT=Object.assign(window.XT||{},{"Vídeo interativo":VI});
