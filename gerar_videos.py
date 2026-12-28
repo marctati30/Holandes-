@@ -6,7 +6,7 @@ Requer: ffmpeg, playwright (chromium), piper (github.com/rhasspy/piper) e vozes 
 import argparse,json,os,re,subprocess,sys,wave,hashlib,shutil,threading,http.server,functools,time
 ROOT=os.path.dirname(os.path.abspath(__file__));os.chdir(ROOT)
 ap=argparse.ArgumentParser();ap.add_argument("--piper",default="/home/claude/tts/piper");ap.add_argument("--vozes",default="/home/claude/tts")
-ap.add_argument("--ids",default="");ap.add_argument("--max",type=int,default=0);ap.add_argument("--fps",type=int,default=12);ap.add_argument("--crf",type=int,default=30);ap.add_argument("--out",default="videos");a=ap.parse_args()
+ap.add_argument("--ids",default="");ap.add_argument("--max",type=int,default=0);ap.add_argument("--fps",type=int,default=12);ap.add_argument("--crf",type=int,default=31);ap.add_argument("--scale",type=float,default=2);ap.add_argument("--out",default="videos");a=ap.parse_args()
 FEM={"Ana","Lisa","Oma","Mevrouw Peeters","Secretaresse","Receptie","Kassa","Balie","Bibliothecaris","Kapper","Bakker","Receptionist","Assistente","Caixa","Candidata","Cliente","Transeunte"}
 MAS={"Jan","Tom","Peeters","Buurman","Dokter","Tandarts","Agent","Baas","Docent","Leraar","Monteur","Ober","Taxichauffeur","Chauffeur","Empregado","Entrevistador","Funcionário","Turista","Paciente"}
 VOZ={"m":("rdh","nl_BE-rdh-medium"),"f":("nathalie","nl_BE-nathalie-medium")}
@@ -123,7 +123,7 @@ def render(sc,page,out):
     pr=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(a.fps),"-c:v","mjpeg","-i","-","-i",wav,"-c:v","libx264","-preset","veryfast","-crf",str(a.crf),"-pix_fmt","yuv420p","-r",str(a.fps),"-c:a","aac","-b:a","64k","-ar","44100","-movflags","+faststart","-shortest",out],stdin=subprocess.PIPE)
     poster=None;pf=int((2.8+1.2)*a.fps)
     for k,st in enumerate(frames(sc,base,ev,aud,tot,nf)):
-        page.evaluate("s=>frame(s)",st);b=page.screenshot(type="jpeg",quality=88,clip=dict(x=0,y=0,width=540,height=960));pr.stdin.write(b)
+        page.evaluate("s=>frame(s)",st);b=page.screenshot(type="jpeg",quality=82,clip=dict(x=0,y=0,width=540,height=960));pr.stdin.write(b)
         if k==pf: poster=b
     pr.stdin.close();pr.wait()
     if pr.returncode: raise RuntimeError("ffmpeg")
@@ -142,7 +142,7 @@ def main():
     if a.max:S=S[:a.max]
     idx_p=os.path.join(a.out,"index.json");idx={x["id"]:x for x in json.load(open(idx_p))} if os.path.exists(idx_p) else {}
     with sync_playwright() as p:
-        b=p.chromium.launch();pg=b.new_page(viewport=dict(width=540,height=960));pg.goto("http://127.0.0.1:%d/tools/cena_video.html"%srv.server_port);pg.wait_for_timeout(600)
+        b=p.chromium.launch();pg=b.new_page(viewport=dict(width=540,height=960),device_scale_factor=a.scale);pg.goto("http://127.0.0.1:%d/tools/cena_video.html"%srv.server_port);pg.wait_for_timeout(600)
         for n,sc in enumerate(S):
             out=os.path.join(a.out,sc["id"]+".mp4")
             if os.path.exists(out) and sc["id"] in idx:continue

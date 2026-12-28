@@ -7,10 +7,12 @@
 html,body{width:540px;height:960px;overflow:hidden;font-family:"Inter","Noto Color Emoji",system-ui,sans-serif;color:#fff;background:#000}
 #f{position:relative;width:540px;height:960px;overflow:hidden}
 #f svg{position:absolute;left:0;top:0}
+#vg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 38%,transparent 52%,#0a102e66 100%),radial-gradient(circle at 82% 10%,#fff3cf55,transparent 42%);mix-blend-mode:normal}
+#hz{position:absolute;left:0;right:0;top:420px;height:130px;pointer-events:none;background:linear-gradient(#ffffff00,#ffffff22 60%,#ffffff00)}
 #scr{position:absolute;left:0;top:0;width:540px;height:130px;background:linear-gradient(#0a1230cc,#0a123000);pointer-events:none}
 .top{position:absolute;top:34px;left:30px;right:30px;display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:600;text-shadow:0 2px 8px #0008}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700}.brand i{width:30px;height:30px;border-radius:9px;background:linear-gradient(145deg,#3b73ff,#0b1b44);display:grid;place-items:center}.brand i:after{content:"";width:14px;height:8px;background:#fff;border-radius:3px}
-.bub{position:absolute;left:26px;right:26px;top:528px;background:#fff;color:#0f1729;border-radius:30px;padding:26px 30px 24px;min-height:210px;box-shadow:0 16px 40px #0006}
+.bub{border:1px solid #ffffffaa;position:absolute;left:26px;right:26px;top:528px;background:#fff;color:#0f1729;border-radius:30px;padding:26px 30px 24px;min-height:210px;box-shadow:0 16px 40px #0006}
 .bub:before{content:"";position:absolute;top:-13px;width:28px;height:28px;background:#fff;transform:rotate(45deg);border-radius:7px;left:var(--ax)}
 .nl{font-size:40px;font-weight:700;line-height:1.26;letter-spacing:-.01em}
 .nl b{padding:0 3px;border-radius:9px;display:inline-block}.nl b.hl{background:#f2b01e99;transform:translateY(-3px)}
@@ -132,26 +134,26 @@ school:()=>`<rect width="540" height="960" fill="#f3e6c8"/>`+`<rect x="30" y="12
 /* ---------- personagens ---------- */
 const SK=[["#f6d0b0","#e6b891"],["#e8b48a","#d49a70"],["#c68a62","#ad7249"],["#8d5a3b","#744628"],["#f1c7a3","#dcae86"]],HR=["#2b1d14","#6b4226","#c9a05a","#1c1c1c","#8d8d8d","#a0522d"];
 const hs=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
-function person(k,name,g,hue){const h=hs(name),sk=SK[h%5],hr=HR[(h>>3)%6],sh=`hsl(${hue} 62% 46%)`,sh2=`hsl(${hue} 62% 36%)`,fem=g==="f",glasses=!fem&&h%3==0||fem&&h%4==0,beard=!fem&&h%5<2;
+function person(k,name,g,hue){const h=hs(name),sk=SK[h%5],hr=HR[(h>>3)%6],sh=`hsl(${hue} 62% 46%)`,sh2=`hsl(${hue} 62% 36%)`,fem=g==="f",glasses=!fem&&h%3==0||fem&&h%4==0,beard=!fem&&h%5<2,iris=["#5b8fd6","#4f9a68","#8a5a2d","#6b4a2a","#7a8aa6"][(h>>5)%5];
  const arm=(sx,sc)=>`<g transform="translate(${sx} 262) scale(${sc} 1)"><g class="up"><path d="M0 0V58" stroke="${sh}" stroke-width="30" stroke-linecap="round"/><g transform="translate(0 58)"><g class="fo"><path d="M0 0V54" stroke="${sh2}" stroke-width="25" stroke-linecap="round"/><circle cy="56" r="15" fill="${sk[0]}"/></g></g></g></g>`;
  return `<g class="px" id="P${k}"><g class="bd">
  ${fem?`<path d="M58 130Q44 250 62 300L198 300Q216 250 202 130Z" fill="${hr}"/>`:""}
  ${arm(52,1)}${arm(208,-1)}
- <path d="M16 332Q20 252 80 238L180 238Q240 252 244 332Z" fill="${sh}"/><path d="M104 238L130 276L156 238Z" fill="${sk[1]}"/><path d="M96 240L130 284L164 240" fill="none" stroke="${sh2}" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M16 332Q20 252 80 238L180 238Q240 252 244 332Z" fill="${sh}"/><path d="M16 332Q20 252 80 238L180 238Q240 252 244 332Z" fill="url(#sf${k})"/><path d="M60 300Q70 270 84 256M200 300Q190 270 176 256" stroke="#00000022" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M104 238L130 276L156 238Z" fill="${sk[1]}"/><path d="M96 240L130 284L164 240" fill="none" stroke="${sh2}" stroke-width="7" stroke-linejoin="round"/>
  <rect x="112" y="190" width="36" height="56" fill="${sk[1]}"/>
  <g class="hd"><circle cx="67" cy="142" r="12" fill="${sk[0]}"/><circle cx="193" cy="142" r="12" fill="${sk[0]}"/>
- <ellipse cx="130" cy="136" rx="64" ry="72" fill="${sk[0]}"/>
+ <ellipse cx="130" cy="136" rx="64" ry="72" fill="${sk[0]}"/><ellipse cx="130" cy="136" rx="64" ry="72" fill="url(#hl${k})"/><ellipse cx="130" cy="136" rx="64" ry="72" fill="url(#sd${k})"/>
  ${beard?`<path d="M68 150Q70 214 130 214Q190 214 192 150Q180 190 130 190Q80 190 68 150Z" fill="${hr}"/>`:""}
- <path d="${fem?"M62 138Q54 52 130 52Q206 52 198 138Q196 96 160 84Q110 112 70 98Q64 112 62 138Z":"M64 124Q58 56 130 54Q202 56 196 124Q186 88 130 86Q76 88 64 124Z"}" fill="${hr}"/>
+ <path d="${fem?"M62 138Q54 52 130 52Q206 52 198 138Q196 96 160 84Q110 112 70 98Q64 112 62 138Z":"M64 124Q58 56 130 54Q202 56 196 124Q186 88 130 86Q76 88 64 124Z"}" fill="${hr}"/><path d="M84 92Q130 70 176 92" stroke="#ffffff" stroke-opacity=".22" stroke-width="7" fill="none" stroke-linecap="round"/>
  <circle cx="88" cy="172" r="11" fill="#ff7a7a" opacity=".28"/><circle cx="172" cy="172" r="11" fill="#ff7a7a" opacity=".28"/>
- ${[102,158].map((x,i)=>`<g class="ey${i}"><ellipse cx="${x}" cy="140" rx="13" ry="15" fill="#fff"/><circle class="pu${i}" cx="${x}" cy="141" r="7" fill="#2a1a12"/><circle cx="${x+2}" cy="137" r="2.2" fill="#fff"/></g><path class="br${i}" d="M${x-14} 117Q${x} 108 ${x+14} 117" stroke="${hr}" stroke-width="6" fill="none" stroke-linecap="round"/>`).join("")}
+ ${[102,158].map((x,i)=>`<g class="ey${i}"><ellipse cx="${x}" cy="140" rx="13" ry="15" fill="#fff"/><g class="pu${i}"><circle cx="${x}" cy="141" r="10.5" fill="${iris}"/><circle cx="${x}" cy="141" r="10.5" fill="url(#ir)" /><circle cx="${x}" cy="141" r="5.6" fill="#140b08"/></g>${fem?`<path d="M${x-14} 132Q${x} 122 ${x+14} 132" stroke="#1a1110" stroke-width="3.6" fill="none" stroke-linecap="round"/>`:""}<circle cx="${x+2}" cy="137" r="2.2" fill="#fff"/></g><path class="br${i}" d="M${x-14} 117Q${x} 108 ${x+14} 117" stroke="${hr}" stroke-width="6" fill="none" stroke-linecap="round"/>`).join("")}
  <path d="M130 150Q121 168 131 171" stroke="${sk[1]}" stroke-width="4" fill="none" stroke-linecap="round"/>
  ${glasses?`<g fill="#ffffff22" stroke="#2a2a35" stroke-width="4"><circle cx="102" cy="140" r="20"/><circle cx="158" cy="140" r="20"/><path d="M122 138h16"/></g>`:""}
- <g class="mo" transform="translate(130 190)"><path class="mc" d="M-16 0Q0 11 16 0" stroke="#7a2a2a" stroke-width="4" fill="none" stroke-linecap="round"/><g class="mop" style="display:none"><path class="mp" fill="#4a1218" stroke="#7a2a2a" stroke-width="3" stroke-linejoin="round"/><ellipse class="tg" fill="#e86a7a"/></g></g>
+ <g class="mo" transform="translate(130 190)"><path class="mc" d="M-16 0Q0 11 16 0" stroke="#a84848" stroke-width="5" fill="none" stroke-linecap="round"/><g class="mop" style="display:none"><path class="mp" fill="#4a1218" stroke="#7a2a2a" stroke-width="3" stroke-linejoin="round"/><ellipse class="tg" fill="#e86a7a"/></g></g>
  </g></g></g>`}
 const CH=[];let CFG=null;const R=(e,q)=>e.querySelector(q);
 function setup(cfg){CFG=cfg;const f=document.getElementById("f");ANS=[];CH.length=0;
- f.innerHTML=`<svg id="bg" width="540" height="960" viewBox="0 0 540 960">${(TH[cfg.theme]||TH.street)()}</svg><svg id="cs" width="540" height="960" viewBox="0 0 540 960"><ellipse id="gl0" cx="140" cy="360" rx="150" ry="190" fill="#fff" opacity="0"/><ellipse id="gl1" cx="400" cy="360" rx="150" ry="190" fill="#fff" opacity="0"/>${cfg.who.slice(0,2).map((n,k)=>person(k,n,cfg.g[k],(cfg.h+k*150)%360)).join("")}<g id="cf"></g></svg><div id="scr"></div><div class="top"><div class="brand"><i></i>Holandês na Prática</div><div id="tg"></div></div><div id="em"></div><div id="ov"></div><div id="hud"></div>`;
+ f.innerHTML=`<svg id="bg" width="540" height="960" viewBox="0 0 540 960">${(TH[cfg.theme]||TH.street)()}</svg><svg id="cs" width="540" height="960" viewBox="0 0 540 960"><defs><radialGradient id="ir" cx=".5" cy=".5" r=".5"><stop offset=".55" stop-color="#0000"/><stop offset="1" stop-color="#0007"/></radialGradient>${cfg.who.slice(0,2).map((n,k)=>`<radialGradient id="hl${k}" cx=".34" cy=".26" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="sd${k}" x1="0" y1=".2" x2="1" y2="1"><stop offset=".55" stop-color="#6a3a20" stop-opacity="0"/><stop offset="1" stop-color="#6a3a20" stop-opacity=".28"/></linearGradient><linearGradient id="sf${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>`).join("")}</defs><ellipse id="gl0" cx="140" cy="360" rx="150" ry="190" fill="#fff" opacity="0"/><ellipse id="gl1" cx="400" cy="360" rx="150" ry="190" fill="#fff" opacity="0"/>${cfg.who.slice(0,2).map((n,k)=>person(k,n,cfg.g[k],(cfg.h+k*150)%360)).join("")}<g id="cf"></g></svg><div id="hz"></div><div id="vg"></div><div id="scr"></div><div class="top"><div class="brand"><i></i>Holandês na Prática</div><div id="tg"></div></div><div id="em"></div><div id="ov"></div><div id="hud"></div>`;
  document.getElementById("tg").textContent=cfg.tag||"";
  ANS=[...f.querySelectorAll(".an")];ANS.forEach(e=>{e._b=e.dataset.b.split(",").map(Number);e._m=JSON.parse(e.dataset.m)});
  const cf=document.getElementById("cf");let h="";for(let i=0;i<34;i++)h+=`<rect class="cc" width="10" height="16" rx="2" fill="${["#ff5a5f","#ffd23f","#3bceac","#4d8bff","#fff"][i%5]}"/>`;cf.innerHTML=h;
