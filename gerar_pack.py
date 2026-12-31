@@ -65,6 +65,8 @@ def textos(lg):
     e=J("essenciais");T+=[p[0] for p in e["palavras"]]
     for s in e["frases"]: T+=[i[0] for i in s["itens"]]
     for d in J("dialogues"): T+=[x[1] for x in d["l"]]
+    for a in J("aventuras"):
+        for c in a["scenes"]: T+=[c["nl"]]+[o["nl"] for o in c["opts"]]
     for s in J("fonetica"): T+=[i[2] for i in s.get("itens",[]) if len(i)>2]
     return dedup(T)
 def mp3(lg,h): return os.path.join(A.saida,lg,h+".mp3")
