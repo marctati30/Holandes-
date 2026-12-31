@@ -53,8 +53,8 @@ function rota(){
     var ad=NLT?AD.filter(function(x){return x.lvl==l}):[];
     if(ad.length)steps.push({k:l+"a",t:T("Aventura ","Aventure ")+l,sub:ad.filter(done).length+"/"+ad.length,d:ad.every(done),go:"adv"})});
   var nx=steps.findIndex(function(s){return!s.d});
-  var rows=steps.map(function(s,i){var c=s.d?"dn":i==nx?"nx":"";return'<button class="ps '+c+'" '+(i==nx?(s.k=="Nível"?'data-x="go:Nível"':'data-av="rota:'+(s.go=="adv"?"adv":s.go.slice(2))+'"'):"disabled")+'><i>'+(s.d?"✓":i+1)+'</i><span style="flex:1"><b>'+esc2(s.t)+'</b><span>'+esc2(s.sub)+'</span></span></button>'}).join("");
-  var all=steps.map(function(x,i){return rows[i]}),vis=all.slice(Math.max(0,nx-1),Math.max(0,nx-1)+5).join(""),dn=steps.filter(function(x){return x.d}).length;
+  var rows=steps.map(function(s,i){var c=s.d?"dn":i==nx?"nx":"";return'<button class="ps '+c+'" '+(i==nx?(s.k=="Nível"?'data-x="go:Nível"':'data-av="rota:'+(s.go=="adv"?"adv":s.go.slice(2))+'"'):"disabled")+'><i>'+(s.d?"✓":i+1)+'</i><span style="flex:1"><b>'+esc2(s.t)+'</b><span>'+esc2(s.sub)+'</span></span></button>'});
+  var all=rows,vis=all.slice(Math.max(0,nx-1),Math.max(0,nx-1)+5).join(""),dn=steps.filter(function(x){return x.d}).length;
   return'<div class="c plan" id="rota"><div class="eb">'+T("Sua rota","Ton parcours")+'</div><h4>'+T("Um passo de cada vez","Une étape à la fois")+'</h4><div class="mu">'+T("Siga a ordem: palavras do nível, depois uma aventura para usá-las.","Suis l’ordre : les mots du niveau, puis une aventure pour les utiliser.")+'</div><div class="pl">'+vis+'</div><div class="mu" style="margin-top:8px">'+dn+'/'+steps.length+' '+T("etapas concluídas","étapes terminées")+'</div></div>'}
 var or=window.render;
 window.render=function(){or.apply(this,arguments);try{if(S.tab=="Início"&&!document.getElementById("rota")){if(!AD){load(function(){if(S.tab=="Início")render()});return}
