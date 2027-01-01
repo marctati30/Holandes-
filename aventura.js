@@ -29,10 +29,29 @@ function Play(){
     return'<button class="opt '+cls+'" data-av="p:'+k+'"'+(AV.ok?" disabled":"")+'>'+esc2(o.nl)+(AV.pt?'<br><small class="mu">'+esc2(o.pt)+'</small>':"")+'</button>'}).join("");
   var fb=AV.pick!=null?'<div class="c '+(AV.ok?"ok":"no")+'">'+esc2(s.opts[AV.pick].fb)+'</div>':"";
   V.innerHTML='<div class="row" style="justify-content:space-between"><b>'+a.em+' '+esc2(a.t)+'</b><span>'+hearts(AV.h)+'</span></div><div class="bar"><i style="width:'+(AV.i/a.scenes.length*100)+'%"></i></div>'+
+  (window.Scene3D?'<div class="cn-3d av3"><div class="cn-3dw"><div id="f"></div></div></div>':"")+
   '<div class="c" style="display:flex;gap:12px;align-items:flex-start"><span class="lion" style="font-size:2rem">'+s.e+'</span><div style="flex:1;min-width:0"><div class="mu">'+esc2(s.who)+'</div><div class="nl" style="font-size:1.15rem">'+esc2(s.nl)+'</div>'+(AV.pt?'<div class="mu">'+esc2(s.pt)+'</div>':"")+'<div class="row"><button class="sm" data-av="say" aria-label="ouvir">🔊</button><button class="sm '+(AV.pt?"on":"")+'" data-av="pt">'+T("Tradução","Traduction")+'</button></div></div></div>'+
   '<div class="mu" style="margin:6px 2px">'+T("O que você responde?","Que réponds-tu ?")+'</div>'+opts+fb+
   (AV.ok?'<div class="row"><button class="on big" data-av="nx">'+(AV.i+1>=a.scenes.length?T("Terminar","Terminer"):T("Continuar","Continuer"))+'</button></div>':"")+
   '<div class="row"><button data-av="back">'+T("Sair","Quitter")+'</button></div>'}
+var A3={raf:0,t:0,talk:0,sp:0};
+function mount3(){
+  var box=document.getElementById("f");if(!box||!window.Scene3D||!AV||AV.end)return;
+  var a=AV.a,s=a.scenes[AV.i],txt=a.t+" "+a.sub+" "+s.who+" "+s.nl,h=0;for(var i=0;i<a.id.length;i++)h+=a.id.charCodeAt(i)*31;
+  Scene3D.mount(box,{id:a.id+AV.i,theme:Scene3D.themeOf(txt),who:[s.who,"Ana"],h:h%360});
+  var w=document.querySelector(".av3"),k=w.clientWidth/540;box.style.transform="scale("+k+")";w.style.height=(560*k)+"px";
+  A3.t=performance.now();A3.talk=A3.t+2600;A3.sp=0;A3.emo=s.e;A3.emw=s.who;
+  if(!A3.raf)A3.raf=requestAnimationFrame(lp3)}
+function lp3(){A3.raf=0;if(!document.getElementById("f")||S.tab!=="Aventuras"||!AV||AV.end)return;
+  try{var n=performance.now(),t=(n-A3.t)/1000+1,sp=n<A3.talk,m=sp?Math.min(1,.25+.75*Math.abs(Math.sin(t*13))*(.55+.45*Math.abs(Math.sin(t*3.1+1)))):0;
+    var s=AV.a.scenes[AV.i],show=(n-A3.t)<2400;
+    Scene3D.tick({t:t,ph:sp?"talk":"pause",sp:A3.sp,m:m,who:[s.who,"Ana"],em:show?A3.emo:"",emw:show?A3.emw:"",ea:(n-A3.t)/1000,hn:0})}catch(e){}
+  A3.raf=requestAnimationFrame(lp3)}
+var ro=window.render;window.render=function(){var pk=AV&&AV.pick,prev=A3.lastPick;ro.apply(this,arguments);try{
+  if(S.tab==="Aventuras"&&AV&&!AV.end){var key=AV.a.id+":"+AV.i;
+    A3.key=key;mount3();
+    if(AV.pick!=null){A3.sp=1;A3.talk=performance.now()+2600;A3.t=performance.now();A3.emo="";}
+  }}catch(e){console.error("av3",e)}};
 function AVT(){load(function(){if(AV)Play();else List()})}
 document.addEventListener("click",function(e){var b=e.target.closest("[data-av]");if(!b)return;e.stopImmediatePropagation();e.preventDefault();var x=b.dataset.av.split(":"),k=x[0];
   if(k=="f"){LVF=x[1]}else if(k=="o"){open(x[1])}else if(k=="back"){AV=null}
