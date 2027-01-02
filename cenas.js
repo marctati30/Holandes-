@@ -118,7 +118,7 @@ function mount3d(s){
   fit3d();if(!M3.raf)M3.raf=requestAnimationFrame(loop3);
 }
 function show3d(){var w=document.querySelector(".cn-3d");if(!w)return;w.classList.add("d3");w.style.height=(w.clientWidth*1.08)+"px";
-  A3D.load().then(function(){if(w.isConnected)A3D.attach(w)}).catch(function(){C.d3=0;w.classList.remove("d3");fit3d()})}
+  A3D.load().then(function(){if(w.isConnected){A3D.attach(w);A3D.env(Scene3D.themeOf(C.sc.t+" "+C.sc.L.map(function(x){return x.nl}).join(" ")))}}).catch(function(){C.d3=0;w.classList.remove("d3");fit3d();var m=document.createElement("div");m.style.cssText="color:#fff;font-size:.72rem;opacity:.8;padding:6px 2px";m.textContent="3D indisponível neste aparelho: "+(window.A3D_ERR||"erro");w.parentNode.insertBefore(m,w.nextSibling)})}
 function fit3d(){if(C.d3&&document.querySelector(".cn-3d.d3"))return;var w=document.querySelector(".cn-3d"),f=document.getElementById("f");if(!w||!f)return;var k=w.clientWidth/540;f.style.transform="scale("+k+")";w.style.height=(560*k)+"px"}
 window.addEventListener("resize",fit3d);
 function loop3(){

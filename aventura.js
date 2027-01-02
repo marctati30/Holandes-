@@ -41,7 +41,7 @@ function mount3(){
   Scene3D.mount(box,{id:a.id+AV.i,theme:Scene3D.themeOf(txt),who:[s.who,"Ana"],h:h%360});
   var w=document.querySelector(".av3"),k=w.clientWidth/540;box.style.transform="scale("+k+")";w.style.height=(560*k)+"px";
   if(window.A3D&&A3D.ok()&&(function(){try{return localStorage.hnp_3d!=="0"}catch(e){return true}})()){w.classList.add("d3");w.style.height=(w.clientWidth*1.08)+"px";
-    A3D.load().then(function(){if(w.isConnected){A3D.attach(w);A3D.say(s.nl,Math.max(1500,s.nl.length*75),0)}}).catch(function(){w.classList.remove("d3")})}
+    A3D.load().then(function(){if(w.isConnected){A3D.attach(w);A3D.env(Scene3D.themeOf(txt));A3D.say(s.nl,Math.max(1500,s.nl.length*75),0)}}).catch(function(){w.classList.remove("d3")})}
   A3.t=performance.now();A3.talk=A3.t+2600;A3.sp=0;A3.emo=s.e;A3.emw=s.who;
   if(!A3.raf)A3.raf=requestAnimationFrame(lp3)}
 function lp3(){A3.raf=0;if(!document.getElementById("f")||S.tab!=="Aventuras"||!AV||AV.end)return;
