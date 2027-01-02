@@ -107,10 +107,10 @@ function Play(){
   '<div class="cn-ctl"><button data-cn="prev" aria-label="prev">'+ic(I.prev)+'</button><button class="main" data-cn="pp" aria-label="play">'+ic(C.run?I.pause:I.play)+'</button><button data-cn="next" aria-label="next">'+ic(I.next)+'</button><button data-cn="repl" aria-label="replay">'+ic(I.rep)+'</button></div></div>'+
   '<div class="row" style="margin-top:12px">'+[0,1,2].map(function(k){return'<button class="'+(C.sub===k?"on":"")+'" data-cn="sub:'+k+'">'+T("sub"+k)+'</button>'}).join("")+(window.A3D&&A3D.ok()?'<button class="'+(C.d3?"on":"")+'" data-cn="d3">3D</button>':"")+'</div><div class="mu">'+T("tap")+'</div><div class="row"><button data-cn="list">← '+T("back")+'</button></div>';
   if(window.Scene3D)mount3d(s);
-  if(C.d3&&window.A3D)show3d();
+  if(C.d3&&window.A3D&&A3D.ok())show3d();
   if(C.q)quiz();
 }
-try{C.d3=!!localStorage.hnp_3d}catch(e){}
+try{C.d3=localStorage.hnp_3d!=="0"}catch(e){C.d3=true}
 var R3=null,M3={raf:0,t0:performance.now(),emo:null};
 function mount3d(s){
   var box=document.getElementById("f");if(!box)return;
@@ -187,7 +187,7 @@ document.addEventListener("click",function(e){
     if(x[0]==="f"){C.f=x[1];render();return}
     if(x[0]==="o"){open(x[1]);return}
     if(k==="list"){stop();C.v="list";C.q=null;render();return}
-    if(k==="d3"){C.d3=!C.d3;try{localStorage.hnp_3d=C.d3?1:""}catch(e){}if(!C.d3&&window.A3D)A3D.stop();render();return}
+    if(k==="d3"){C.d3=!C.d3;try{localStorage.hnp_3d=C.d3?"1":"0"}catch(e){}if(!C.d3&&window.A3D)A3D.stop();render();return}
     if(x[0]==="sub"){C.sub=+x[1];render();return}
     if(k==="pp"){if(C.q)return;if(C.run){stop();render()}else{C.run=1;line()}return}
     if(k==="prev"||k==="next"){if(C.q)return;var was=C.run;stop();C.i=Math.max(0,Math.min(C.sc.L.length-1,C.i+(k==="next"?1:-1)));render();if(was){C.run=1;setTimeout(line,150)}return}
