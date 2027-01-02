@@ -1,0 +1,1161 @@
+[
+ {
+  "lvl": "A1",
+  "t": "zijn e hebben",
+  "regra": "Dois verbos essenciais. zijn (ser/estar): ik ben, jij bent, hij is, wij zijn. hebben (ter): ik heb, jij hebt, hij heeft, wij hebben.",
+  "ex": [
+   {
+    "nl": "Ik ben Ana.",
+    "pt": "Eu sou a Ana."
+   },
+   {
+    "nl": "Hij heeft een fiets.",
+    "pt": "Ele tem uma bicicleta."
+   },
+   {
+    "nl": "Wij zijn in Gent.",
+    "pt": "Nós estamos em Gent."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik ___ moe.",
+    "o": [
+     "ben",
+     "is",
+     "heb"
+    ],
+    "a": 0,
+    "w": "Com ik usa-se «ben»."
+   },
+   {
+    "q": "Hij ___ twee kinderen.",
+    "o": [
+     "is",
+     "heeft",
+     "hebben"
+    ],
+    "a": 1,
+    "w": "Hij → heeft."
+   },
+   {
+    "q": "Jij ___ een huis.",
+    "o": [
+     "hebt",
+     "heeft",
+     "ben"
+    ],
+    "a": 0,
+    "w": "Jij → hebt."
+   },
+   {
+    "q": "Wij ___ thuis.",
+    "o": [
+     "is",
+     "zijn",
+     "heeft"
+    ],
+    "a": 1,
+    "w": "Wij → zijn."
+   }
+  ]
+ },
+ {
+  "lvl": "A1",
+  "t": "Presente e ordem das palavras",
+  "regra": "Presente: radical + -t na 3.ª pessoa (hij woont). Frase afirmativa: o verbo fica SEMPRE na 2.ª posição. Se começas por outra coisa, o sujeito vai depois do verbo: Vandaag werk ik.",
+  "ex": [
+   {
+    "nl": "Ik woon in Brussel.",
+    "pt": "Vivo em Bruxelas."
+   },
+   {
+    "nl": "Vandaag werk ik thuis.",
+    "pt": "Hoje trabalho em casa."
+   },
+   {
+    "nl": "Hij drinkt koffie.",
+    "pt": "Ele bebe café."
+   }
+  ],
+  "q": [
+   {
+    "q": "Hij ___ in Antwerpen.",
+    "o": [
+     "woon",
+     "woont",
+     "wonen"
+    ],
+    "a": 1,
+    "w": "Hij → radical + t: woont."
+   },
+   {
+    "q": "Morgen ___ ik naar Gent.",
+    "o": [
+     "ga",
+     "ik ga",
+     "gaat"
+    ],
+    "a": 0,
+    "w": "Verbo na 2.ª posição: Morgen ga ik."
+   },
+   {
+    "q": "Wij ___ Nederlands.",
+    "o": [
+     "leert",
+     "leren",
+     "leer"
+    ],
+    "a": 1,
+    "w": "Wij → infinitivo: leren."
+   },
+   {
+    "q": "Qual frase está correta?",
+    "o": [
+     "Vandaag ik werk.",
+     "Vandaag werk ik.",
+     "Werk vandaag ik."
+    ],
+    "a": 1,
+    "w": "O verbo fica em 2.º lugar."
+   }
+  ]
+ },
+ {
+  "lvl": "A1",
+  "t": "de / het e plural",
+  "regra": "de (≈75 %) e het (neutros, diminutivos). Plural: normalmente -en (straat → straten) ou -s (moeder → moeders). Diminutivos em -je são sempre het: het huisje.",
+  "ex": [
+   {
+    "nl": "de man, de mannen",
+    "pt": "o homem, os homens"
+   },
+   {
+    "nl": "het huis, de huizen",
+    "pt": "a casa, as casas"
+   },
+   {
+    "nl": "het meisje",
+    "pt": "a menina"
+   }
+  ],
+  "q": [
+   {
+    "q": "___ huis is groot.",
+    "o": [
+     "De",
+     "Het",
+     "Een de"
+    ],
+    "a": 1,
+    "w": "huis é neutro: het huis."
+   },
+   {
+    "q": "Plural de «auto»:",
+    "o": [
+     "autos",
+     "auto's",
+     "autoen"
+    ],
+    "a": 1,
+    "w": "Palavras em -o levem 's: auto's."
+   },
+   {
+    "q": "___ meisje is klein.",
+    "o": [
+     "De",
+     "Het",
+     "Die"
+    ],
+    "a": 1,
+    "w": "Diminutivos (-je) → het."
+   },
+   {
+    "q": "Plural de «dag»:",
+    "o": [
+     "dags",
+     "dagen",
+     "dagens"
+    ],
+    "a": 1,
+    "w": "dag → dagen."
+   }
+  ]
+ },
+ {
+  "lvl": "A1",
+  "t": "Negação: niet e geen",
+  "regra": "geen nega nomes com «een» ou sem artigo: Ik heb geen auto. niet nega verbos, adjetivos e frases inteiras: Ik werk niet. De koffie is niet warm.",
+  "ex": [
+   {
+    "nl": "Ik heb geen tijd.",
+    "pt": "Não tenho tempo."
+   },
+   {
+    "nl": "Ik werk niet vandaag.",
+    "pt": "Não trabalho hoje."
+   },
+   {
+    "nl": "Dat is niet duur.",
+    "pt": "Isso não é caro."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik heb ___ geld.",
+    "o": [
+     "niet",
+     "geen",
+     "nooit"
+    ],
+    "a": 1,
+    "w": "Nome sem artigo → geen."
+   },
+   {
+    "q": "Zij komt ___.",
+    "o": [
+     "niet",
+     "geen",
+     "nee"
+    ],
+    "a": 0,
+    "w": "Verbo → niet."
+   },
+   {
+    "q": "Het eten is ___ lekker.",
+    "o": [
+     "geen",
+     "niet",
+     "nooit"
+    ],
+    "a": 1,
+    "w": "Adjetivo → niet."
+   },
+   {
+    "q": "Hij heeft ___ broer.",
+    "o": [
+     "niet",
+     "geen",
+     "niet een"
+    ],
+    "a": 1,
+    "w": "een broer → geen broer."
+   }
+  ]
+ },
+ {
+  "lvl": "A2",
+  "t": "Verbos modais",
+  "regra": "kunnen (poder), moeten (ter de), willen (querer), mogen (poder/ter permissão). O modal fica na 2.ª posição e o verbo principal vai para o FIM no infinitivo: Ik kan morgen komen.",
+  "ex": [
+   {
+    "nl": "Ik moet werken.",
+    "pt": "Tenho de trabalhar."
+   },
+   {
+    "nl": "Kan je mij helpen?",
+    "pt": "Podes ajudar-me?"
+   },
+   {
+    "nl": "Wij willen naar huis gaan.",
+    "pt": "Queremos ir para casa."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik ___ morgen werken.",
+    "o": [
+     "moet",
+     "moeten",
+     "moest te"
+    ],
+    "a": 0,
+    "w": "ik → moet."
+   },
+   {
+    "q": "Hij kan vandaag niet ___.",
+    "o": [
+     "komt",
+     "komen",
+     "gekomen"
+    ],
+    "a": 1,
+    "w": "Depois de modal: infinitivo."
+   },
+   {
+    "q": "Qual está correta?",
+    "o": [
+     "Ik wil naar huis gaan.",
+     "Ik wil gaan naar huis.",
+     "Ik ga willen huis."
+    ],
+    "a": 0,
+    "w": "O infinitivo vai para o fim."
+   },
+   {
+    "q": "Mag ik hier ___?",
+    "o": [
+     "zit",
+     "zitten",
+     "zat"
+    ],
+    "a": 1,
+    "w": "Infinitivo no fim."
+   }
+  ]
+ },
+ {
+  "lvl": "A2",
+  "t": "Perfeito (voltooid tegenwoordige tijd)",
+  "regra": "hebben/zijn + particípio (ge- + radical + -t/-d ou forma forte): ik heb gewerkt, ik heb gegeten. Verbos de movimento ou mudança usam zijn: ik ben gegaan, ik ben gekomen. O particípio vai para o fim.",
+  "ex": [
+   {
+    "nl": "Ik heb gewerkt.",
+    "pt": "Trabalhei."
+   },
+   {
+    "nl": "Wij zijn naar Gent gegaan.",
+    "pt": "Fomos a Gent."
+   },
+   {
+    "nl": "Zij heeft koffie gedronken.",
+    "pt": "Ela bebeu café."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik heb gisteren ___.",
+    "o": [
+     "werk",
+     "gewerkt",
+     "werkte te"
+    ],
+    "a": 1,
+    "w": "werken → gewerkt."
+   },
+   {
+    "q": "Hij ___ naar school gegaan.",
+    "o": [
+     "heeft",
+     "is",
+     "wordt"
+    ],
+    "a": 1,
+    "w": "gaan usa zijn."
+   },
+   {
+    "q": "Particípio de «eten»:",
+    "o": [
+     "geeten",
+     "gegeten",
+     "gegeet"
+    ],
+    "a": 1,
+    "w": "eten → gegeten (forte)."
+   },
+   {
+    "q": "Wij ___ een film gezien.",
+    "o": [
+     "hebben",
+     "zijn",
+     "worden"
+    ],
+    "a": 0,
+    "w": "zien usa hebben."
+   }
+  ]
+ },
+ {
+  "lvl": "A2",
+  "t": "Verbos separáveis",
+  "regra": "Alguns verbos têm prefixo que se separa e vai para o fim: opbellen → Ik bel je op. Com modal fica junto: Ik wil je opbellen. No perfeito: opgebeld.",
+  "ex": [
+   {
+    "nl": "Ik sta om zeven uur op.",
+    "pt": "Levanto-me às sete."
+   },
+   {
+    "nl": "Hij belt me op.",
+    "pt": "Ele liga-me."
+   },
+   {
+    "nl": "Ik wil vroeg opstaan.",
+    "pt": "Quero levantar-me cedo."
+   }
+  ],
+  "q": [
+   {
+    "q": "Qual frase está correta?",
+    "o": [
+     "Ik maak de deur open.",
+     "Ik open maak de deur.",
+     "Ik maakopen de deur."
+    ],
+    "a": 0,
+    "w": "openmaken: maak ... open."
+   },
+   {
+    "q": "Wij ___ om acht uur ___.",
+    "o": [
+     "staan / op",
+     "opstaan / staan",
+     "staat / op"
+    ],
+    "a": 0,
+    "w": "opstaan → staan ... op."
+   },
+   {
+    "q": "Ik wil morgen ___.",
+    "o": [
+     "op bellen",
+     "opbellen",
+     "bellen op"
+    ],
+    "a": 1,
+    "w": "Com modal: infinitivo junto."
+   },
+   {
+    "q": "Particípio de «opbellen»:",
+    "o": [
+     "geopbeld",
+     "opgebeld",
+     "opbelde"
+    ],
+    "a": 1,
+    "w": "prefixo + ge + radical + d."
+   }
+  ]
+ },
+ {
+  "lvl": "A2",
+  "t": "Comparativo e superlativo",
+  "regra": "Comparativo: adjetivo + -er (groot → groter) + dan. Superlativo: het + adjetivo + -st (het grootst) ou meest. Irregulares: goed → beter → best; veel → meer → meest.",
+  "ex": [
+   {
+    "nl": "Gent is kleiner dan Brussel.",
+    "pt": "Gent é menor que Bruxelas."
+   },
+   {
+    "nl": "Dit is het mooist.",
+    "pt": "Isto é o mais bonito."
+   },
+   {
+    "nl": "Hij is beter dan ik.",
+    "pt": "Ele é melhor do que eu."
+   }
+  ],
+  "q": [
+   {
+    "q": "Antwerpen is ___ dan Gent.",
+    "o": [
+     "groot",
+     "groter",
+     "grootst"
+    ],
+    "a": 1,
+    "w": "Comparativo + dan."
+   },
+   {
+    "q": "Dit boek is ___.",
+    "o": [
+     "het beste",
+     "betere",
+     "gooder"
+    ],
+    "a": 0,
+    "w": "goed → beter → best."
+   },
+   {
+    "q": "Zij heeft ___ geld dan ik.",
+    "o": [
+     "veel",
+     "meer",
+     "meest"
+    ],
+    "a": 1,
+    "w": "veel → meer."
+   },
+   {
+    "q": "De ___ stad van België is Brussel.",
+    "o": [
+     "groter",
+     "grootste",
+     "groot"
+    ],
+    "a": 1,
+    "w": "Superlativo antes do nome: grootste."
+   }
+  ]
+ },
+ {
+  "lvl": "B1",
+  "t": "Subordinadas: omdat, dat, als",
+  "regra": "Em subordinadas o verbo conjugado vai para o FIM: Ik blijf thuis omdat ik ziek ben. Conjunções comuns: omdat (porque), dat (que), als (se/quando), want (porque — NÃO muda a ordem).",
+  "ex": [
+   {
+    "nl": "Ik blijf thuis omdat ik ziek ben.",
+    "pt": "Fico em casa porque estou doente."
+   },
+   {
+    "nl": "Hij zegt dat hij moe is.",
+    "pt": "Ele diz que está cansado."
+   },
+   {
+    "nl": "Als het regent, blijf ik thuis.",
+    "pt": "Se chover, fico em casa."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik weet dat hij morgen ___.",
+    "o": [
+     "komt",
+     "komt hij",
+     "hij komt"
+    ],
+    "a": 0,
+    "w": "O verbo conjugado vai para o fim: dat hij morgen komt."
+   },
+   {
+    "q": "Ik ben moe ___ ik heb slecht geslapen.",
+    "o": [
+     "want",
+     "omdat",
+     "dat"
+    ],
+    "a": 0,
+    "w": "want + ordem normal (ik heb)."
+   },
+   {
+    "q": "Ik ben moe omdat ik slecht ___.",
+    "o": [
+     "geslapen heb",
+     "heb geslapen",
+     "slapen heb"
+    ],
+    "a": 0,
+    "w": "Subordinada: ... geslapen heb."
+   },
+   {
+    "q": "___ het regent, blijf ik thuis.",
+    "o": [
+     "Als",
+     "Want",
+     "Maar"
+    ],
+    "a": 0,
+    "w": "Als = se."
+   }
+  ]
+ },
+ {
+  "lvl": "B1",
+  "t": "Orações relativas: die e dat",
+  "regra": "Pronome relativo: die (de-woorden e plural) e dat (het-woorden). O verbo conjugado vai para o fim: De man die daar woont, is mijn buurman. Het huis dat ik koop, is oud.",
+  "ex": [
+   {
+    "nl": "De vrouw die daar staat, is mijn tante.",
+    "pt": "A mulher que está ali é minha tia."
+   },
+   {
+    "nl": "Het boek dat ik lees, is mooi.",
+    "pt": "O livro que leio é bonito."
+   },
+   {
+    "nl": "De mensen die hier wonen, zijn aardig.",
+    "pt": "As pessoas que vivem aqui são simpáticas."
+   }
+  ],
+  "q": [
+   {
+    "q": "Het huis ___ ik zie, is groot.",
+    "o": [
+     "die",
+     "dat",
+     "wat"
+    ],
+    "a": 1,
+    "w": "het huis → dat."
+   },
+   {
+    "q": "De man ___ naast mij woont, is aardig.",
+    "o": [
+     "die",
+     "dat",
+     "dit"
+    ],
+    "a": 0,
+    "w": "de man → die."
+   },
+   {
+    "q": "De kinderen ___ spelen, zijn blij.",
+    "o": [
+     "dat",
+     "die",
+     "wie"
+    ],
+    "a": 1,
+    "w": "Plural → die."
+   },
+   {
+    "q": "Het meisje ___ lacht, is mijn zus.",
+    "o": [
+     "die",
+     "dat",
+     "dit"
+    ],
+    "a": 1,
+    "w": "het meisje → dat."
+   }
+  ]
+ },
+ {
+  "lvl": "B1",
+  "t": "Passiva com worden",
+  "regra": "worden + particípio passado: Het huis wordt gebouwd (A casa está a ser construída). Passado: werd/werden + particípio: Het huis werd gebouwd. O agente vem com «door»: De brief wordt door hem geschreven.",
+  "ex": [
+   {
+    "nl": "De brief wordt geschreven.",
+    "pt": "A carta está a ser escrita."
+   },
+   {
+    "nl": "De winkel wordt om negen uur geopend.",
+    "pt": "A loja é aberta às nove."
+   },
+   {
+    "nl": "Het werd door iedereen gezien.",
+    "pt": "Foi visto por todos."
+   }
+  ],
+  "q": [
+   {
+    "q": "Het eten ___ gekookt.",
+    "o": [
+     "wordt",
+     "heeft",
+     "is"
+    ],
+    "a": 0,
+    "w": "worden + particípio."
+   },
+   {
+    "q": "De auto ___ gisteren gerepareerd.",
+    "o": [
+     "wordt",
+     "werd",
+     "zijn"
+    ],
+    "a": 1,
+    "w": "Passado: werd."
+   },
+   {
+    "q": "Het boek wordt ___ de schrijver geschreven.",
+    "o": [
+     "met",
+     "door",
+     "voor"
+    ],
+    "a": 1,
+    "w": "Agente: door."
+   },
+   {
+    "q": "De winkels ___ om zes uur gesloten.",
+    "o": [
+     "wordt",
+     "worden",
+     "werd"
+    ],
+    "a": 1,
+    "w": "Plural presente: worden."
+   }
+  ]
+ },
+ {
+  "lvl": "B1",
+  "t": "te + infinitivo e om te",
+  "regra": "Muitos verbos pedem te + infinitivo no fim: Ik probeer te slapen. Para finalidade usa-se om ... te: Ik ga naar Gent om mijn vriend te bezoeken. Com modais NÃO se usa te.",
+  "ex": [
+   {
+    "nl": "Ik probeer Nederlands te leren.",
+    "pt": "Tento aprender neerlandês."
+   },
+   {
+    "nl": "Hij gaat naar de winkel om brood te kopen.",
+    "pt": "Ele vai à loja para comprar pão."
+   },
+   {
+    "nl": "Het is leuk om te reizen.",
+    "pt": "É agradável viajar."
+   }
+  ],
+  "q": [
+   {
+    "q": "Ik begin Nederlands ___ leren.",
+    "o": [
+     "te",
+     "om",
+     "—"
+    ],
+    "a": 0,
+    "w": "begin + te + infinitivo."
+   },
+   {
+    "q": "Ik ga naar Gent ___ mijn oma te zien.",
+    "o": [
+     "te",
+     "om",
+     "voor"
+    ],
+    "a": 1,
+    "w": "Finalidade: om ... te."
+   },
+   {
+    "q": "Hij kan goed ___ zwemmen.",
+    "o": [
+     "te",
+     "om te",
+     "—"
+    ],
+    "a": 2,
+    "w": "Com modal (kan) não há te."
+   },
+   {
+    "q": "Het is moeilijk ___ studeren.",
+    "o": [
+     "te",
+     "om te",
+     "die"
+    ],
+    "a": 1,
+    "w": "Adjetivo + om te + infinitivo."
+   }
+  ]
+ },
+ {
+  "lvl": "B2",
+  "t": "Condicional com zou/zouden",
+  "regra": "zou/zouden + infinitivo = condicional: Ik zou graag komen (Eu viria com gosto). Hipótese: Als ik tijd had, zou ik komen. Em «als» usa-se o pretérito (had, was, kon).",
+  "ex": [
+   {
+    "nl": "Ik zou graag een koffie willen.",
+    "pt": "Queria um café."
+   },
+   {
+    "nl": "Als ik rijk was, zou ik reizen.",
+    "pt": "Se eu fosse rico, viajaria."
+   },
+   {
+    "nl": "Zou je mij kunnen helpen?",
+    "pt": "Poderias ajudar-me?"
+   }
+  ],
+  "q": [
+   {
+    "q": "Als ik tijd ___, zou ik komen.",
+    "o": [
+     "heb",
+     "had",
+     "zou hebben"
+    ],
+    "a": 1,
+    "w": "Hipótese: pretérito had."
+   },
+   {
+    "q": "Ik ___ graag naar Spanje gaan.",
+    "o": [
+     "zou",
+     "zal",
+     "ben"
+    ],
+    "a": 0,
+    "w": "zou + infinitivo."
+   },
+   {
+    "q": "Wij ___ blij zijn als je kwam.",
+    "o": [
+     "zouden",
+     "zullen",
+     "zijn"
+    ],
+    "a": 0,
+    "w": "wij → zouden."
+   },
+   {
+    "q": "Als hij ___, zou hij het weten.",
+    "o": [
+     "is",
+     "was",
+     "wordt"
+    ],
+    "a": 1,
+    "w": "Hipótese: pretérito was."
+   }
+  ]
+ },
+ {
+  "lvl": "B2",
+  "t": "Discurso indireto",
+  "regra": "Com dat, o verbo vai para o fim e os pronomes mudam: Hij zei: «Ik ben moe» → Hij zei dat hij moe was. Em registo escrito o tempo recua (is → was). Perguntas: Ze vroeg of ik kwam.",
+  "ex": [
+   {
+    "nl": "Hij zei dat hij moe was.",
+    "pt": "Disse que estava cansado."
+   },
+   {
+    "nl": "Zij vroeg of ik kwam.",
+    "pt": "Ela perguntou se eu vinha."
+   },
+   {
+    "nl": "Ik denk dat het waar is.",
+    "pt": "Acho que é verdade."
+   }
+  ],
+  "q": [
+   {
+    "q": "Hij zei: «Ik werk». → Hij zei dat hij ___.",
+    "o": [
+     "werkt",
+     "werkte",
+     "werken"
+    ],
+    "a": 1,
+    "w": "Recua: werkte."
+   },
+   {
+    "q": "Ze vroeg ___ ik kwam.",
+    "o": [
+     "dat",
+     "of",
+     "als"
+    ],
+    "a": 1,
+    "w": "Pergunta sim/não → of."
+   },
+   {
+    "q": "Zij zei dat zij in Gent ___.",
+    "o": [
+     "woonde",
+     "woont zij",
+     "wonen zij"
+    ],
+    "a": 0,
+    "w": "Subordinada: verbo no fim, tempo recua: woonde."
+   },
+   {
+    "q": "Hij zei dat hij moe ___.",
+    "o": [
+     "is",
+     "was",
+     "waren"
+    ],
+    "a": 1,
+    "w": "Tempo recua: was."
+   }
+  ]
+ },
+ {
+  "lvl": "B2",
+  "t": "Conectores: hoewel, terwijl, daarom",
+  "regra": "hoewel/terwijl/zodat/nadat → verbo no fim. daarom, daardoor, dus, bovendien → inversão (verbo logo depois): Het regent, daarom blijf ik thuis. hoewel = embora; terwijl = enquanto/ao passo que.",
+  "ex": [
+   {
+    "nl": "Hoewel het regent, gaan wij uit.",
+    "pt": "Embora chova, saímos."
+   },
+   {
+    "nl": "Het regent, daarom blijf ik thuis.",
+    "pt": "Chove, por isso fico em casa."
+   },
+   {
+    "nl": "Terwijl ik kook, leest hij.",
+    "pt": "Enquanto cozinho, ele lê."
+   }
+  ],
+  "q": [
+   {
+    "q": "Hoewel hij moe ___, werkt hij door.",
+    "o": [
+     "is",
+     "is hij",
+     "hij is"
+    ],
+    "a": 0,
+    "w": "hoewel + verbo no fim."
+   },
+   {
+    "q": "Het regent, ___ blijf ik thuis.",
+    "o": [
+     "omdat",
+     "daarom",
+     "dat"
+    ],
+    "a": 1,
+    "w": "daarom + inversão."
+   },
+   {
+    "q": "Ik studeer, ___ hij slaapt.",
+    "o": [
+     "terwijl",
+     "dus",
+     "daarom"
+    ],
+    "a": 0,
+    "w": "terwijl = enquanto."
+   },
+   {
+    "q": "Hij studeerde hard, ___ hij slaagde.",
+    "o": [
+     "omdat",
+     "zodat",
+     "daarom"
+    ],
+    "a": 1,
+    "w": "zodat = para que/de modo que."
+   }
+  ]
+ },
+ {
+  "lvl": "B2",
+  "t": "Verbos reflexivos",
+  "regra": "Reflexivos usam me, je, zich, ons: Ik vergis me. Hij wast zich. Wij herinneren ons. Com 3.ª pessoa usa-se «zich» no infinitivo: zich vergissen, zich herinneren.",
+  "ex": [
+   {
+    "nl": "Ik vergis me.",
+    "pt": "Engano-me."
+   },
+   {
+    "nl": "Hij haast zich.",
+    "pt": "Ele apressa-se."
+   },
+   {
+    "nl": "Wij herinneren ons dat.",
+    "pt": "Lembramo-nos disso."
+   }
+  ],
+  "q": [
+   {
+    "q": "Hij vergist ___.",
+    "o": [
+     "me",
+     "zich",
+     "je"
+    ],
+    "a": 1,
+    "w": "hij → zich."
+   },
+   {
+    "q": "Ik haast ___.",
+    "o": [
+     "zich",
+     "me",
+     "ons"
+    ],
+    "a": 1,
+    "w": "ik → me."
+   },
+   {
+    "q": "Wij verheugen ___ op de vakantie.",
+    "o": [
+     "zich",
+     "ons",
+     "me"
+    ],
+    "a": 1,
+    "w": "wij → ons."
+   },
+   {
+    "q": "Infinitivo correto:",
+    "o": [
+     "zich herinneren",
+     "herinneren zich",
+     "zich te herinneren zijn"
+    ],
+    "a": 0,
+    "w": "zich herinneren."
+   }
+  ]
+ },
+ {
+  "lvl": "C1",
+  "t": "Registo formal: u e expressões",
+  "regra": "Em registo formal usa-se «u» + verbo na 3.ª pessoa (u heeft, u kunt). Fórmulas: Met vriendelijke groet, Ik verzoek u..., Hierbij deel ik u mee dat... Evita contrações (’t, ’m) e gírias em escrita formal.",
+  "ex": [
+   {
+    "nl": "Kunt u mij helpen?",
+    "pt": "Pode ajudar-me? (formal)"
+   },
+   {
+    "nl": "Ik verzoek u vriendelijk om te komen.",
+    "pt": "Peço-lhe cordialmente que venha."
+   },
+   {
+    "nl": "Hierbij deel ik u mee dat...",
+    "pt": "Comunico-lhe por este meio que..."
+   }
+  ],
+  "q": [
+   {
+    "q": "Formal: «___ u mij helpen?»",
+    "o": [
+     "Kun",
+     "Kunt",
+     "Kan"
+    ],
+    "a": 1,
+    "w": "u kunt."
+   },
+   {
+    "q": "Fecho formal de carta:",
+    "o": [
+     "Doei!",
+     "Met vriendelijke groet",
+     "Tot later"
+    ],
+    "a": 1,
+    "w": "Fórmula formal."
+   },
+   {
+    "q": "Registo formal escrito:",
+    "o": [
+     "Ik verzoek u te komen.",
+     "Kom maar even langs.",
+     "Ff komen."
+    ],
+    "a": 0,
+    "w": "Mais formal."
+   },
+   {
+    "q": "«U heeft» significa:",
+    "o": [
+     "tu tens (informal)",
+     "o senhor/a senhora tem",
+     "eles têm"
+    ],
+    "a": 1,
+    "w": "u = você formal."
+   }
+  ]
+ },
+ {
+  "lvl": "C1",
+  "t": "Argumentação: bovendien, daarentegen, echter",
+  "regra": "Conectores de argumentação: bovendien (além disso), daarentegen (em contrapartida), echter (porém), hierdoor/daardoor (por isso), ten slotte (por fim). Depois deles, inversão: Bovendien is het goedkoper.",
+  "ex": [
+   {
+    "nl": "Het is duur; daarentegen is het kwalitatief goed.",
+    "pt": "É caro; em contrapartida tem qualidade."
+   },
+   {
+    "nl": "Bovendien is het goedkoper.",
+    "pt": "Além disso é mais barato."
+   },
+   {
+    "nl": "Ten slotte wil ik benadrukken dat...",
+    "pt": "Por fim quero salientar que..."
+   }
+  ],
+  "q": [
+   {
+    "q": "Het plan is goed; ___ is het duur.",
+    "o": [
+     "echter",
+     "hoewel",
+     "dat"
+    ],
+    "a": 0,
+    "w": "echter = porém."
+   },
+   {
+    "q": "___ is de locatie ideaal.",
+    "o": [
+     "Bovendien",
+     "Omdat",
+     "Terwijl"
+    ],
+    "a": 0,
+    "w": "Bovendien + inversão."
+   },
+   {
+    "q": "Het eerste is duur, het tweede ___ goedkoop.",
+    "o": [
+     "daarentegen",
+     "dus",
+     "omdat"
+    ],
+    "a": 0,
+    "w": "daarentegen = em contrapartida."
+   },
+   {
+    "q": "Para concluir:",
+    "o": [
+     "Ten slotte",
+     "Ondertussen",
+     "Gisteren"
+    ],
+    "a": 0,
+    "w": "Ten slotte = por fim."
+   }
+  ]
+ },
+ {
+  "lvl": "C1",
+  "t": "Coesão e nominalização",
+  "regra": "Textos formais preferem nomes a verbos: «Omdat de prijzen stijgen» → «Door de stijging van de prijzen». Preposições formais: ten gevolge van, met betrekking tot, in verband met. Pronomes de referência: dit, dat, hiervan, daarvan.",
+  "ex": [
+   {
+    "nl": "Door de stijging van de prijzen kopen mensen minder.",
+    "pt": "Devido à subida dos preços, as pessoas compram menos."
+   },
+   {
+    "nl": "Met betrekking tot uw vraag...",
+    "pt": "Relativamente à sua pergunta..."
+   },
+   {
+    "nl": "In verband met de drukte...",
+    "pt": "Devido ao movimento..."
+   }
+  ],
+  "q": [
+   {
+    "q": "___ uw vraag: het antwoord is ja.",
+    "o": [
+     "Met betrekking tot",
+     "Omdat",
+     "Hoewel"
+    ],
+    "a": 0,
+    "w": "Fórmula formal."
+   },
+   {
+    "q": "Nominalização de «stijgen»:",
+    "o": [
+     "de stijging",
+     "het stijgt",
+     "stijgend dat"
+    ],
+    "a": 0,
+    "w": "de stijging."
+   },
+   {
+    "q": "«___ de drukte is het museum gesloten.»",
+    "o": [
+     "In verband met",
+     "Terwijl",
+     "Want"
+    ],
+    "a": 0,
+    "w": "in verband met + nome."
+   },
+   {
+    "q": "«Hiervan» refere-se a:",
+    "o": [
+     "algo já mencionado",
+     "a pessoa que fala",
+     "ao futuro"
+    ],
+    "a": 0,
+    "w": "hiervan = disto."
+   }
+  ]
+ }
+]
