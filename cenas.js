@@ -140,7 +140,7 @@ function hlWords(dur){
 function line(){
   if(!C.run||S.tab!=="Vídeo interativo")return stop();
   var l=cur(),t=C.tok;Play();
-  var dur=Math.max(900,l.nl.length*(62/([1,.75,.55][(S&&S.vel)||0])*.9));hlWords(dur*1.0);if(C.d3&&window.A3D&&A3D.on)A3D.say(l.nl,dur);
+  var dur=Math.max(900,l.nl.length*(62/([1,.75,.55][(S&&S.vel)||0])*.9));hlWords(dur*1.0);if(C.d3&&window.A3D&&A3D.on)A3D.say(l.nl,dur,l.s%2);
   say1(l.nl,l.s%2,function(){
     if(t!==C.tok)return;
     setTimeout(function(){
